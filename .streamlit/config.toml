@@ -1,0 +1,43 @@
+[server]
+enableStaticServing = true   # serves the static/ folder (fonts, flags, photos)
+
+[theme]
+base = "dark"
+primaryColor = "#FF3B5C"              # electric red: buttons, sliders, highlights
+backgroundColor = "#0A0F2C"           # deep navy
+secondaryBackgroundColor = "#141B45"  # lighter navy: inputs and widgets
+textColor = "#F5F7FF"
+linkColor = "#3D7BFF"
+borderColor = "#2A3470"
+baseRadius = "large"
+font = "Inter"
+headingFont = "Space Grotesk"
+headingFontWeights = 700
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/inter-latin-800-normal.woff2"
+weight = 800
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/space-grotesk-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/space-grotesk-latin-700-normal.woff2"
+weight = 700
+
+[theme.sidebar]
+backgroundColor = "#0D1338"

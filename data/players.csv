@@ -1,0 +1,1043 @@
+player_id,player_name,team,team_id,position,appearances,starts,goals,shots,shots_on_target,yellow_cards,red_cards,passes_attempted,passes_completed,line_breaks_completed,take_ons,ball_progressions,interceptions,tackles_made_won,possession_regains,sprints_zone4_5,top_speed_kmh,pass_completion_pct,distance_per_match_km,total_distance_km
+FRA_kylian_mbappe,Kylian Mbappe,France,FRA,FW,8,8,10,41,24,1,0,232,201,63,74,62,1,0 / 04 / 22 / 21 / 00 / 00 / 00 / 01 / 0,8,250.0,37.6,86.6,8.34,66.7
+ARG_lionel_messi,Lionel Messi,Argentina,ARG,FW,8,7,8,35,18,0,0,367,288,87,61,46,0,2 / 12 / 20 / 02 / 11 / 15 / 30 / 02 / 1,12,204.0,30.8,78.5,8.05,64.4
+ENG_jude_bellingham,Jude Bellingham,England,ENG,MF,8,7,7,19,13,1,0,231,191,43,31,24,2,3 / 03 / 24 / 22 / 12 / 11 / 02 / 00 / 0,17,403.0,32.4,82.7,9.16,73.3
+NOR_erling_haaland,Erling Haaland,Norway,NOR,FW,5,5,7,19,12,0,0,47,34,2,8,7,1,0 / 00 / 00 / 00 / 00 / 0,8,172.0,36.5,72.3,9.89,49.5
+ENG_harry_kane,Harry Kane,England,ENG,FW,7,7,6,23,13,0,0,99,73,24,9,7,0,1 / 00 / 00 / 00 / 02 / 02 / 12 / 0,7,260.0,32.4,73.7,11.22,78.6
+ESP_mikel_oyarzabal,Mikel Oyarzabal,Spain,ESP,FW,8,8,5,23,12,0,0,149,124,19,8,3,1,1 / 11 / 01 / 02 / 12 / 02 / 11 / 01 / 1,9,319.0,32.2,83.2,8.19,65.6
+BRA_vinicius_junior,Vinicius Junior,Brazil,BRA,FW,5,5,4,17,11,0,0,142,116,30,53,50,1,2 / 00 / 00 / 01 / 14 / 2,6,253.0,34.1,81.7,9.57,47.8
+MEX_julian_quinones,Julian Quinones,Mexico,MEX,FW,5,5,4,14,6,0,0,135,111,25,9,8,1,0 / 01 / 01 / 13 / 11 / 1,7,251.0,33.0,82.2,9.45,47.3
+SEN_ismaila_sarr,Ismaila Sarr,Senegal,SEN,FW,4,4,4,17,6,0,0,73,57,6,13,11,3,0 / 03 / 10 / 01 / 0,7,216.0,34.5,78.1,11.68,46.7
+POR_cristiano_ronaldo,Cristiano Ronaldo,Portugal,POR,FW,5,5,3,18,9,0,0,99,86,10,2,1,1,0 / 02 / 01 / 01 / 01 / 0,2,153.0,31.6,86.9,8.3,41.5
+CAN_jonathan_david,Jonathan David,Canada,CAN,FW,5,5,3,18,8,1,0,103,76,13,2,2,4,2 / 00 / 00 / 01 / 03 / 1,5,256.0,32.3,73.8,10.44,52.2
+MEX_raul_jimenez,Raul Jimenez,Mexico,MEX,FW,4,4,3,18,8,0,0,66,48,9,3,2,0,1 / 10 / 01 / 03 / 0,4,141.0,33.3,72.7,8.02,32.1
+ENG_bukayo_saka,Bukayo Saka,England,ENG,FW,7,3,3,13,7,0,0,101,81,15,21,19,0,0 / 00 / 02 / 14 / 02 / 14 / 14 / 3,12,213.0,33.0,80.2,6.0,42.0
+FRA_ousmane_dembele,Ousmane Dembele,France,FRA,FW,7,6,3,17,7,0,0,257,205,38,17,15,1,2 / 13 / 11 / 10 / 04 / 01 / 02 / 0,5,243.0,30.5,79.8,8.6,60.2
+GER_kai_havertz,Kai Havertz,Germany,GER,FW,4,4,3,12,7,1,0,117,101,6,8,7,2,1 / 02 / 03 / 10 / 0,4,202.0,32.9,86.3,11.22,44.9
+NED_cody_gakpo,Cody Gakpo,Netherlands,NED,FW,4,4,3,10,6,0,0,100,79,16,15,14,1,0 / 01 / 00 / 03 / 1,4,177.0,33.2,79.0,9.81,39.2
+BEL_charles_de_ketelaere,Charles De Ketelaere,Belgium,BEL,FW,5,5,3,6,5,0,0,91,72,11,10,6,0,4 / 33 / 20 / 01 / 06 / 0,12,217.0,33.5,79.1,8.19,40.9
+FRA_bradley_barcola,Bradley Barcola,France,FRA,FW,8,4,3,10,5,1,0,117,106,19,30,24,4,0 / 02 / 01 / 06 / 02 / 10 / 00 / 06 / 1,9,165.0,36.3,90.6,5.35,42.8
+NZL_elijah_just,Elijah Just,New Zealand,NZL,MF,3,3,3,7,5,1,0,99,85,27,15,10,1,1 / 03 / 16 / 0,6,178.0,31.6,85.9,11.14,33.4
+USA_folarin_balogun,Folarin Balogun,USA,USA,FW,4,4,3,14,5,1,1,44,30,5,9,7,0,1 / 02 / 01 / 00 / 0,2,183.0,35.6,68.2,8.74,35.0
+ARG_lautaro_martinez,Lautaro Martinez,Argentina,ARG,FW,7,4,3,10,4,1,0,71,60,2,6,6,1,2 / 04 / 23 / 05 / 00 / 00 / 00 / 0,7,151.0,31.5,84.5,5.39,37.7
+BRA_matheus_cunha,Matheus Cunha,Brazil,BRA,FW,5,4,3,10,4,0,0,90,78,15,14,11,2,2 / 01 / 01 / 02 / 12 / 0,8,134.0,31.9,86.7,6.7,33.5
+GER_deniz_undav,Deniz Undav,Germany,GER,FW,4,1,3,6,4,0,0,31,23,2,1,1,0,1 / 00 / 00 / 01 / 0,0,59.0,28.9,74.2,4.35,17.4
+MAR_ismael_saibari,Ismael Saibari,Morocco,MAR,MF,5,5,3,10,4,0,0,95,80,11,11,9,1,3 / 13 / 13 / 12 / 00 / 0,7,315.0,33.7,84.2,9.04,45.2
+BEL_romelu_lukaku,Romelu Lukaku,Belgium,BEL,FW,6,1,3,6,3,1,0,42,32,3,1,1,1,0 / 00 / 00 / 00 / 00 / 00 / 0,1,79.0,32.4,76.2,3.95,23.7
+COD_yoane_wissa,Yoane Wissa,Congo DR,COD,FW,4,4,3,11,3,0,0,69,60,9,8,6,0,0 / 01 / 00 / 00 / 0,6,140.0,33.4,87.0,10.37,41.5
+FRA_dembele,Dembele,France,FRA,FW,1,1,3,3,3,0,0,40,31,11,1,0,1,0 / 0,1,31.0,28.4,77.5,7.29,7.3
+NED_brian_brobbey,Brian Brobbey,Netherlands,NED,FW,4,3,3,4,3,0,0,21,18,2,1,1,0,0 / 00 / 01 / 11 / 0,2,77.0,33.6,85.7,5.63,22.5
+SUI_johan_manzambi,Johan Manzambi,Switzerland,SUI,MF,4,2,3,6,3,0,0,54,43,8,16,11,0,2 / 00 / 02 / 02 / 0,1,113.0,33.9,79.6,6.1,24.4
+SUI_dan_ndoye,Dan Ndoye,Switzerland,SUI,FW,6,5,2,16,8,0,0,92,73,9,22,21,2,1 / 10 / 01 / 06 / 12 / 24 / 0,11,248.0,33.6,79.3,7.37,44.2
+ARG_enzo_fernandez,Enzo Fernandez,Argentina,ARG,MF,7,7,2,12,5,2,0,519,480,111,16,9,7,7 / 12 / 11 / 14 / 10 / 08 / 22 / 0,15,332.0,32.6,92.5,11.83,82.8
+SUI_breel_embolo,Breel Embolo,Switzerland,SUI,FW,6,6,2,10,5,2,0,72,56,9,5,4,1,1 / 02 / 10 / 02 / 01 / 01 / 0,10,235.0,34.7,77.8,8.25,49.5
+SUI_ruben_vargas,Ruben Vargas,Switzerland,SUI,FW,6,3,2,6,5,0,0,88,65,15,20,18,0,2 / 12 / 11 / 04 / 12 / 10 / 0,5,170.0,34.3,73.9,5.27,31.6
+CAN_cyle_larin,Cyle Larin,Canada,CAN,FW,4,2,2,9,4,2,0,23,20,0,2,1,1,0 / 02 / 01 / 00 / 0,1,96.0,31.8,87.0,5.15,20.6
+CIV_amad_diallo,Amad Diallo,Côte d'Ivoire,CIV,FW,4,2,2,8,4,0,0,73,69,14,17,16,2,0 / 03 / 12 / 10 / 0,5,104.0,33.3,94.5,5.47,21.9
+JPN_ayase_ueda,Ayase Ueda,Japan,JPN,FW,4,4,2,9,4,0,0,35,26,3,4,4,0,2 / 01 / 00 / 01 / 0,2,141.0,33.3,74.3,9.15,36.6
+MAR_soufiane_rahimi,Soufiane Rahimi,Morocco,MAR,FW,6,0,2,6,4,1,0,37,27,3,7,6,0,1 / 00 / 01 / 01 / 13 / 10 / 0,5,137.0,34.6,73.0,4.22,25.3
+USA_malik_tillman,Malik Tillman,USA,USA,MF,5,4,2,8,4,1,0,163,129,35,22,18,6,2 / 16 / 10 / 04 / 05 / 2,20,215.0,32.9,79.1,8.88,44.4
+ALG_riyad_mahrez,Riyad Mahrez,Algeria,ALG,FW,4,3,2,6,3,0,0,147,127,18,6,6,1,1 / 05 / 03 / 03 / 0,4,130.0,31.5,86.4,7.78,31.1
+AUT_marko_arnautovic,Marko Arnautovic,Austria,AUT,FW,4,1,2,3,3,1,0,32,25,1,1,0,0,1 / 00 / 00 / 01 / 0,0,57.0,31.8,78.1,3.94,15.8
+BEL_leandro_trossard,Leandro Trossard,Belgium,BEL,FW,6,6,2,17,3,0,0,199,171,40,17,13,4,1 / 11 / 10 / 00 / 00 / 00 / 0,14,276.0,33.2,85.9,10.52,63.1
+BEL_youri_tielemans,Youri Tielemans,Belgium,BEL,MF,5,5,2,11,3,0,0,255,221,60,7,3,3,0 / 02 / 22 / 03 / 17 / 3,18,256.0,29.8,86.7,12.36,61.8
+CIV_nicolas_pepe,Nicolas Pepe,Côte d'Ivoire,CIV,FW,4,3,2,6,3,1,0,109,93,15,14,10,0,2 / 00 / 05 / 15 / 1,5,154.0,33.8,85.3,6.31,25.2
+EGY_mostafa_zico,Mostafa Zico,Egypt,EGY,MF,5,5,2,8,3,0,0,83,57,13,4,3,2,4 / 16 / 14 / 18 / 01 / 0,9,225.0,32.4,68.7,9.83,49.2
+ESP_mikel_merino,Mikel Merino,Spain,ESP,MF,8,1,2,5,3,0,0,101,89,22,3,3,2,3 / 11 / 05 / 00 / 00 / 01 / 01 / 10 / 0,9,142.0,30.5,88.1,4.02,32.2
+ESP_pedro_porro,Pedro Porro,Spain,ESP,DF,6,6,2,7,3,0,0,420,379,97,6,5,11,3 / 02 / 17 / 26 / 14 / 07 / 1,39,283.0,33.2,90.2,10.5,63.0
+SEN_pape_gueye,Pape Gueye,Senegal,SEN,MF,4,3,2,8,3,1,0,161,138,39,5,3,2,0 / 03 / 25 / 03 / 0,12,114.0,31.5,85.7,7.35,29.4
+SWE_anthony_elanga,Anthony Elanga,Sweden,SWE,FW,4,2,2,3,3,0,0,76,60,15,10,9,0,0 / 00 / 00 / 00 / 0,1,118.0,37.2,78.9,6.07,24.3
+SWE_yasin_ayari,Yasin Ayari,Sweden,SWE,MF,4,4,2,7,3,1,0,107,84,19,11,9,2,5 / 32 / 03 / 02 / 0,18,109.0,30.7,78.5,9.9,39.6
+URU_maxi_araujo,Maxi Araujo,Uruguay,URU,MF,3,3,2,4,3,0,0,57,50,14,14,13,2,0 / 01 / 03 / 1,7,129.0,32.4,87.7,9.21,27.6
+BIH_ermin_mahmic,Ermin Mahmic,Bosnia and Herzegovina,BIH,MF,3,0,2,4,2,1,0,16,12,3,0,0,0,0 / 02 / 03 / 0,1,57.0,31.3,75.0,3.55,10.7
+COL_daniel_munoz,Daniel Munoz,Colombia,COL,DF,5,4,2,3,2,0,0,213,194,24,2,1,4,3 / 12 / 21 / 03 / 02 / 1,14,221.0,31.6,91.1,9.52,47.6
+EGY_emam_ashour,Emam Ashour,Egypt,EGY,MF,5,5,2,10,2,0,0,207,176,27,18,15,0,3 / 20 / 03 / 12 / 11 / 0,9,185.0,33.5,85.0,8.57,42.8
+IRN_ramin_rezaeian,Ramin Rezaeian,IR Iran,IRN,DF,3,3,2,4,2,0,0,98,68,31,5,1,2,4 / 30 / 05 / 1,7,170.0,31.6,69.4,11.66,35.0
+MAR_ounahi,Ounahi,Morocco,MAR,MF,1,1,2,2,2,1,0,44,34,9,5,3,1,0 / 0,2,45.0,30.0,77.3,9.9,9.9
+SEN_habib_diarra,Habib Diarra,Senegal,SEN,MF,3,2,2,3,1,0,0,54,52,11,3,2,1,0 / 03 / 12 / 1,5,92.0,33.3,96.3,6.08,18.2
+JPN_daichi_kamada,Daichi Kamada,Japan,JPN,MF,4,4,2,1,0,1,0,200,170,37,3,1,2,6 / 12 / 23 / 01 / 0,6,128.0,31.4,85.0,9.7,38.8
+ESP_lamine_yamal,Lamine Yamal,Spain,ESP,FW,8,7,1,27,12,0,0,265,225,49,86,77,3,0 / 01 / 01 / 01 / 08 / 32 / 18 / 11 / 1,13,262.0,32.9,84.9,8.03,64.2
+FRA_desire_doue,Desire Doue,France,FRA,FW,8,4,1,13,8,0,0,196,167,35,40,34,1,4 / 01 / 03 / 12 / 02 / 03 / 23 / 11 / 0,12,269.0,33.5,85.2,6.14,49.1
+BEL_kevin_de_bruyne,Kevin De Bruyne,Belgium,BEL,MF,5,5,1,20,7,1,0,185,153,48,13,10,0,3 / 11 / 12 / 11 / 03 / 0,5,204.0,32.2,82.7,9.32,46.6
+SWE_alexander_isak,Alexander Isak,Sweden,SWE,FW,4,4,1,8,7,0,0,81,65,18,7,7,0,2 / 11 / 01 / 01 / 1,5,155.0,32.6,80.2,8.91,35.7
+ARG_julian_alvarez,Julian Alvarez,Argentina,ARG,FW,8,5,1,11,6,0,0,215,183,22,9,6,1,1 / 10 / 00 / 00 / 02 / 13 / 01 / 03 / 0,8,340.0,35.0,85.1,8.92,71.3
+COL_luis_diaz,Luis Diaz,Colombia,COL,FW,5,5,1,19,6,0,0,166,145,22,20,16,3,0 / 02 / 01 / 03 / 03 / 0,4,248.0,35.1,87.3,10.6,53.0
+SWE_viktor_gyokeres,Viktor Gyokeres,Sweden,SWE,FW,4,4,1,12,6,1,0,70,48,10,4,4,0,0 / 01 / 00 / 03 / 1,3,177.0,34.8,68.6,10.71,42.9
+ECU_gonzalo_plata,Gonzalo Plata,Ecuador,ECU,FW,4,4,1,8,5,1,0,147,118,22,23,18,2,3 / 22 / 26 / 10 / 0,12,187.0,32.2,80.3,11.08,44.3
+ESP_alex_baena,Alex Baena,Spain,ESP,MF,7,7,1,12,5,1,0,218,178,39,14,11,1,3 / 04 / 22 / 08 / 21 / 03 / 21 / 1,16,264.0,34.0,81.7,7.91,55.4
+ARG_alexis_mac_allister,Alexis Mac Allister,Argentina,ARG,MF,8,7,1,13,4,1,0,430,393,63,5,3,5,3 / 14 / 26 / 15 / 26 / 13 / 13 / 17 / 1,24,277.0,30.2,91.4,11.32,90.6
+COL_jhon_arias,Jhon Arias,Colombia,COL,MF,5,5,1,9,4,1,0,240,227,44,21,11,3,5 / 24 / 25 / 33 / 16 / 3,18,159.0,31.2,94.6,8.0,40.0
+EGY_mohamed_salah,Mohamed Salah,Egypt,EGY,FW,5,5,1,9,4,0,0,136,112,21,20,15,1,3 / 00 / 00 / 00 / 00 / 0,6,201.0,33.6,82.4,9.83,49.2
+ENG_anthony_gordon,Anthony Gordon,England,ENG,FW,6,5,1,6,4,0,0,113,96,29,34,31,2,0 / 02 / 01 / 09 / 13 / 04 / 0,7,232.0,35.8,85.0,7.28,43.7
+ENG_marcus_rashford,Marcus Rashford,England,ENG,FW,6,3,1,12,4,0,0,104,92,24,17,14,0,0 / 01 / 01 / 03 / 00 / 00 / 0,0,147.0,35.2,88.5,4.8,28.8
+ESP_ferran_torres,Ferran Torres,Spain,ESP,FW,8,1,1,14,4,1,0,86,63,9,11,8,1,1 / 01 / 00 / 00 / 01 / 00 / 00 / 00 / 0,3,197.0,33.6,73.3,4.5,36.0
+MAR_achraf_hakimi,Achraf Hakimi,Morocco,MAR,DF,6,6,1,14,4,1,0,449,402,74,34,24,6,6 / 12 / 03 / 13 / 13 / 16 / 2,28,296.0,35.5,89.5,10.63,63.8
+PAR_mauricio,Mauricio,Paraguay,PAR,MF,4,0,1,4,4,0,0,69,54,8,3,1,4,1 / 03 / 03 / 12 / 1,8,110.0,32.1,78.3,5.57,22.3
+TUR_arda_guler,Arda Guler,Türkiye,TUR,FW,3,3,1,12,4,0,0,198,170,61,20,15,0,5 / 01 / 15 / 2,4,120.0,30.4,85.9,11.21,33.6
+CAN_promise_david,Promise David,Canada,CAN,FW,4,0,1,5,3,0,0,16,8,2,0,0,0,1 / 10 / 03 / 10 / 0,5,41.0,30.1,50.0,2.45,9.8
+COL_jaminton_campaz,Jaminton Campaz,Colombia,COL,FW,3,0,1,6,3,0,0,18,12,4,7,7,0,0 / 00 / 03 / 1,4,67.0,29.8,66.7,3.55,10.6
+CUW_livano_comenencia,Livano Comenencia,Curaçao,CUW,MF,3,3,1,5,3,1,0,62,50,12,8,5,6,1 / 13 / 13 / 0,19,117.0,32.0,80.6,9.6,28.8
+CZE_michal_sadilek,Michal Sadilek,Czechia,CZE,MF,3,2,1,7,3,0,0,84,69,17,0,0,3,2 / 01 / 03 / 0,6,125.0,29.8,82.1,8.07,24.2
+EGY_trezeguet,Trezeguet,Egypt,EGY,FW,4,1,1,8,3,0,0,81,68,7,11,9,2,2 / 11 / 02 / 00 / 0,3,136.0,32.7,84.0,5.86,23.4
+ENG_declan_rice,Declan Rice,England,ENG,MF,7,7,1,6,3,2,0,340,312,80,9,2,10,0 / 00 / 02 / 10 / 00 / 02 / 06 / 3,20,233.0,33.1,91.8,9.54,66.8
+GER_felix_nmecha,Felix Nmecha,Germany,GER,MF,4,4,1,8,3,0,0,131,120,28,14,10,3,4 / 215 / 63 / 02 / 0,24,141.0,35.0,91.6,8.33,33.3
+JOR_ali_olwan,Ali Olwan,Jordan,JOR,FW,3,3,1,6,3,0,0,48,36,7,16,14,3,0 / 02 / 10 / 0,5,138.0,33.4,75.0,11.19,33.6
+JOR_mousa_altamari,Mousa Altamari,Jordan,JOR,FW,3,2,1,8,3,0,0,36,28,7,12,9,0,3 / 00 / 00 / 0,1,120.0,34.6,77.8,7.71,23.1
+KSA_abdulelah_alamri,Abdulelah Alamri,Saudi Arabia,KSA,DF,3,3,1,4,3,1,0,99,81,19,1,0,2,1 / 00 / 03 / 1,15,89.0,31.6,81.8,8.4,25.2
+ALG_amine_gouiri,Amine Gouiri,Algeria,ALG,FW,4,3,1,3,2,0,0,58,51,1,2,2,0,1 / 02 / 10 / 02 / 1,2,131.0,29.5,87.9,6.95,27.8
+ALG_nadhir_benbouali,Nadhir Benbouali,Algeria,ALG,FW,1,0,1,2,2,0,0,8,6,1,0,0,0,2 / 1,2,35.0,30.1,75.0,5.59,5.6
+ARG_lisandro_martinez,Lisandro Martinez,Argentina,ARG,DF,7,7,1,4,2,2,0,450,422,104,10,3,5,2 / 01 / 00 / 05 / 27 / 11 / 02 / 1,27,167.0,31.3,93.8,8.88,62.2
+AUS_connor_metcalfe,Connor Metcalfe,Australia,AUS,MF,4,3,1,5,2,0,0,80,65,19,3,3,2,3 / 01 / 14 / 21 / 0,15,175.0,32.3,81.2,9.63,38.5
+AUS_nestory_irankunda,Nestory Irankunda,Australia,AUS,FW,4,3,1,6,2,0,0,44,32,4,8,7,1,0 / 00 / 00 / 01 / 0,4,129.0,35.1,72.7,6.82,27.3
+AUT_marcel_sabitzer,Marcel Sabitzer,Austria,AUT,MF,4,4,1,5,2,1,0,126,94,30,6,5,1,2 / 01 / 04 / 04 / 2,6,233.0,33.6,74.6,10.34,41.4
+BIH_jovo_lukic,Jovo Lukic,Bosnia and Herzegovina,BIH,FW,2,1,1,3,2,1,0,13,7,0,1,1,0,1 / 00 / 0,0,42.0,32.1,53.8,4.13,8.3
+BRA_neymar_jr,Neymar Jr,Brazil,BRA,FW,2,0,1,3,2,1,0,26,21,10,5,3,0,1 / 02 / 0,0,18.0,27.3,80.8,2.92,5.8
+CIV_franck_kessie,Franck Kessie,Côte d'Ivoire,CIV,MF,4,4,1,4,2,1,0,188,165,35,5,3,0,4 / 23 / 05 / 02 / 0,7,184.0,32.1,87.8,11.04,44.1
+CPV_deroy_duarte,Deroy Duarte,Cabo Verde,CPV,MF,4,2,1,3,2,0,0,101,87,17,0,0,1,2 / 03 / 16 / 33 / 0,8,73.0,30.9,86.1,7.76,31.1
+CPV_sidny_lopes_cabral,Sidny Lopes Cabral,Cabo Verde,CPV,DF,3,3,1,4,2,2,0,105,87,27,16,10,4,5 / 13 / 02 / 1,21,117.0,33.5,82.9,10.32,31.0
+CRO_ante_budimir,Ante Budimir,Croatia,CRO,FW,3,2,1,3,2,0,0,10,6,0,1,0,0,1 / 12 / 01 / 0,2,94.0,32.1,60.0,6.24,18.7
+CRO_ivan_perisic,Ivan Perisic,Croatia,CRO,FW,4,4,1,2,2,2,0,150,132,23,5,3,1,2 / 03 / 13 / 23 / 1,12,183.0,33.5,88.0,10.4,41.6
+CRO_martin_baturina,Martin Baturina,Croatia,CRO,MF,4,4,1,3,2,0,0,93,80,11,16,14,0,1 / 15 / 13 / 20 / 0,11,175.0,33.6,86.0,9.45,37.8
+CRO_petar_sucic,Petar Sucic,Croatia,CRO,MF,4,3,1,3,2,1,0,127,110,19,11,6,2,6 / 14 / 02 / 110 / 1,8,158.0,31.8,86.6,9.86,39.4
+ECU_nilson_angulo,Nilson Angulo,Ecuador,ECU,FW,4,2,1,2,2,0,0,78,63,18,24,22,5,2 / 00 / 03 / 03 / 0,6,136.0,33.8,80.8,6.29,25.1
+ENG_ezri_konsa,Ezri Konsa,England,ENG,DF,8,7,1,3,2,0,0,488,469,84,8,2,9,1 / 13 / 11 / 10 / 01 / 01 / 00 / 02 / 2,34,195.0,32.5,96.1,8.73,69.8
+ESP_fabian_ruiz,Fabian Ruiz,Spain,ESP,MF,8,4,1,8,2,0,0,297,266,60,8,0,2,2 / 20 / 00 / 00 / 00 / 02 / 06 / 21 / 0,9,111.0,30.2,89.6,5.26,42.1
+GER_leroy_sane,Leroy Sane,Germany,GER,MF,4,4,1,6,2,0,0,189,161,19,24,19,1,2 / 22 / 03 / 21 / 0,8,221.0,34.4,85.2,9.52,38.1
+GER_nathaniel_brown,Nathaniel Brown,Germany,GER,DF,3,3,1,3,2,0,0,131,115,22,7,4,2,5 / 26 / 27 / 3,12,129.0,33.8,87.8,11.6,34.8
+GER_nico_schlotterbeck,Nico Schlotterbeck,Germany,GER,DF,2,2,1,2,2,0,0,123,110,30,3,1,7,6 / 12 / 1,11,40.0,31.9,89.4,7.72,15.4
+HAI_wilson_isidor,Wilson Isidor,Haiti,HAI,FW,3,2,1,5,2,0,0,21,18,6,2,2,0,0 / 01 / 02 / 0,4,110.0,33.7,85.7,7.57,22.7
+JPN_keito_nakamura,Keito Nakamura,Japan,JPN,MF,4,4,1,5,2,0,0,117,100,22,10,9,5,4 / 13 / 01 / 12 / 1,10,180.0,33.1,85.5,9.24,36.9
+KOR_hwang_inbeom,Hwang Inbeom,Korea Republic,KOR,MF,3,3,1,4,2,0,0,218,193,38,3,3,3,0 / 03 / 03 / 2,9,97.0,30.6,88.5,10.83,32.5
+KOR_oh_hyeongyu,Oh Hyeongyu,Korea Republic,KOR,FW,3,1,1,4,2,0,0,22,15,1,5,5,0,0 / 01 / 11 / 0,1,64.0,29.7,68.2,5.01,15.0
+MEX_alvaro_fidalgo,Alvaro Fidalgo,Mexico,MEX,MF,3,1,1,3,2,0,0,77,72,19,6,2,2,0 / 01 / 00 / 0,2,87.0,31.4,93.5,5.02,15.1
+NED_jan_paul_van_hecke,Jan Paul Van Hecke,Netherlands,NED,DF,4,4,1,3,2,0,0,360,335,73,3,1,3,2 / 12 / 13 / 17 / 1,25,114.0,31.5,93.1,10.66,42.7
+NED_virgil_van_dijk,Virgil Van Dijk,Netherlands,NED,DF,4,4,1,2,2,0,0,347,330,50,3,1,11,1 / 01 / 00 / 01 / 1,23,100.0,35.1,95.1,9.55,38.2
+NOR_andreas_schjelderup,Andreas Schjelderup,Norway,NOR,MF,6,2,1,3,2,0,0,104,89,16,15,10,2,0 / 03 / 03 / 00 / 01 / 06 / 4,9,137.0,32.8,85.6,5.27,31.6
+NOR_antonio_nusa,Antonio Nusa,Norway,NOR,FW,6,4,1,6,2,1,0,83,62,17,38,35,1,3 / 00 / 00 / 02 / 01 / 01 / 0,4,176.0,34.3,74.7,5.95,35.7
+PAR_julio_enciso,Julio Enciso,Paraguay,PAR,FW,5,5,1,8,2,0,0,68,55,9,33,24,1,5 / 00 / 05 / 21 / 02 / 1,9,237.0,33.9,80.9,9.22,46.1
+RSA_teboho_mokoena,Teboho Mokoena,South Africa,RSA,MF,3,3,1,4,2,2,0,196,176,48,2,1,4,4 / 05 / 23 / 1,17,121.0,31.4,89.8,10.33,31.0
+SEN_iliman_ndiaye,Iliman Ndiaye,Senegal,SEN,FW,3,1,1,3,2,0,0,59,53,8,12,9,3,0 / 00 / 02 / 1,3,74.0,32.6,89.8,4.89,14.7
+SUI_granit_xhaka,Granit Xhaka,Switzerland,SUI,MF,6,6,1,9,2,2,0,470,427,137,14,8,3,1 / 04 / 02 / 03 / 12 / 01 / 0,14,210.0,28.9,90.9,12.13,72.8
+SWE_mattias_svanberg,Mattias Svanberg,Sweden,SWE,MF,2,0,1,3,2,0,0,7,7,1,0,0,1,0 / 01 / 1,2,15.0,26.4,100.0,1.58,3.2
+TUN_hazem_mastouri,Hazem Mastouri,Tunisia,TUN,FW,1,1,1,3,2,0,0,10,7,0,1,1,1,2 / 1,3,39.0,34.8,70.0,10.04,10.0
+USA_auston_trusty,Auston Trusty,USA,USA,DF,2,1,1,3,2,0,0,50,38,8,0,0,4,1 / 01 / 0,5,44.0,31.9,76.0,6.42,12.8
+UZB_abbosbek_fayzullaev,Abbosbek Fayzullaev,Uzbekistan,UZB,MF,3,3,1,3,2,0,0,36,24,5,3,3,2,5 / 15 / 16 / 2,9,141.0,33.9,66.7,8.43,25.3
+UZB_eldor_shomurodov,Eldor Shomurodov,Uzbekistan,UZB,FW,3,3,1,4,2,0,0,72,52,7,9,9,1,1 / 03 / 14 / 2,5,149.0,34.0,72.2,10.07,30.2
+ALG_rafik_belghali,Rafik Belghali,Algeria,ALG,DF,4,4,1,3,1,0,0,183,168,28,8,7,1,3 / 20 / 01 / 16 / 2,10,170.0,33.0,91.8,9.52,38.1
+ARG_cristian_romero,Cristian Romero,Argentina,ARG,DF,7,7,1,3,1,2,0,430,415,89,8,3,10,8 / 31 / 04 / 02 / 22 / 24 / 31 / 0,45,108.0,32.3,96.5,8.24,57.7
+ARG_giovani_lo_celso,Giovani Lo Celso,Argentina,ARG,MF,1,1,1,1,1,0,0,51,47,10,5,1,1,1 / 0,3,23.0,28.9,92.2,7.53,7.5
+AUT_romano_schmid,Romano Schmid,Austria,AUT,MF,4,4,1,2,1,0,0,91,65,18,4,3,0,3 / 04 / 12 / 04 / 2,4,161.0,34.0,71.4,7.85,31.4
+AUT_sasa_kalajdzic,Sasa Kalajdzic,Austria,AUT,FW,3,1,1,3,1,0,0,24,16,1,3,3,0,0 / 00 / 01 / 0,2,62.0,29.7,66.7,3.21,9.6
+BEL_alexis_saelemaekers,Alexis Saelemaekers,Belgium,BEL,MF,4,1,1,4,1,0,0,42,33,10,8,7,0,1 / 11 / 10 / 00 / 0,2,64.0,32.7,78.6,3.06,12.2
+BEL_hans_vanaken,Hans Vanaken,Belgium,BEL,MF,6,3,1,5,1,0,0,164,153,24,3,1,1,1 / 01 / 02 / 01 / 03 / 00 / 0,11,159.0,30.6,93.3,7.1,42.6
+BIH_kerim_alajbegovic,Kerim Alajbegovic,Bosnia and Herzegovina,BIH,FW,4,3,1,4,1,0,0,90,69,23,27,22,2,0 / 00 / 03 / 02 / 0,6,130.0,31.9,76.7,8.25,33.0
+BRA_casemiro,Casemiro,Brazil,BRA,MF,5,5,1,4,1,2,0,224,200,34,5,2,7,6 / 17 / 44 / 03 / 24 / 0,34,116.0,29.3,89.3,9.0,45.0
+BRA_gabriel_martinelli,Gabriel Martinelli,Brazil,BRA,FW,4,1,1,2,1,0,0,65,59,13,4,2,2,0 / 00 / 00 / 00 / 0,5,87.0,34.1,90.8,4.62,18.5
+CAN_nathan_saliba,Nathan Saliba,Canada,CAN,MF,3,2,1,3,1,1,0,93,79,29,6,2,2,1 / 16 / 24 / 0,14,122.0,32.3,84.9,7.88,23.6
+CAN_stephen_eustaquio,Stephen Eustaquio,Canada,CAN,MF,5,4,1,4,1,0,0,281,244,69,5,5,4,2 / 02 / 00 / 06 / 24 / 1,16,210.0,29.8,86.8,10.5,52.5
+COD_brian_cipenga,Brian Cipenga,Congo DR,COD,FW,2,2,1,6,1,0,0,47,28,4,19,17,1,2 / 25 / 0,3,112.0,33.2,59.6,8.88,17.8
+COD_fiston_mayele,Fiston Mayele,Congo DR,COD,FW,2,0,1,5,1,0,0,11,7,0,0,0,0,0 / 00 / 0,1,35.0,32.9,63.6,2.89,5.8
+CPV_helio_varela,Helio Varela,Cabo Verde,CPV,MF,3,0,1,3,1,0,0,29,27,4,9,8,0,0 / 00 / 00 / 0,1,68.0,32.3,93.1,4.62,13.8
+CPV_kevin_pina,Kevin Pina,Cabo Verde,CPV,MF,4,4,1,5,1,1,0,156,134,32,6,5,1,4 / 17 / 24 / 26 / 1,30,116.0,30.1,85.9,9.89,39.6
+CRO_nikola_vlasic,Nikola Vlasic,Croatia,CRO,MF,3,2,1,3,1,0,0,40,33,6,2,2,0,0 / 06 / 18 / 1,5,96.0,32.6,82.5,7.34,22.0
+CRO_petar_musa,Petar Musa,Croatia,CRO,FW,2,2,1,1,1,0,0,11,7,2,1,1,0,3 / 12 / 1,2,61.0,31.4,63.6,6.61,13.2
+CZE_ladislav_krejci,Ladislav Krejci,Czechia,CZE,DF,3,3,1,5,1,1,0,160,135,48,1,0,3,4 / 16 / 23 / 0,16,81.0,29.8,84.4,10.8,32.4
+EGY_mahmoud_saber,Mahmoud Saber,Egypt,EGY,MF,2,1,1,3,1,1,0,34,30,6,1,1,0,3 / 00 / 0,0,30.0,29.5,88.2,3.29,6.6
+EGY_yasser_ibrahim,Yasser Ibrahim,Egypt,EGY,DF,5,4,1,1,1,2,0,260,239,31,3,3,0,3 / 13 / 14 / 16 / 11 / 1,38,181.0,33.4,91.9,10.3,51.5
+GER_jamal_musiala,Jamal Musiala,Germany,GER,MF,4,3,1,6,1,1,0,104,86,19,24,21,2,6 / 23 / 21 / 03 / 1,9,140.0,32.3,82.7,8.39,33.5
+GHA_caleb_yirenkyi,Caleb Yirenkyi,Ghana,GHA,MF,4,3,1,2,1,2,0,70,62,7,2,2,3,6 / 32 / 10 / 01 / 0,11,136.0,31.8,88.6,8.56,34.2
+GHA_derrick_luckassen,Derrick Luckassen,Ghana,GHA,DF,2,2,1,1,1,0,0,125,109,19,0,0,2,0 / 03 / 0,8,39.0,31.8,87.2,9.03,18.1
+IRN_mohammad_mohebbi,Mohammad Mohebbi,IR Iran,IRN,MF,3,3,1,2,1,0,0,69,49,6,3,2,1,2 / 14 / 02 / 0,9,170.0,32.3,71.0,10.26,30.8
+IRQ_aymen_hussein,Aymen Hussein,Iraq,IRQ,FW,2,2,1,3,1,0,0,16,12,2,0,0,0,0 / 00 / 0,2,54.0,31.2,75.0,6.28,12.6
+JOR_nizar_alrashdan,Nizar Alrashdan,Jordan,JOR,MF,3,3,1,2,1,0,0,80,62,14,10,7,4,8 / 110 / 22 / 1,13,103.0,31.1,77.5,10.65,31.9
+JPN_daizen_maeda,Daizen Maeda,Japan,JPN,MF,3,3,1,2,1,0,0,30,28,5,7,4,1,3 / 05 / 12 / 2,4,239.0,35.0,93.3,10.78,32.3
+JPN_junya_ito,Junya Ito,Japan,JPN,MF,4,2,1,3,1,0,0,85,65,15,15,11,1,0 / 03 / 00 / 01 / 0,4,108.0,33.3,76.5,6.11,24.4
+JPN_kaishu_sano,Kaishu Sano,Japan,JPN,MF,3,3,1,1,1,1,0,131,124,22,5,2,5,4 / 12 / 02 / 0,11,114.0,31.1,94.7,11.5,34.5
+MAR_gessime_yassine,Gessime Yassine,Morocco,MAR,MF,3,0,1,2,1,0,0,39,34,5,3,3,0,1 / 02 / 12 / 0,1,43.0,28.6,87.2,3.76,11.3
+MAR_issa_diop,Issa Diop,Morocco,MAR,DF,5,5,1,1,1,3,0,326,299,45,2,0,5,0 / 00 / 00 / 00 / 02 / 1,27,102.0,32.7,91.7,9.61,48.0
+MEX_luis_romo,Luis Romo,Mexico,MEX,MF,4,4,1,3,1,0,0,106,93,23,0,0,1,5 / 12 / 12 / 11 / 0,8,143.0,32.2,87.7,8.2,32.8
+MEX_mateo_chavez,Mateo Chavez,Mexico,MEX,DF,1,1,1,1,1,0,0,26,23,7,3,3,0,2 / 0,2,41.0,31.3,88.5,8.45,8.5
+NED_crysencio,Crysencio,Netherlands,NED,FW,1,1,1,1,1,1,0,28,23,9,4,4,0,2 / 0,1,30.0,34.3,82.1,7.36,7.4
+NED_crysencio_summerville,Crysencio Summerville,Netherlands,NED,FW,3,1,1,1,1,0,0,39,33,10,9,7,1,2 / 01 / 03 / 1,4,101.0,34.7,84.6,6.91,20.7
+NOR_leo_ostigard,Leo Ostigard,Norway,NOR,DF,5,1,1,3,1,0,0,99,84,20,1,0,2,0 / 01 / 13 / 00 / 00 / 0,9,45.0,31.8,84.8,3.68,18.4
+NOR_marcus_holmgren_pedersen,Marcus Holmgren Pedersen,Norway,NOR,DF,4,1,1,1,1,0,0,107,87,16,4,2,0,2 / 01 / 11 / 01 / 0,4,137.0,35.6,81.3,7.44,29.8
+NOR_thelo_aasgaard,Thelo Aasgaard,Norway,NOR,MF,1,1,1,2,1,0,0,43,38,10,2,2,2,4 / 2,6,39.0,29.1,88.4,11.18,11.2
+NZL_finn_surman,Finn Surman,New Zealand,NZL,DF,3,3,1,2,1,0,0,145,135,35,5,0,2,3 / 21 / 13 / 0,21,103.0,33.2,93.1,10.31,30.9
+PAR_matias_galarza,Matias Galarza,Paraguay,PAR,MF,4,4,1,2,1,2,0,113,82,15,8,7,6,8 / 214 / 28 / 110 / 1,22,237.0,31.1,72.6,12.12,48.5
+POR_goncalo_ramos,Goncalo Ramos,Portugal,POR,FW,2,0,1,2,1,0,0,11,10,0,1,1,0,0 / 00 / 0,2,40.0,31.9,90.9,3.21,6.4
+POR_joao_neves,Joao Neves,Portugal,POR,MF,5,4,1,3,1,0,0,261,247,40,6,5,5,1 / 02 / 03 / 07 / 05 / 2,12,197.0,30.6,94.6,10.23,51.1
+POR_nuno_mendes,Nuno Mendes,Portugal,POR,DF,5,5,1,3,1,0,0,282,239,52,26,21,9,5 / 25 / 22 / 24 / 04 / 4,25,160.0,35.2,84.8,7.81,39.0
+POR_rafael_leao,Rafael Leao,Portugal,POR,FW,5,1,1,4,1,0,0,82,71,21,28,26,2,0 / 01 / 00 / 00 / 00 / 0,3,75.0,34.9,86.6,3.7,18.5
+QAT_hassan_alhaydos,Hassan Alhaydos,Qatar,QAT,FW,2,1,1,1,1,0,0,14,10,2,1,1,0,0 / 01 / 0,0,43.0,30.8,71.4,4.15,8.3
+RSA_thapelo_maseko,Thapelo Maseko,South Africa,RSA,FW,3,3,1,8,1,0,0,49,37,6,20,18,3,2 / 03 / 05 / 2,8,159.0,35.2,75.5,9.03,27.1
+SCO_john_mcginn,John McGINN,Scotland,SCO,MF,3,3,1,3,1,0,0,55,47,16,11,7,0,1 / 01 / 12 / 0,4,98.0,30.9,85.5,9.49,28.5
+SEN_ibrahim_mbaye,Ibrahim Mbaye,Senegal,SEN,FW,4,1,1,4,1,0,0,67,63,6,12,12,1,0 / 00 / 01 / 01 / 1,3,104.0,34.7,94.0,4.64,18.6
+TUN_omar_rekik,Omar Rekik,Tunisia,TUN,DF,2,2,1,1,1,0,0,93,77,23,3,0,2,2 / 03 / 0,6,66.0,30.7,82.8,10.24,20.5
+TUR_kaan_ayhan,Kaan Ayhan,Türkiye,TUR,MF,1,0,1,1,1,0,0,3,1,0,0,0,0,0 / 0,0,7.0,30.6,33.3,1.24,1.2
+URU_agustin_canobbio,Agustin Canobbio,Uruguay,URU,MF,3,2,1,4,1,0,1,68,61,15,14,9,1,0 / 08 / 24 / 0,5,162.0,33.4,89.7,9.4,28.2
+USA_alex_freeman,Alex Freeman,USA,USA,DF,5,4,1,4,1,0,0,283,256,73,25,16,3,2 / 16 / 21 / 02 / 06 / 2,23,179.0,34.6,90.5,9.46,47.3
+USA_giovanni_reyna,Giovanni Reyna,USA,USA,MF,5,1,1,2,1,0,0,94,79,18,4,2,0,0 / 00 / 00 / 00 / 01 / 0,3,71.0,27.3,84.0,3.84,19.2
+USA_sebastian_berhalter,Sebastian Berhalter,USA,USA,MF,5,1,1,3,1,1,0,136,114,39,2,2,3,2 / 01 / 04 / 00 / 02 / 0,13,111.0,31.0,83.8,5.63,28.1
+TUR_baris_alper_yilmaz,Baris Alper Yilmaz,Türkiye,TUR,FW,3,2,1,1,0,0,0,38,29,11,10,10,0,1 / 00 / 02 / 0,0,106.0,34.6,76.3,7.06,21.2
+BEL_maxim_de_cuyper,Maxim De Cuyper,Belgium,BEL,DF,6,5,0,10,6,1,0,246,203,40,5,3,7,1 / 10 / 02 / 12 / 08 / 10 / 0,19,234.0,32.9,82.5,9.0,54.0
+ECU_enner_valencia,Enner Valencia,Ecuador,ECU,FW,4,4,0,10,6,0,0,40,33,3,4,4,1,0 / 00 / 01 / 01 / 0,2,108.0,33.1,82.5,7.37,29.5
+COL_gustavo_puerta,Gustavo Puerta,Colombia,COL,DF,5,5,0,14,5,1,0,290,264,55,9,4,2,1 / 13 / 11 / 12 / 12 / 0,17,195.0,31.3,91.0,11.48,57.4
+FRA_michael_olise,Michael Olise,France,FRA,FW,8,8,0,20,5,1,0,417,362,103,47,35,1,2 / 01 / 03 / 01 / 10 / 03 / 04 / 27 / 3,10,388.0,34.7,86.8,10.56,84.5
+BIH_ermedin_demirovic,Ermedin Demirovic,Bosnia and Herzegovina,BIH,FW,4,4,0,4,4,1,0,39,29,9,5,5,0,1 / 02 / 01 / 02 / 1,4,176.0,33.0,74.4,10.11,40.4
+CRO_mateo_kovacic,Mateo Kovacic,Croatia,CRO,MF,4,3,0,5,4,0,0,208,198,39,9,3,2,1 / 06 / 22 / 01 / 1,8,108.0,32.2,95.2,8.13,32.5
+MAR_bilal_el_khannouss,Bilal El Khannouss,Morocco,MAR,MF,6,6,0,6,4,1,0,238,186,45,18,15,2,6 / 32 / 05 / 21 / 11 / 02 / 2,14,226.0,34.6,78.2,8.49,50.9
+ALG_fares_chaibi,Fares Chaibi,Algeria,ALG,MF,4,4,0,9,3,1,0,244,220,35,10,6,0,4 / 13 / 12 / 12 / 0,9,177.0,32.7,90.2,11.38,45.5
+ALG_ibrahim_maza,Ibrahim Maza,Algeria,ALG,MF,4,4,0,11,3,0,0,141,111,25,26,21,1,2 / 06 / 20 / 03 / 0,5,152.0,32.7,78.7,11.12,44.5
+CAN_tani_oluwaseyi,Tani Oluwaseyi,Canada,CAN,FW,5,3,0,8,3,0,0,41,27,5,7,6,2,1 / 00 / 01 / 03 / 06 / 3,8,172.0,34.9,65.9,5.87,29.4
+COL_james_rodriguez,James Rodriguez,Colombia,COL,MF,5,5,0,6,3,0,0,237,199,58,3,3,0,1 / 00 / 02 / 10 / 02 / 1,3,56.0,26.8,84.0,6.73,33.7
+CPV_laros_duarte,Laros Duarte,Cabo Verde,CPV,MF,4,2,0,3,3,0,0,41,33,10,10,9,1,1 / 01 / 11 / 01 / 1,7,66.0,31.8,80.5,5.38,21.5
+ECU_john_yeboah,John Yeboah,Ecuador,ECU,FW,4,4,0,8,3,0,0,104,85,16,15,12,2,2 / 14 / 23 / 02 / 1,7,169.0,33.9,81.7,7.88,31.5
+ESP_marc_cucurella,Marc Cucurella,Spain,ESP,DF,8,8,0,5,3,1,0,474,433,87,6,3,13,1 / 13 / 02 / 12 / 00 / 01 / 08 / 41 / 0,33,363.0,33.3,91.4,11.0,88.0
+MAR_neil_el_aynaoui,Neil El Aynaoui,Morocco,MAR,MF,6,6,0,7,3,0,0,433,405,58,8,7,4,4 / 211 / 58 / 27 / 21 / 16 / 0,34,276.0,34.1,93.5,11.75,70.5
+NOR_martin_odegaard,Martin Odegaard,Norway,NOR,MF,5,5,0,9,3,0,0,367,322,64,17,6,2,4 / 22 / 15 / 13 / 02 / 0,11,302.0,32.5,87.7,12.59,62.9
+NZL_callum_mccowatt,Callum McCOWATT,New Zealand,NZL,MF,3,2,0,4,3,1,0,93,78,11,2,2,2,3 / 04 / 02 / 0,5,110.0,31.7,83.9,6.99,21.0
+POR_bruno_fernandes,Bruno Fernandes,Portugal,POR,MF,5,5,0,9,3,0,0,278,239,62,8,6,1,6 / 27 / 22 / 21 / 03 / 0,14,219.0,32.0,86.0,10.05,50.2
+RSA_evidence_makgopa,Evidence Makgopa,South Africa,RSA,FW,4,2,0,4,3,0,0,29,20,1,3,3,2,0 / 03 / 17 / 00 / 0,4,106.0,32.5,69.0,6.35,25.4
+SCO_scott_mctominay,Scott McTOMINAY,Scotland,SCO,MF,3,3,0,8,3,0,0,96,87,20,7,6,0,1 / 02 / 12 / 1,5,135.0,30.4,90.6,12.12,36.4
+SEN_nicolas_jackson,Nicolas Jackson,Senegal,SEN,FW,4,2,0,7,3,0,0,45,36,7,4,4,0,6 / 11 / 00 / 00 / 0,4,154.0,33.5,80.0,7.03,28.1
+SEN_sadio_mane,Sadio Mane,Senegal,SEN,FW,4,4,0,6,3,0,0,129,106,30,30,27,2,1 / 14 / 20 / 04 / 0,11,204.0,32.3,82.2,10.56,42.2
+URU_federico_vinas,Federico Vinas,Uruguay,URU,FW,3,2,0,6,3,0,0,29,18,1,1,1,1,2 / 00 / 01 / 1,4,102.0,32.2,62.1,6.74,20.2
+ARG_thiago_almada,Thiago Almada,Argentina,ARG,FW,5,3,0,5,2,1,0,170,154,25,6,5,3,2 / 13 / 20 / 01 / 00 / 0,9,137.0,33.3,90.6,6.36,31.8
+AUS_jordan_bos,Jordan Bos,Australia,AUS,DF,4,4,0,5,2,1,0,107,94,15,19,17,2,2 / 04 / 03 / 22 / 0,9,223.0,36.7,87.9,9.23,36.9
+BIH_esmir_bajraktarevic,Esmir Bajraktarevic,Bosnia and Herzegovina,BIH,FW,4,2,0,3,2,0,0,71,58,3,11,11,3,2 / 00 / 02 / 10 / 0,10,145.0,34.8,81.7,7.15,28.6
+BRA_bruno_guimaraes,Bruno Guimaraes,Brazil,BRA,MF,5,5,0,8,2,0,0,200,161,37,6,4,3,4 / 26 / 12 / 04 / 23 / 2,19,158.0,28.9,80.5,10.95,54.7
+BRA_raphinha,Raphinha,Brazil,BRA,FW,2,2,0,3,2,0,0,44,30,3,6,6,0,5 / 01 / 0,1,108.0,33.3,68.2,7.9,15.8
+BRA_rayan,Rayan,Brazil,BRA,FW,4,3,0,5,2,0,0,99,93,11,9,8,1,3 / 02 / 12 / 14 / 1,8,135.0,33.2,93.9,8.36,33.4
+CAN_alistair_johnston,Alistair Johnston,Canada,CAN,DF,5,5,0,5,2,1,0,240,184,67,7,5,6,3 / 01 / 01 / 13 / 02 / 1,29,264.0,35.1,76.7,10.69,53.5
+CAN_tajon_buchanan,Tajon Buchanan,Canada,CAN,FW,5,5,0,6,2,0,0,95,76,15,23,20,1,2 / 04 / 12 / 07 / 15 / 1,8,213.0,34.2,80.0,8.8,44.0
+CIV_elye_wahi,Elye Wahi,Côte d'Ivoire,CIV,FW,3,1,0,3,2,0,0,21,15,2,0,0,0,1 / 10 / 01 / 0,1,63.0,33.2,71.4,4.34,13.0
+COD_nathanael_mbuku,Nathanael Mbuku,Congo DR,COD,MF,3,2,0,3,2,1,0,45,35,14,12,10,0,0 / 05 / 21 / 0,2,74.0,32.4,77.8,6.28,18.8
+COL_davinson_sanchez,Davinson Sanchez,Colombia,COL,DF,5,5,0,6,2,1,0,361,324,80,8,1,6,3 / 02 / 12 / 11 / 13 / 0,32,145.0,33.8,89.8,9.7,48.5
+COL_johan_mojica,Johan Mojica,Colombia,COL,DF,4,4,0,3,2,1,0,202,161,36,1,1,5,1 / 02 / 13 / 11 / 1,21,198.0,33.8,79.7,10.82,43.3
+CPV_diney_borges,Diney Borges,Cabo Verde,CPV,DF,4,4,0,4,2,1,0,195,158,46,4,1,5,4 / 25 / 33 / 05 / 1,29,111.0,31.8,81.0,10.83,43.3
+CRO_igor_matanovic,Igor Matanovic,Croatia,CRO,FW,3,0,0,4,2,0,0,14,11,1,5,5,0,1 / 00 / 04 / 1,1,73.0,30.5,78.6,4.26,12.8
+CRO_marco_pasalic,Marco Pasalic,Croatia,CRO,FW,3,1,0,3,2,0,0,37,23,10,12,10,2,2 / 13 / 10 / 0,5,82.0,33.3,62.2,4.32,13.0
+CUW_tahith_chong,Tahith Chong,Curaçao,CUW,MF,3,3,0,4,2,0,0,61,51,15,20,18,4,1 / 00 / 04 / 1,9,107.0,34.0,83.6,9.11,27.3
+CZE_lukas_cerv,Lukas Cerv,Czechia,CZE,MF,2,2,0,3,2,0,0,42,36,8,5,3,0,1 / 14 / 1,7,53.0,28.7,85.7,9.11,18.2
+EGY_omar_marmoush,Omar Marmoush,Egypt,EGY,FW,5,3,0,11,2,0,0,77,65,17,18,14,2,1 / 10 / 01 / 11 / 00 / 0,5,165.0,35.2,84.4,7.1,35.5
+ENG_djed_spence,Djed Spence,England,ENG,DF,8,4,0,2,2,0,0,201,177,53,18,10,5,1 / 01 / 11 / 16 / 20 / 02 / 14 / 27 / 5,21,214.0,36.2,88.1,5.7,45.6
+ENG_nico_oreilly,Nico Oreilly,England,ENG,DF,7,5,0,7,2,1,0,216,200,41,11,7,6,2 / 01 / 16 / 10 / 02 / 02 / 10 / 0,21,236.0,34.2,92.6,7.79,54.5
+ESP_aymeric_laporte,Aymeric Laporte,Spain,ESP,DF,8,8,0,5,2,1,0,660,618,160,17,0,11,0 / 01 / 00 / 01 / 01 / 01 / 00 / 00 / 0,45,204.0,33.0,93.6,9.95,79.6
+ESP_dani_olmo,Dani Olmo,Spain,ESP,FW,8,6,0,13,2,0,0,229,207,73,30,23,2,0 / 03 / 01 / 04 / 32 / 11 / 03 / 10 / 0,15,266.0,32.2,90.4,7.24,57.9
+ESP_nico_williams,Nico Williams,Spain,ESP,FW,6,0,0,4,2,0,0,50,45,7,13,11,1,0 / 00 / 00 / 00 / 00 / 00 / 0,7,116.0,33.9,90.0,2.77,16.6
+ESP_pau_cubarsi,Pau Cubarsi,Spain,ESP,DF,8,8,0,4,2,1,0,690,668,178,14,0,12,0 / 03 / 12 / 02 / 11 / 01 / 00 / 03 / 1,50,263.0,32.4,96.8,10.74,86.0
+ESP_pedri,Pedri,Spain,ESP,MF,8,5,0,5,2,1,0,469,420,105,20,6,8,4 / 22 / 03 / 13 / 21 / 01 / 02 / 06 / 2,26,291.0,30.5,89.6,8.5,68.0
+FRA_dayot_upamecano,Dayot Upamecano,France,FRA,DF,8,7,0,4,2,0,0,443,409,112,4,2,15,5 / 41 / 10 / 00 / 05 / 24 / 11 / 04 / 1,46,228.0,35.4,92.3,9.2,73.6
+FRA_manu_kone,Manu Kone,France,FRA,MF,5,4,0,6,2,1,0,263,242,43,14,7,6,4 / 26 / 14 / 03 / 22 / 1,18,110.0,30.3,92.0,9.07,45.3
+GER_joshua_kimmich,Joshua Kimmich,Germany,GER,DF,4,4,0,5,2,0,0,368,336,107,3,1,7,1 / 05 / 13 / 23 / 1,24,157.0,31.4,91.3,11.16,44.6
+HAI_ricardo_ade,Ricardo Ade,Haiti,HAI,DF,3,3,0,4,2,0,0,136,121,31,3,1,3,2 / 03 / 02 / 1,13,95.0,30.7,89.0,9.61,28.8
+IRN_mehdi_taremi,Mehdi Taremi,IR Iran,IRN,FW,3,3,0,5,2,0,0,71,58,4,11,10,2,1 / 02 / 03 / 1,4,156.0,34.0,81.7,10.14,30.4
+IRN_saeid_ezatolahi,Saeid Ezatolahi,IR Iran,IRN,MF,3,3,0,6,2,2,0,99,78,24,4,2,4,5 / 34 / 25 / 3,27,65.0,26.7,78.8,10.95,32.8
+JPN_yukinari_sugawara,Yukinari Sugawara,Japan,JPN,DF,4,1,0,2,2,0,0,73,52,11,1,1,0,0 / 00 / 01 / 02 / 0,5,72.0,32.6,71.2,4.69,18.8
+KOR_lee_jaesung,Lee Jaesung,Korea Republic,KOR,MF,2,2,0,2,2,0,0,59,46,5,0,0,0,1 / 05 / 3,5,85.0,29.4,78.0,7.27,14.5
+KSA_abdullah_alhamddan,Abdullah Alhamddan,Saudi Arabia,KSA,FW,3,0,0,2,2,0,0,22,16,3,2,2,0,0 / 00 / 01 / 0,0,70.0,31.6,72.7,3.58,10.7
+KSA_mohamed_kanno,Mohamed Kanno,Saudi Arabia,KSA,MF,3,2,0,3,2,1,0,104,97,24,3,3,2,2 / 20 / 010 / 3,10,88.0,31.8,93.3,8.5,25.5
+MAR_ayoub_el_kaabi,Ayoub El Kaabi,Morocco,MAR,FW,1,1,0,3,2,0,0,10,7,0,3,3,0,6 / 1,1,59.0,32.3,70.0,8.71,8.7
+NED_donyell_malen,Donyell Malen,Netherlands,NED,FW,3,3,0,4,2,0,0,34,27,4,15,13,0,0 / 00 / 00 / 0,1,81.0,31.6,79.4,6.3,18.9
+NED_micky_van_de_ven,Micky Van De Ven,Netherlands,NED,DF,3,3,0,3,2,1,0,117,105,19,4,3,2,2 / 04 / 13 / 0,8,92.0,36.8,89.7,9.11,27.3
+NED_tijjani_reijnders,Tijjani Reijnders,Netherlands,NED,MF,3,3,0,4,2,0,0,67,53,12,2,1,1,0 / 02 / 01 / 0,4,95.0,30.1,79.1,7.77,23.3
+NZL_chris_wood,Chris Wood,New Zealand,NZL,FW,3,3,0,5,2,0,0,47,36,2,2,2,0,1 / 00 / 01 / 0,0,144.0,31.9,76.6,10.4,31.2
+PAN_ismael_diaz,Ismael Diaz,Panama,PAN,MF,2,0,0,6,2,0,0,15,13,5,2,2,0,0 / 01 / 0,2,37.0,31.8,86.7,3.08,6.2
+QAT_edmilson_junior,Edmilson Junior,Qatar,QAT,FW,3,3,0,3,2,0,0,41,33,8,5,5,1,3 / 01 / 11 / 0,8,97.0,32.7,80.5,7.96,23.9
+RSA_oswin_appollis,Oswin Appollis,South Africa,RSA,FW,4,3,0,4,2,0,0,99,82,15,10,7,1,1 / 11 / 13 / 12 / 1,6,182.0,32.2,82.8,7.68,30.7
+SUI_denis_zakaria,Denis Zakaria,Switzerland,SUI,MF,4,4,0,5,2,2,0,185,160,30,12,9,9,2 / 24 / 33 / 12 / 1,23,168.0,33.3,86.5,9.88,39.5
+SUI_fabian_rieder,Fabian Rieder,Switzerland,SUI,MF,5,3,0,7,2,0,0,87,71,10,8,7,1,0 / 02 / 06 / 13 / 14 / 1,7,179.0,32.8,81.6,7.79,38.9
+TUR_hakan_calhanoglu,Hakan Calhanoglu,Türkiye,TUR,MF,2,2,0,11,2,0,0,190,171,43,5,0,3,2 / 06 / 1,6,72.0,30.1,90.0,12.0,24.0
+TUR_merih_demiral,Merih Demiral,Türkiye,TUR,DF,2,2,0,6,2,0,0,124,119,13,2,2,2,1 / 03 / 0,14,57.0,33.8,96.0,10.61,21.2
+URU_federico_valverde,Federico Valverde,Uruguay,URU,MF,3,3,0,10,2,0,0,120,98,29,7,3,2,1 / 03 / 13 / 1,6,99.0,34.9,81.7,8.64,25.9
+URU_nicolas_de_la_cruz,Nicolas De La Cruz,Uruguay,URU,MF,3,0,0,4,2,1,0,55,45,11,2,0,1,0 / 01 / 12 / 1,8,65.0,29.9,81.8,4.04,12.1
+USA_christian_pulisic,Christian Pulisic,USA,USA,FW,4,3,0,4,2,0,0,81,71,18,29,20,0,1 / 01 / 02 / 01 / 1,2,137.0,33.7,87.7,7.36,29.4
+ALG_houssem_aouar,Houssem Aouar,Algeria,ALG,MF,3,2,0,3,1,0,0,84,79,13,6,3,0,0 / 02 / 21 / 0,3,83.0,31.5,94.0,7.05,21.1
+ARG_leandro_paredes,Leandro Paredes,Argentina,ARG,MF,7,4,0,4,1,2,0,565,532,115,17,4,2,0 / 00 / 02 / 04 / 14 / 03 / 23 / 1,24,148.0,30.2,94.2,7.75,54.3
+ARG_nico_gonzalez,Nico Gonzalez,Argentina,ARG,MF,7,1,0,7,1,0,0,109,90,8,18,14,4,0 / 00 / 04 / 21 / 01 / 02 / 00 / 0,10,153.0,33.5,82.6,4.7,32.9
+ARG_rodrigo_de_paul,Rodrigo De Paul,Argentina,ARG,MF,7,6,0,2,1,1,0,327,300,48,10,3,3,5 / 32 / 13 / 11 / 01 / 00 / 01 / 0,12,286.0,32.2,91.7,7.79,54.5
+AUS_ajdin_hrustic,Ajdin Hrustic,Australia,AUS,FW,2,0,0,3,1,0,0,31,27,1,1,1,1,0 / 01 / 0,2,58.0,30.2,87.1,5.73,11.5
+AUS_aziz_behich,Aziz Behich,Australia,AUS,DF,3,2,0,1,1,0,0,82,60,14,5,1,2,2 / 04 / 23 / 1,7,105.0,32.9,73.2,8.95,26.9
+AUS_cristian_volpato,Cristian Volpato,Australia,AUS,FW,3,2,0,4,1,0,0,66,52,13,24,20,1,1 / 01 / 02 / 1,3,94.0,29.8,78.8,6.9,20.7
+AUS_harry_souttar,Harry Souttar,Australia,AUS,DF,4,4,0,1,1,1,0,199,171,41,3,1,2,2 / 00 / 01 / 00 / 0,24,82.0,30.7,85.9,10.76,43.0
+AUS_jackson_irvine,Jackson Irvine,Australia,AUS,MF,4,2,0,3,1,1,0,124,103,20,4,2,0,0 / 00 / 03 / 11 / 0,8,125.0,29.9,83.1,7.87,31.5
+AUS_mohamed_toure,Mohamed Toure,Australia,AUS,FW,3,2,0,4,1,0,0,16,12,2,8,7,0,1 / 12 / 10 / 0,2,79.0,35.8,75.0,6.5,19.5
+AUS_tete_yengi,Tete Yengi,Australia,AUS,FW,2,0,0,1,1,0,0,5,3,0,1,1,0,3 / 20 / 0,4,20.0,31.6,60.0,2.07,4.1
+BEL_arthur_theate,Arthur Theate,Belgium,BEL,DF,3,2,0,5,1,0,0,164,153,28,0,0,5,0 / 02 / 01 / 0,14,82.0,31.6,93.3,9.07,27.2
+BEL_brandon_mechele,Brandon Mechele,Belgium,BEL,DF,6,6,0,5,1,1,0,399,369,75,15,1,13,3 / 20 / 01 / 01 / 02 / 04 / 0,38,227.0,30.8,92.5,11.4,68.4
+BEL_dodi_lukebakio,Dodi Lukebakio,Belgium,BEL,FW,3,1,0,7,1,0,0,55,44,10,17,15,0,1 / 01 / 01 / 0,2,101.0,33.7,80.0,6.75,20.2
+BEL_jeremy_doku,Jeremy Doku,Belgium,BEL,FW,5,4,0,3,1,0,0,90,74,26,53,48,3,2 / 01 / 00 / 00 / 06 / 1,9,172.0,34.7,82.2,7.04,35.2
+BEL_nicolas_raskin,Nicolas Raskin,Belgium,BEL,MF,6,3,0,2,1,0,0,230,197,55,3,1,1,1 / 02 / 22 / 02 / 04 / 27 / 1,17,128.0,31.9,85.7,7.48,44.9
+BEL_thomas_meunier,Thomas Meunier,Belgium,BEL,DF,3,2,0,2,1,0,0,116,98,15,5,2,0,3 / 01 / 02 / 0,17,157.0,33.0,84.5,9.05,27.1
+BEL_timothy_castagne,Timothy Castagne,Belgium,BEL,DF,6,5,0,3,1,1,0,263,230,68,3,1,9,3 / 00 / 01 / 09 / 44 / 12 / 1,28,335.0,32.6,87.5,10.86,65.2
+BIH_amar_dedic,Amar Dedic,Bosnia and Herzegovina,BIH,DF,3,3,0,2,1,1,0,99,80,19,15,12,4,4 / 12 / 06 / 2,16,141.0,32.5,80.8,10.2,30.6
+BIH_amar_memic,Amar Memic,Bosnia and Herzegovina,BIH,MF,4,2,0,3,1,0,0,52,39,4,9,6,4,2 / 03 / 21 / 11 / 0,9,152.0,33.9,75.0,6.87,27.5
+BIH_ivan_sunjic,Ivan Sunjic,Bosnia and Herzegovina,BIH,MF,4,3,0,1,1,0,0,102,88,21,1,0,0,1 / 04 / 02 / 04 / 0,4,113.0,31.2,86.3,6.53,26.1
+BRA_danilo_santos,Danilo Santos,Brazil,BRA,MF,4,0,0,2,1,0,0,30,23,6,1,0,0,0 / 00 / 00 / 08 / 0,2,43.0,27.9,76.7,2.11,8.5
+BRA_igor_thiago,Igor Thiago,Brazil,BRA,FW,1,1,0,2,1,0,0,5,4,0,2,2,1,2 / 2,3,43.0,33.2,80.0,7.5,7.5
+BRA_lucas_paqueta,Lucas Paqueta,Brazil,BRA,MF,4,4,0,5,1,0,0,190,162,43,5,5,2,11 / 24 / 13 / 12 / 1,13,123.0,30.9,85.3,6.89,27.6
+CAN_ali_ahmed,Ali Ahmed,Canada,CAN,FW,4,3,0,3,1,0,0,65,51,15,9,7,1,2 / 13 / 00 / 08 / 0,6,172.0,34.1,78.5,6.99,27.9
+CAN_derek_cornelius,Derek Cornelius,Canada,CAN,DF,4,4,0,5,1,1,0,170,151,35,0,0,3,4 / 31 / 02 / 12 / 0,32,106.0,30.7,88.8,8.39,33.6
+CAN_luc_de_fougerolles,Luc De Fougerolles,Canada,CAN,DF,5,4,0,3,1,2,0,191,170,43,8,0,4,3 / 20 / 05 / 12 / 12 / 0,43,174.0,32.8,89.0,8.88,44.4
+CAN_richie_laryea,Richie Laryea,Canada,CAN,DF,5,5,0,2,1,1,0,202,167,56,15,6,5,6 / 21 / 11 / 03 / 12 / 0,18,231.0,35.2,82.7,9.21,46.1
+CIV_ange_yoan_bonny,Ange-Yoan Bonny,Côte d'Ivoire,CIV,FW,4,3,0,1,1,0,0,30,26,3,2,2,1,0 / 03 / 11 / 12 / 2,8,113.0,32.9,86.7,6.74,27.0
+CIV_emmanuel_agbadou,Emmanuel Agbadou,Côte d'Ivoire,CIV,DF,3,3,0,3,1,0,0,154,142,25,2,0,4,5 / 23 / 24 / 0,15,72.0,34.4,92.2,9.51,28.5
+CIV_seko_fofana,Seko Fofana,Côte d'Ivoire,CIV,MF,2,1,0,5,1,1,0,45,38,4,0,0,0,0 / 00 / 0,6,54.0,31.8,84.4,5.81,11.6
+COD_edo_kayembe,Edo Kayembe,Congo DR,COD,MF,3,2,0,2,1,0,0,41,35,6,4,4,2,7 / 31 / 02 / 0,7,86.0,31.3,85.4,6.86,20.6
+COD_meschack_elia,Meschack Elia,Congo DR,COD,FW,2,0,0,2,1,0,0,14,13,3,5,3,0,1 / 01 / 0,2,41.0,34.3,92.9,3.27,6.5
+COL_jefferson_lerma,Jefferson Lerma,Colombia,COL,MF,5,5,0,5,1,0,0,274,242,50,6,1,1,2 / 01 / 00 / 01 / 02 / 1,19,170.0,32.5,88.3,9.91,49.5
+COL_jhon_cordoba,Jhon Cordoba,Colombia,COL,FW,3,2,0,2,1,0,0,12,9,0,0,0,0,0 / 01 / 00 / 0,1,33.0,32.1,75.0,3.29,9.9
+COL_richard_rios,Richard Rios,Colombia,COL,MF,5,0,0,5,1,1,0,56,47,7,6,3,2,2 / 12 / 04 / 15 / 13 / 0,11,111.0,31.8,83.9,3.96,19.8
+CPV_jamiro_monteiro,Jamiro Monteiro,Cabo Verde,CPV,MF,4,3,0,5,1,0,0,106,87,8,7,7,4,2 / 21 / 01 / 07 / 2,10,109.0,30.8,82.1,8.12,32.5
+CPV_willy_semedo,Willy Semedo,Cabo Verde,CPV,MF,3,1,0,3,1,0,0,33,30,1,9,9,1,3 / 11 / 00 / 0,7,90.0,29.8,90.9,5.93,17.8
+CRO_mario_pasalic,Mario Pasalic,Croatia,CRO,MF,4,1,0,4,1,0,0,50,45,9,1,1,1,4 / 02 / 00 / 01 / 0,4,78.0,31.9,90.0,4.08,16.3
+CUW_juninho_bacuna,Juninho Bacuna,Curaçao,CUW,MF,3,3,0,5,1,2,0,75,60,18,20,18,2,3 / 03 / 111 / 2,10,142.0,32.1,80.0,9.58,28.7
+CUW_leandro_bacuna,Leandro Bacuna,Curaçao,CUW,MF,3,3,0,6,1,1,0,125,108,25,11,9,4,7 / 31 / 03 / 1,14,88.0,31.8,86.4,9.82,29.5
+CUW_sontje_hansen,Sontje Hansen,Curaçao,CUW,FW,1,1,0,1,1,0,0,6,5,0,1,1,0,2 / 1,2,26.0,33.1,83.3,4.91,4.9
+CZE_adam_hlozek,Adam Hlozek,Czechia,CZE,FW,3,2,0,3,1,0,0,26,18,4,8,6,0,1 / 11 / 01 / 0,1,94.0,32.7,69.2,6.47,19.4
+CZE_patrik_schick,Patrik Schick,Czechia,CZE,FW,3,2,0,2,1,0,0,28,24,2,3,3,0,0 / 04 / 10 / 0,2,76.0,29.0,85.7,7.61,22.8
+ECU_kevin_rodriguez,Kevin Rodriguez,Ecuador,ECU,FW,4,0,0,6,1,0,0,27,23,4,4,2,0,0 / 01 / 00 / 00 / 0,3,89.0,33.4,85.2,3.78,15.1
+ECU_moises_caicedo,Moises Caicedo,Ecuador,ECU,MF,4,4,0,4,1,1,0,295,264,56,4,3,3,5 / 26 / 34 / 13 / 1,22,134.0,34.5,89.5,10.59,42.4
+ECU_pedro_vite,Pedro Vite,Ecuador,ECU,MF,4,4,0,4,1,0,0,297,269,75,5,3,5,4 / 25 / 113 / 54 / 1,22,177.0,30.9,90.6,10.84,43.4
+ECU_willian_pacho,Willian Pacho,Ecuador,ECU,DF,4,4,0,1,1,0,0,238,217,32,6,1,3,2 / 03 / 21 / 01 / 1,29,119.0,32.9,91.2,8.84,35.3
+EGY_ahmed_fatouh,Ahmed Fatouh,Egypt,EGY,DF,3,3,0,1,1,1,0,182,163,47,4,4,2,5 / 24 / 33 / 0,14,166.0,30.7,89.6,10.95,32.9
+EGY_ramy_rabia,Ramy Rabia,Egypt,EGY,DF,5,3,0,1,1,0,0,244,224,37,8,1,5,0 / 04 / 02 / 06 / 03 / 1,21,128.0,31.4,91.8,8.19,40.9
+EGY_zizo,Zizo,Egypt,EGY,FW,4,0,0,3,1,0,0,27,23,4,2,2,1,0 / 00 / 02 / 00 / 0,2,50.0,32.7,85.2,2.33,9.3
+ENG_elliot_anderson,Elliot Anderson,England,ENG,MF,8,7,0,7,1,1,0,445,396,89,9,2,9,6 / 34 / 14 / 14 / 05 / 23 / 18 / 23 / 1,43,282.0,29.9,89.0,9.84,78.7
+ENG_ivan_toney,Ivan Toney,England,ENG,FW,2,1,0,2,1,0,0,21,15,5,0,0,0,0 / 05 / 0,0,40.0,28.3,71.4,4.56,9.1
+ENG_morgan_rogers,Morgan Rogers,England,ENG,MF,7,3,0,3,1,0,0,121,102,23,13,9,0,2 / 10 / 04 / 20 / 01 / 00 / 04 / 0,7,227.0,33.6,84.3,6.72,47.0
+ENG_noni_madueke,Noni Madueke,England,ENG,FW,5,4,0,6,1,0,0,94,82,23,22,20,1,0 / 01 / 00 / 02 / 01 / 1,2,147.0,34.3,87.2,6.12,30.6
+FRA_adrien_rabiot,Adrien Rabiot,France,FRA,MF,7,7,0,9,1,1,0,351,323,88,17,4,10,2 / 23 / 22 / 10 / 03 / 19 / 46 / 0,29,248.0,30.8,92.0,10.18,71.3
+FRA_jean_philippe_mateta,Jean-Philippe Mateta,France,FRA,FW,3,0,0,3,1,0,0,2,2,0,1,1,0,1 / 01 / 00 / 0,0,23.0,30.3,100.0,1.57,4.7
+FRA_lucas_digne,Lucas Digne,France,FRA,DF,6,5,0,2,1,0,0,283,252,67,5,1,7,0 / 01 / 02 / 23 / 01 / 11 / 0,21,211.0,31.2,89.0,8.77,52.6
+FRA_rayan_cherki,Rayan Cherki,France,FRA,MF,7,1,0,1,1,0,0,104,89,17,6,5,1,1 / 01 / 10 / 01 / 00 / 00 / 00 / 0,2,105.0,30.8,85.6,2.96,20.8
+GER_david_raum,David Raum,Germany,GER,DF,2,1,0,1,1,0,0,52,44,10,2,2,1,2 / 16 / 1,5,85.0,33.7,84.6,6.85,13.7
+GER_florian_wirtz,Florian Wirtz,Germany,GER,MF,4,4,0,10,1,0,0,271,223,49,25,21,1,3 / 26 / 12 / 13 / 3,14,229.0,33.0,82.3,11.6,46.4
+GER_jonathan_tah,Jonathan Tah,Germany,GER,DF,4,4,0,1,1,0,0,375,364,64,4,4,1,1 / 03 / 12 / 20 / 0,19,119.0,32.9,97.1,10.65,42.6
+GER_nadiem_amiri,Nadiem Amiri,Germany,GER,MF,2,0,0,2,1,0,0,20,17,5,0,0,0,0 / 00 / 0,0,26.0,29.6,85.0,2.72,5.4
+GER_waldemar_anton,Waldemar Anton,Germany,GER,DF,2,0,0,1,1,0,0,30,29,13,2,2,0,4 / 23 / 1,5,35.0,33.3,96.7,3.67,7.3
+GHA_jonas_adjetey,Jonas Adjetey,Ghana,GHA,DF,3,3,0,2,1,0,0,120,105,14,2,0,3,3 / 23 / 11 / 0,13,87.0,31.0,87.5,8.75,26.3
+HAI_dominique_simon,Dominique Simon,Haiti,HAI,MF,2,0,0,1,1,0,0,30,22,4,2,2,1,1 / 00 / 0,4,36.0,30.5,73.3,3.94,7.9
+HAI_duckens_nazon,Duckens Nazon,Haiti,HAI,FW,1,0,0,1,1,0,0,3,1,0,2,2,0,0 / 0,0,8.0,27.7,33.3,2.6,2.6
+HAI_frantzdy_pierrot,Frantzdy Pierrot,Haiti,HAI,FW,3,2,0,3,1,1,0,17,13,0,2,2,0,0 / 00 / 00 / 0,1,61.0,30.5,76.5,5.99,18.0
+HAI_ruben_providence,Ruben Providence,Haiti,HAI,FW,3,3,0,4,1,0,0,48,42,5,14,13,0,2 / 00 / 07 / 1,2,115.0,34.0,87.5,8.0,24.0
+IRN_arya_yousefi,Arya Yousefi,IR Iran,IRN,DF,1,1,0,1,1,0,0,18,16,2,2,2,1,0 / 0,2,31.0,30.6,88.9,5.81,5.8
+IRN_hossein_kanani,Hossein Kanani,IR Iran,IRN,DF,2,2,0,1,1,1,0,34,33,9,2,0,1,3 / 00 / 0,6,27.0,28.1,97.1,7.37,14.7
+IRN_milad_mohammadi,Milad Mohammadi,IR Iran,IRN,DF,3,2,0,1,1,0,0,80,66,17,11,9,3,4 / 12 / 06 / 2,13,142.0,30.7,82.5,8.67,26.0
+IRQ_ali_jasim,Ali Jasim,Iraq,IRQ,FW,2,2,0,4,1,0,0,36,29,7,3,3,1,3 / 13 / 0,3,92.0,29.6,80.6,7.85,15.7
+JOR_mahmoud_almardi,Mahmoud Almardi,Jordan,JOR,FW,3,1,0,1,1,0,0,39,32,9,7,7,0,0 / 02 / 02 / 0,0,87.0,30.1,82.1,6.29,18.9
+JOR_odeh_fakhoury,Odeh Fakhoury,Jordan,JOR,FW,3,2,0,2,1,0,0,21,17,3,4,4,2,3 / 10 / 01 / 0,4,98.0,34.5,81.0,6.24,18.7
+JPN_takehiro_tomiyasu,Takehiro Tomiyasu,Japan,JPN,DF,3,2,0,1,1,0,0,127,109,30,2,2,2,0 / 03 / 01 / 0,13,53.0,30.2,85.8,7.01,21.0
+KOR_cho_guesung,Cho Guesung,Korea Republic,KOR,FW,2,0,0,2,1,1,0,7,4,0,0,0,0,0 / 00 / 0,2,22.0,30.5,57.1,2.2,4.4
+KOR_lee_kangin,Lee Kangin,Korea Republic,KOR,MF,3,3,0,4,1,1,0,159,140,32,15,15,0,3 / 02 / 01 / 0,0,69.0,28.8,88.1,9.48,28.4
+KOR_park_jinseob,Park Jinseob,Korea Republic,KOR,DF,2,0,0,1,1,0,0,52,49,4,0,0,0,0 / 00 / 0,6,13.0,26.0,94.2,2.49,5.0
+KOR_son_heungmin,Son Heungmin,Korea Republic,KOR,FW,3,2,0,7,1,0,0,58,49,6,6,5,0,0 / 01 / 00 / 0,1,96.0,35.2,84.5,6.25,18.8
+KOR_yang_hyunjun,Yang Hyunjun,Korea Republic,KOR,MF,1,0,0,1,1,0,0,13,9,0,0,0,0,3 / 0,0,21.0,32.9,69.2,2.94,2.9
+KSA_mohammed_abu_alshamat,Mohammed Abu Alshamat,Saudi Arabia,KSA,DF,3,1,0,1,1,0,0,64,51,8,1,0,0,2 / 04 / 10 / 0,3,87.0,31.3,79.7,5.71,17.1
+MAR_ayoube_amaimouni,Ayoube Amaimouni,Morocco,MAR,FW,2,0,0,2,1,0,0,9,8,0,6,6,0,1 / 10 / 0,1,35.0,30.0,88.9,2.3,4.6
+MAR_azzedine_ounahi,Azzedine Ounahi,Morocco,MAR,MF,5,4,0,3,1,0,0,271,247,56,24,17,1,0 / 01 / 01 / 00 / 02 / 0,3,221.0,33.3,91.1,8.71,43.5
+MAR_brahim_diaz,Brahim Diaz,Morocco,MAR,FW,6,6,0,6,1,0,0,165,142,24,33,29,2,1 / 00 / 00 / 02 / 12 / 02 / 0,7,225.0,33.1,86.1,8.17,49.0
+MEX_brian_gutierrez,Brian Gutierrez,Mexico,MEX,MF,4,2,0,6,1,1,0,60,53,13,5,3,2,1 / 01 / 02 / 02 / 1,3,112.0,34.8,88.3,6.11,24.5
+MEX_cesar_montes,Cesar Montes,Mexico,MEX,DF,4,4,0,1,1,0,1,170,156,32,1,0,1,0 / 02 / 11 / 00 / 0,18,84.0,30.8,91.8,7.78,31.1
+MEX_jorge_sanchez,Jorge Sanchez,Mexico,MEX,DF,4,4,0,1,1,1,0,131,121,31,8,5,1,2 / 05 / 24 / 03 / 1,12,223.0,32.6,92.4,10.66,42.6
+MEX_obed_vargas,Obed Vargas,Mexico,MEX,MF,3,0,0,1,1,0,0,22,20,5,5,3,0,0 / 01 / 00 / 0,1,47.0,31.5,90.9,3.35,10.0
+MEX_roberto_alvarado,Roberto Alvarado,Mexico,MEX,FW,5,5,0,5,1,0,0,201,163,36,12,10,4,4 / 21 / 11 / 01 / 03 / 2,13,185.0,33.2,81.1,10.06,50.3
+MEX_santiago_gimenez,Santiago Gimenez,Mexico,MEX,FW,4,0,0,2,1,0,0,13,7,0,2,2,0,0 / 00 / 01 / 00 / 0,0,40.0,32.1,53.8,2.8,11.2
+NED_denzel_dumfries,Denzel Dumfries,Netherlands,NED,DF,4,4,0,5,1,0,0,179,147,23,7,4,0,1 / 02 / 03 / 02 / 1,12,183.0,34.3,82.1,10.86,43.5
+NED_teun_koopmeiners,Teun Koopmeiners,Netherlands,NED,MF,4,0,0,2,1,0,0,63,54,18,0,0,0,2 / 03 / 12 / 03 / 1,6,57.0,29.7,85.7,4.19,16.8
+NOR_jorgen_strand_larsen,Jorgen Strand Larsen,Norway,NOR,FW,2,1,0,2,1,0,0,24,18,0,0,0,0,1 / 00 / 0,1,47.0,31.1,75.0,5.85,11.7
+NOR_kristian_thorstvedt,Kristian Thorstvedt,Norway,NOR,MF,2,1,0,3,1,0,0,24,19,5,3,3,0,2 / 02 / 0,0,44.0,27.9,79.2,4.73,9.5
+NOR_kristoffer_ajer,Kristoffer Ajer,Norway,NOR,DF,5,5,0,2,1,0,0,273,256,51,12,3,10,1 / 02 / 12 / 13 / 06 / 2,36,150.0,35.1,93.8,10.97,54.8
+NOR_oscar_bobb,Oscar Bobb,Norway,NOR,MF,6,1,0,4,1,0,0,111,102,11,11,11,2,1 / 01 / 12 / 02 / 11 / 03 / 0,7,136.0,34.2,91.9,4.87,29.2
+NZL_liberato_cacace,Liberato Cacace,New Zealand,NZL,DF,3,3,0,1,1,0,0,88,75,21,8,4,4,2 / 22 / 13 / 1,13,111.0,29.7,85.2,8.78,26.3
+NZL_tyler_bindon,Tyler Bindon,New Zealand,NZL,DF,3,1,0,2,1,0,0,68,49,16,3,3,2,0 / 00 / 01 / 0,10,48.0,31.7,72.1,4.39,13.2
+PAN_amir_murillo,Amir Murillo,Panama,PAN,DF,3,3,0,5,1,0,0,112,88,26,14,13,0,7 / 42 / 02 / 0,9,156.0,34.1,78.6,10.59,31.8
+PAN_carlos_harvey,Carlos Harvey,Panama,PAN,DF,3,3,0,5,1,1,0,107,85,21,8,8,5,7 / 24 / 03 / 1,16,118.0,32.8,79.4,11.19,33.6
+PAN_cecilio_waterman,Cecilio Waterman,Panama,PAN,FW,2,1,0,2,1,0,0,10,7,1,0,0,0,1 / 00 / 0,0,34.0,30.3,70.0,4.39,8.8
+PAN_cesar_blackman,Cesar Blackman,Panama,PAN,DF,2,2,0,2,1,1,0,79,69,9,5,5,1,4 / 13 / 0,7,64.0,32.9,87.3,9.17,18.3
+PAN_jose_luis_rodriguez,Jose Luis Rodriguez,Panama,PAN,MF,3,3,0,3,1,0,0,48,35,8,12,8,0,4 / 15 / 16 / 2,4,109.0,32.3,72.9,8.63,25.9
+PAN_tomas_rodriguez,Tomas Rodriguez,Panama,PAN,FW,2,1,0,1,1,0,0,9,7,1,0,0,0,0 / 00 / 0,2,32.0,31.4,77.8,3.02,6.0
+PAR_diego_gomez,Diego Gomez,Paraguay,PAR,MF,4,4,0,6,1,2,0,101,80,17,7,5,8,8 / 14 / 18 / 47 / 2,28,179.0,32.7,79.2,9.33,37.3
+PAR_gustavo_caballero,Gustavo Caballero,Paraguay,PAR,MF,2,0,0,1,1,0,0,8,5,1,5,4,0,4 / 04 / 1,2,57.0,34.7,62.5,6.21,12.4
+PAR_gustavo_gomez,Gustavo Gomez,Paraguay,PAR,DF,5,5,0,2,1,0,0,91,80,8,0,0,2,1 / 10 / 02 / 22 / 20 / 0,27,109.0,32.3,87.9,9.82,49.1
+PAR_juan_jose_caceres,Juan Jose Caceres,Paraguay,PAR,DF,5,5,0,2,1,1,0,129,80,27,11,11,4,11 / 313 / 45 / 25 / 15 / 1,25,193.0,33.9,62.0,9.73,48.7
+PAR_junior_alonso,Junior Alonso,Paraguay,PAR,DF,5,4,0,3,1,1,0,116,69,24,2,1,5,4 / 02 / 00 / 07 / 42 / 0,22,123.0,31.3,59.5,8.63,43.1
+POR_joao_felix,Joao Felix,Portugal,POR,FW,3,3,0,6,1,0,0,60,47,12,15,14,1,6 / 05 / 04 / 3,7,94.0,32.7,78.3,7.93,23.8
+QAT_ahmed_alaaeldin,Ahmed Alaaeldin,Qatar,QAT,FW,2,0,0,1,1,0,0,8,4,0,0,0,0,1 / 10 / 0,1,30.0,31.7,50.0,3.03,6.1
+QAT_almoez_ali,Almoez Ali,Qatar,QAT,FW,1,0,0,1,1,0,0,3,2,1,0,0,0,0 / 0,0,11.0,26.6,66.7,2.86,2.9
+QAT_pedro_miguel,Pedro Miguel,Qatar,QAT,DF,3,3,0,3,1,0,0,78,59,20,3,2,4,2 / 12 / 16 / 1,18,76.0,33.4,75.6,8.83,26.5
+RSA_aubrey_modiba,Aubrey Modiba,South Africa,RSA,DF,4,4,0,5,1,1,0,139,115,28,6,5,2,5 / 06 / 21 / 03 / 0,7,154.0,31.0,82.7,9.47,37.9
+RSA_mbekezeli_mbokazi,Mbekezeli Mbokazi,South Africa,RSA,DF,4,4,0,4,1,0,0,213,185,37,10,5,9,4 / 14 / 14 / 25 / 3,22,138.0,33.8,86.9,8.9,35.6
+RSA_relebohile_mofokeng,Relebohile Mofokeng,South Africa,RSA,FW,3,2,0,3,1,0,0,54,44,16,1,0,0,2 / 02 / 04 / 0,2,100.0,32.3,81.5,7.81,23.4
+RSA_thalente_mbatha,Thalente Mbatha,South Africa,RSA,MF,4,2,0,4,1,1,0,97,82,24,3,0,3,2 / 06 / 12 / 11 / 0,12,145.0,34.4,84.5,7.98,31.9
+SCO_anthony_ralston,Anthony Ralston,Scotland,SCO,DF,2,0,0,1,1,0,0,5,5,3,1,1,0,0 / 02 / 0,0,13.0,27.6,100.0,1.4,2.8
+SCO_ben_gannon_doak,Ben Gannon-Doak,Scotland,SCO,FW,3,2,0,4,1,0,0,52,47,4,10,9,2,3 / 10 / 00 / 0,4,96.0,34.3,90.4,6.96,20.9
+SCO_che_adams,Che Adams,Scotland,SCO,FW,3,2,0,1,1,0,0,19,12,3,0,0,1,2 / 01 / 00 / 0,3,75.0,33.8,63.2,5.74,17.2
+SCO_lewis_ferguson,Lewis Ferguson,Scotland,SCO,MF,3,3,0,2,1,0,0,201,185,47,4,1,3,2 / 112 / 24 / 1,20,119.0,31.1,92.0,12.19,36.6
+SEN_bara_sapoko_ndiaye,Bara Sapoko Ndiaye,Senegal,SEN,MF,1,0,0,1,1,0,0,10,9,1,1,1,0,1 / 0,0,15.0,27.0,90.0,3.98,4.0
+SEN_idrissa_gana_gueye,Idrissa Gana Gueye,Senegal,SEN,MF,4,4,0,5,1,0,0,270,243,64,5,0,2,4 / 21 / 13 / 14 / 1,15,140.0,29.9,90.0,9.96,39.8
+SEN_pape_matar_sarr,Pape Matar Sarr,Senegal,SEN,MF,2,0,0,4,1,0,0,48,43,10,1,0,1,3 / 00 / 0,2,44.0,28.9,89.6,5.16,10.3
+SEN_pathe_ciss,Pathe Ciss,Senegal,SEN,MF,4,1,0,2,1,0,0,139,128,29,3,1,4,0 / 01 / 10 / 01 / 0,12,63.0,30.1,92.1,5.38,21.5
+SUI_djibril_sow,Djibril Sow,Switzerland,SUI,MF,4,2,0,2,1,0,0,97,83,14,0,0,1,0 / 02 / 00 / 01 / 0,3,147.0,31.7,85.6,7.8,31.2
+SUI_manuel_akanji,Manuel Akanji,Switzerland,SUI,DF,6,6,0,1,1,0,0,479,444,106,17,0,9,1 / 13 / 32 / 12 / 13 / 02 / 1,34,187.0,33.5,92.7,10.44,62.7
+SUI_remo_freuler,Remo Freuler,Switzerland,SUI,MF,6,6,0,2,1,0,0,324,299,59,5,2,4,1 / 05 / 14 / 11 / 02 / 06 / 1,16,213.0,29.4,92.3,12.29,73.8
+SWE_alexander_bernhardsson,Alexander Bernhardsson,Sweden,SWE,DF,3,3,0,1,1,0,0,67,51,12,12,10,2,4 / 12 / 03 / 1,10,90.0,31.1,76.1,8.37,25.1
+SWE_besfort_zeneli,Besfort Zeneli,Sweden,SWE,MF,2,0,0,1,1,0,0,38,34,6,0,0,1,1 / 03 / 0,3,51.0,31.4,89.5,4.32,8.6
+SWE_gustaf_lagerbielke,Gustaf Lagerbielke,Sweden,SWE,DF,4,4,0,3,1,0,0,206,173,52,2,1,2,0 / 08 / 61 / 04 / 0,26,119.0,30.3,84.0,10.33,41.3
+SWE_victor_lindelof,Victor Lindelof,Sweden,SWE,DF,4,4,0,2,1,0,0,200,190,53,6,0,2,1 / 10 / 02 / 12 / 0,15,101.0,28.8,95.0,9.32,37.3
+TUN_elias_achouri,Elias Achouri,Tunisia,TUN,FW,3,0,0,3,1,0,0,8,7,2,1,1,1,0 / 01 / 11 / 0,3,40.0,30.3,87.5,2.16,6.5
+TUN_hannibal_mejbri,Hannibal Mejbri,Tunisia,TUN,MF,3,3,0,3,1,0,0,123,94,36,11,7,2,9 / 33 / 03 / 1,8,102.0,31.7,76.4,10.41,31.2
+TUR_can_uzun,Can Uzun,Türkiye,TUR,FW,2,0,0,4,1,0,0,24,22,6,8,6,0,1 / 00 / 0,0,27.0,28.5,91.7,3.05,6.1
+TUR_deniz_gul,Deniz Gul,Türkiye,TUR,FW,2,0,0,2,1,0,0,0,0,0,0,0,0,0 / 00 / 0,1,22.0,30.1,,2.58,5.2
+TUR_kenan_yildiz,Kenan Yildiz,Türkiye,TUR,FW,3,2,0,14,1,0,0,121,108,16,19,19,1,0 / 01 / 03 / 0,5,78.0,31.8,89.3,8.4,25.2
+TUR_kerem_akturkoglu,Kerem Akturkoglu,Türkiye,TUR,FW,2,2,0,3,1,0,0,15,9,0,2,2,0,1 / 00 / 0,0,73.0,32.4,60.0,7.62,15.2
+TUR_zeki_celik,Zeki Celik,Türkiye,TUR,DF,2,2,0,1,1,0,0,79,70,18,3,1,1,4 / 04 / 2,6,87.0,34.7,88.6,9.56,19.1
+URU_brian_rodriguez,Brian Rodriguez,Uruguay,URU,FW,3,0,0,3,1,0,0,26,19,6,8,7,0,0 / 00 / 00 / 0,0,35.0,34.9,73.1,2.17,6.5
+URU_manuel_ugarte,Manuel Ugarte,Uruguay,URU,MF,3,3,0,3,1,0,0,136,118,24,3,0,4,4 / 12 / 04 / 1,10,72.0,31.8,86.8,7.04,21.1
+USA_brenden_aaronson,Brenden Aaronson,USA,USA,FW,1,1,0,3,1,0,0,22,21,3,2,1,0,6 / 0,1,70.0,32.4,95.5,10.27,10.3
+USA_sergino_dest,Sergino Dest,USA,USA,DF,5,4,0,3,1,0,0,102,89,17,20,20,1,0 / 01 / 01 / 02 / 10 / 0,4,210.0,33.4,87.3,7.38,36.9
+USA_weston_mckennie,Weston McKENNIE,USA,USA,MF,5,5,0,5,1,1,0,220,173,49,12,10,0,2 / 04 / 12 / 12 / 01 / 0,5,236.0,32.4,78.6,11.51,57.6
+UZB_sherzod_nasrullaev,Sherzod Nasrullaev,Uzbekistan,UZB,DF,3,3,0,1,1,1,0,48,35,6,4,3,2,0 / 02 / 04 / 0,10,95.0,34.1,72.9,7.18,21.6
+ALG_adil_boulbina,Adil Boulbina,Algeria,ALG,FW,2,0,0,0,0,0,0,19,16,2,2,2,0,0 / 00 / 0,0,21.0,28.2,84.2,1.72,3.4
+ALG_aissa_mandi,Aissa Mandi,Algeria,ALG,DF,4,4,0,0,0,0,0,382,357,66,4,0,1,1 / 02 / 00 / 01 / 1,18,81.0,30.0,93.5,9.46,37.9
+ALG_anis_hadj_moussa,Anis Hadj Moussa,Algeria,ALG,FW,3,1,0,2,0,0,0,36,25,6,17,17,0,1 / 00 / 02 / 0,2,60.0,29.4,69.4,4.1,12.3
+ALG_fares_ghedjemis,Fares Ghedjemis,Algeria,ALG,FW,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,4.0,26.1,,0.3,0.3
+ALG_hicham_boudaoui,Hicham Boudaoui,Algeria,ALG,MF,3,2,0,0,0,1,0,86,83,17,2,1,3,4 / 04 / 03 / 0,5,79.0,29.8,96.5,5.82,17.5
+ALG_jaouen_hadjam,Jaouen Hadjam,Algeria,ALG,DF,3,1,0,1,0,0,0,67,56,10,13,7,2,0 / 02 / 02 / 1,6,77.0,32.6,83.6,4.55,13.7
+ALG_luca_zidane,Luca Zidane,Algeria,ALG,GK,3,3,0,0,0,0,0,104,91,10,0,0,1,0 / 00 / 00 / 0,15,13.0,27.8,87.5,4.46,13.4
+ALG_mohamed_amoura,Mohamed Amoura,Algeria,ALG,FW,1,0,0,0,0,0,0,8,7,0,0,0,1,1 / 0,1,24.0,29.0,87.5,3.8,3.8
+ALG_nabil_bentaleb,Nabil Bentaleb,Algeria,ALG,MF,4,3,0,1,0,0,0,280,255,58,5,1,4,3 / 20 / 05 / 22 / 1,14,115.0,31.0,91.1,8.41,33.6
+ALG_oussama_benbot,Oussama Benbot,Algeria,ALG,GK,1,1,0,0,0,0,0,25,18,3,0,0,0,0 / 0,3,0.0,18.2,72.0,4.79,4.8
+ALG_ramiz_zerrouki,Ramiz Zerrouki,Algeria,ALG,MF,3,2,0,0,0,1,0,105,97,22,0,0,3,1 / 02 / 20 / 0,7,54.0,30.3,92.4,5.15,15.4
+ALG_ramy_bensebaini,Ramy Bensebaini,Algeria,ALG,DF,4,4,0,2,0,0,0,385,359,61,6,1,8,2 / 26 / 20 / 02 / 1,23,122.0,33.3,93.2,8.93,35.7
+ALG_rayan_ait_nouri,Rayan Ait-Nouri,Algeria,ALG,DF,4,3,0,1,0,0,0,211,190,39,34,28,3,6 / 23 / 21 / 04 / 1,16,157.0,33.5,90.0,8.02,32.1
+ALG_samir_chergui,Samir Chergui,Algeria,ALG,DF,1,0,0,0,0,0,0,24,23,0,0,0,0,0 / 0,0,6.0,27.9,95.8,2.63,2.6
+ALG_zineddine_belaid,Zineddine Belaid,Algeria,ALG,DF,2,0,0,0,0,0,0,44,43,2,0,0,0,1 / 00 / 0,1,12.0,27.2,97.7,1.89,3.8
+ARG_emiliano_martinez,Emiliano Martinez,Argentina,ARG,GK,8,8,0,0,0,0,0,268,195,41,0,0,0,0 / 00 / 00 / 00 / 00 / 00 / 00 / 00 / 0,47,18.0,27.6,72.8,5.37,43.0
+ARG_exequiel_palacios,Exequiel Palacios,Argentina,ARG,MF,1,1,0,0,0,0,0,94,89,17,0,0,1,4 / 0,5,37.0,32.5,94.7,10.03,10.0
+ARG_facundo_medina,Facundo Medina,Argentina,ARG,DF,5,3,0,0,0,1,0,163,150,23,0,0,4,5 / 23 / 24 / 20 / 01 / 1,17,121.0,32.3,92.0,7.28,36.4
+ARG_giuliano_simeone,Giuliano Simeone,Argentina,ARG,FW,3,2,0,1,0,0,0,82,70,9,4,3,1,2 / 04 / 02 / 2,10,114.0,35.2,85.4,7.88,23.6
+ARG_gonzalo_montiel,Gonzalo Montiel,Argentina,ARG,DF,6,2,0,1,0,1,0,100,81,9,0,0,3,4 / 21 / 00 / 00 / 00 / 02 / 0,9,106.0,33.2,81.0,4.39,26.3
+ARG_jose_manuel_lopez,Jose Manuel Lopez,Argentina,ARG,FW,2,0,0,1,0,1,0,2,2,0,2,2,0,3 / 01 / 0,0,17.0,30.1,100.0,1.54,3.1
+ARG_marcos_senesi,Marcos Senesi,Argentina,ARG,DF,2,1,0,2,0,0,0,79,75,9,0,0,2,2 / 10 / 0,5,33.0,32.5,94.9,6.16,12.3
+ARG_nahuel_molina,Nahuel Molina,Argentina,ARG,DF,7,5,0,1,0,0,0,276,234,40,2,2,4,2 / 13 / 05 / 24 / 31 / 14 / 03 / 1,27,265.0,33.7,84.8,8.27,57.9
+ARG_nico_paz,Nico Paz,Argentina,ARG,FW,2,1,0,1,0,0,0,56,54,8,3,3,0,2 / 15 / 1,3,39.0,31.1,96.4,4.59,9.2
+ARG_nicolas_otamendi,Nicolas Otamendi,Argentina,ARG,DF,7,1,0,1,0,0,0,187,178,32,5,0,2,1 / 12 / 03 / 20 / 01 / 00 / 00 / 0,17,89.0,30.6,95.2,4.27,29.9
+ARG_nicolas_tagliafico,Nicolas Tagliafico,Argentina,ARG,DF,7,5,0,0,0,0,0,217,190,24,4,3,3,0 / 01 / 02 / 02 / 00 / 02 / 17 / 3,19,191.0,31.1,87.6,7.56,52.9
+ARG_valentin_barco,Valentin Barco,Argentina,ARG,MF,1,0,0,0,0,0,0,20,17,4,0,0,0,1 / 0,0,14.0,28.2,85.0,2.81,2.8
+AUS_aiden_oneill,Aiden Oneill,Australia,AUS,MF,4,4,0,2,0,0,0,172,142,46,10,8,3,4 / 04 / 13 / 21 / 0,12,186.0,32.8,82.6,11.83,47.3
+AUS_alessandro_circati,Alessandro Circati,Australia,AUS,DF,4,4,0,3,0,1,0,221,177,56,8,1,8,2 / 16 / 26 / 22 / 1,32,142.0,33.4,80.1,11.14,44.6
+AUS_awer_mabil,Awer Mabil,Australia,AUS,FW,1,0,0,1,0,0,0,8,5,2,1,1,0,0 / 0,0,20.0,31.1,62.5,3.74,3.7
+AUS_cameron_burgess,Cameron Burgess,Australia,AUS,DF,2,2,0,0,0,0,0,56,45,13,1,0,0,6 / 51 / 0,9,33.0,34.2,80.4,7.52,15.0
+AUS_jacob_italiano,Jacob Italiano,Australia,AUS,DF,2,2,0,1,0,1,0,43,33,8,7,7,2,4 / 16 / 1,5,121.0,32.8,76.7,10.49,21.0
+AUS_jason_geria,Jason Geria,Australia,AUS,DF,2,0,0,0,0,0,0,23,18,10,1,0,0,0 / 03 / 2,5,29.0,31.6,78.3,3.96,7.9
+AUS_kai_trewin,Kai Trewin,Australia,AUS,DF,1,0,0,1,0,0,0,31,27,7,1,1,0,1 / 0,1,41.0,29.7,87.1,8.82,8.8
+AUS_lucas_herrington,Lucas Herrington,Australia,AUS,DF,2,2,0,0,0,0,0,106,101,15,1,0,4,1 / 10 / 0,18,41.0,32.7,95.3,11.64,23.3
+AUS_mathew_leckie,Mathew Leckie,Australia,AUS,FW,1,1,0,1,0,0,0,10,7,2,1,1,0,1 / 0,1,31.0,32.4,70.0,7.36,7.4
+AUS_mathew_ryan,Mathew Ryan,Australia,AUS,GK,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,0.0,18.1,,0.21,0.2
+AUS_nishan_velupillay,Nishan Velupillay,Australia,AUS,FW,2,1,0,0,0,0,0,12,6,0,3,3,1,0 / 04 / 0,2,53.0,31.1,50.0,4.92,9.8
+AUS_patrick_beach,Patrick Beach,Australia,AUS,GK,4,4,0,0,0,0,0,122,79,20,0,0,0,0 / 00 / 00 / 00 / 0,28,5.0,24.0,64.8,4.76,19.0
+AUS_paul_okon_engstler,Paul Okon-Engstler,Australia,AUS,MF,4,2,0,0,0,0,0,89,77,20,4,3,4,5 / 15 / 10 / 01 / 1,15,108.0,32.5,86.5,6.5,26.0
+AUT_alexander_prass,Alexander Prass,Austria,AUT,MF,2,0,0,0,0,0,0,25,22,5,1,0,0,1 / 00 / 0,1,28.0,31.0,88.0,2.34,4.7
+AUT_alexander_schlager,Alexander Schlager,Austria,AUT,GK,4,4,0,0,0,0,0,123,106,11,0,0,1,0 / 00 / 00 / 00 / 0,19,20.0,30.1,86.2,5.84,23.4
+AUT_carney_chukwuemeka,Carney Chukwuemeka,Austria,AUT,MF,3,0,0,2,0,0,0,30,25,7,8,5,2,2 / 00 / 03 / 1,7,58.0,30.7,83.3,3.86,11.6
+AUT_david_alaba,David Alaba,Austria,AUT,DF,4,4,0,2,0,0,0,222,198,48,3,1,2,1 / 01 / 01 / 01 / 0,15,70.0,31.2,89.2,7.4,29.6
+AUT_florian_grillitsch,Florian Grillitsch,Austria,AUT,MF,2,0,0,0,0,0,0,60,55,15,1,0,2,3 / 03 / 2,5,41.0,29.9,91.7,5.9,11.8
+AUT_kevin_danso,Kevin Danso,Austria,AUT,DF,4,2,0,1,0,0,0,164,147,32,6,3,1,1 / 03 / 00 / 04 / 2,9,95.0,31.8,89.6,6.42,25.7
+AUT_konrad_laimer,Konrad Laimer,Austria,AUT,MF,4,4,0,1,0,1,0,150,130,29,7,6,5,3 / 04 / 03 / 210 / 2,14,194.0,34.1,86.7,10.66,42.6
+AUT_marco_friedl,Marco Friedl,Austria,AUT,DF,1,0,0,0,0,0,0,31,30,8,0,0,0,0 / 0,1,12.0,29.5,96.8,2.76,2.8
+AUT_michael_gregoritsch,Michael Gregoritsch,Austria,AUT,FW,3,2,0,1,0,0,0,29,20,2,0,0,0,1 / 01 / 00 / 0,7,86.0,30.1,69.0,6.71,20.1
+AUT_nicolas_seiwald,Nicolas Seiwald,Austria,AUT,MF,4,4,0,3,0,0,0,153,141,29,3,0,3,5 / 25 / 26 / 22 / 0,15,132.0,32.7,92.2,9.91,39.6
+AUT_patrick_wimmer,Patrick Wimmer,Austria,AUT,FW,2,0,0,1,0,0,0,13,7,4,3,1,0,2 / 10 / 0,3,23.0,31.5,53.8,2.19,4.4
+AUT_paul_wanner,Paul Wanner,Austria,AUT,MF,4,2,0,1,0,0,0,80,68,20,15,10,4,1 / 03 / 23 / 13 / 0,11,115.0,30.0,85.0,7.56,30.2
+AUT_philipp_lienhart,Philipp Lienhart,Austria,AUT,DF,2,2,0,1,0,0,0,140,128,28,4,0,0,2 / 01 / 0,3,58.0,32.1,91.4,10.44,20.9
+AUT_phillip_mwene,Phillip Mwene,Austria,AUT,DF,2,2,0,1,0,0,0,64,56,11,1,1,2,1 / 00 / 0,8,76.0,31.7,87.5,8.96,17.9
+AUT_stefan_posch,Stefan Posch,Austria,AUT,DF,4,4,0,3,0,2,0,132,98,20,3,3,1,7 / 13 / 04 / 18 / 0,12,164.0,32.4,74.2,9.95,39.8
+AUT_xaver_schlager,Xaver Schlager,Austria,AUT,MF,4,4,0,1,0,0,0,138,130,25,11,2,4,8 / 38 / 04 / 01 / 0,16,91.0,32.7,94.2,7.15,28.6
+BEL_amadou_onana,Amadou Onana,Belgium,BEL,MF,4,2,0,2,0,0,0,64,57,12,2,1,0,3 / 22 / 11 / 12 / 2,11,44.0,32.1,89.1,3.37,13.5
+BEL_axel_witsel,Axel Witsel,Belgium,BEL,MF,2,0,0,0,0,1,0,9,8,2,0,0,0,0 / 02 / 0,0,21.0,26.4,88.9,2.56,5.1
+BEL_diego_moreira,Diego Moreira,Belgium,BEL,MF,1,0,0,0,0,0,0,15,10,4,8,4,0,3 / 1,4,55.0,32.5,66.7,8.03,8.0
+BEL_joaquin_seys,Joaquin Seys,Belgium,BEL,DF,1,0,0,0,0,0,0,7,7,1,0,0,0,1 / 0,1,13.0,29.6,100.0,3.68,3.7
+BEL_matias_fernandez_pardo,Matias Fernandez-Pardo,Belgium,BEL,FW,3,0,0,3,0,0,0,15,13,2,4,4,0,0 / 00 / 02 / 0,0,52.0,34.8,86.7,2.37,7.1
+BEL_nathan_ngoy,Nathan Ngoy,Belgium,BEL,DF,4,4,0,1,0,0,1,219,205,42,12,0,8,3 / 01 / 12 / 02 / 1,22,112.0,34.5,93.6,9.37,37.5
+BEL_senne_lammens,Senne Lammens,Belgium,BEL,GK,1,0,0,0,0,0,0,13,6,2,0,0,0,0 / 0,2,1.0,26.9,46.2,1.61,1.6
+BEL_thibaut_courtois,Thibaut Courtois,Belgium,BEL,GK,6,6,0,0,0,0,0,198,144,34,0,0,0,0 / 00 / 00 / 00 / 00 / 00 / 0,38,13.0,26.6,72.7,4.97,29.8
+BIH_amir_hadziahmetovic,Amir Hadziahmetovic,Bosnia and Herzegovina,BIH,MF,1,0,0,0,0,0,0,3,3,0,0,0,0,0 / 0,0,5.0,26.5,100.0,1.35,1.3
+BIH_arjan_malic,Arjan Malic,Bosnia and Herzegovina,BIH,DF,1,1,0,0,0,0,0,27,25,4,3,2,0,2 / 0,1,30.0,32.3,92.6,5.5,5.5
+BIH_armin_gigovic,Armin Gigovic,Bosnia and Herzegovina,BIH,MF,2,1,0,0,0,0,0,24,17,4,1,1,0,1 / 10 / 0,5,62.0,30.7,70.8,5.45,10.9
+BIH_benjamin_tahirovic,Benjamin Tahirovic,Bosnia and Herzegovina,BIH,MF,4,2,0,1,0,0,0,107,91,18,1,0,2,4 / 00 / 02 / 11 / 0,10,116.0,30.9,85.0,7.65,30.6
+BIH_dennis_hadzikadunic,Dennis Hadzikadunic,Bosnia and Herzegovina,BIH,DF,1,0,0,0,0,0,0,10,8,3,0,0,1,2 / 1,2,11.0,28.3,80.0,3.34,3.3
+BIH_dzenis_burnic,Dzenis Burnic,Bosnia and Herzegovina,BIH,MF,2,0,0,1,0,0,0,8,7,3,0,0,1,0 / 00 / 0,2,11.0,28.4,87.5,1.54,3.1
+BIH_edin_dzeko,Edin Dzeko,Bosnia and Herzegovina,BIH,FW,3,3,0,3,0,1,0,48,33,5,2,2,0,1 / 00 / 00 / 0,3,57.0,30.1,68.8,6.61,19.8
+BIH_haris_tabakovic,Haris Tabakovic,Bosnia and Herzegovina,BIH,FW,1,0,0,0,0,0,0,1,1,0,0,0,0,0 / 0,0,3.0,29.0,100.0,2.26,2.3
+BIH_ivan_basic,Ivan Basic,Bosnia and Herzegovina,BIH,MF,3,2,0,4,0,0,0,104,96,25,3,2,1,3 / 01 / 02 / 0,4,63.0,31.2,92.3,7.35,22.1
+BIH_nikola_katic,Nikola Katic,Bosnia and Herzegovina,BIH,DF,4,4,0,2,0,1,0,165,148,26,1,0,1,7 / 14 / 31 / 03 / 1,20,139.0,31.5,89.7,9.06,36.2
+BIH_nikola_vasilj,Nikola Vasilj,Bosnia and Herzegovina,BIH,GK,4,4,0,0,0,0,0,155,94,18,0,0,0,0 / 00 / 00 / 00 / 0,30,7.0,27.4,60.6,5.69,22.7
+BIH_samed_bazdar,Samed Bazdar,Bosnia and Herzegovina,BIH,FW,1,0,0,0,0,0,0,5,2,0,3,3,0,3 / 0,0,13.0,29.8,40.0,3.65,3.6
+BIH_sead_kolasinac,Sead Kolasinac,Bosnia and Herzegovina,BIH,DF,4,4,0,0,0,0,0,173,141,42,5,3,6,6 / 23 / 13 / 33 / 1,22,142.0,32.0,81.5,9.51,38.0
+BIH_stjepan_radeljic,Stjepan Radeljic,Bosnia and Herzegovina,BIH,DF,2,2,0,1,0,1,0,153,137,29,1,0,3,1 / 02 / 1,9,63.0,29.1,89.5,10.06,20.1
+BIH_tarik_muharemovic,Tarik Muharemovic,Bosnia and Herzegovina,BIH,DF,3,3,0,1,0,0,1,153,132,22,2,1,4,1 / 12 / 13 / 0,24,78.0,31.4,86.3,9.59,28.8
+BRA_alex_sandro,Alex Sandro,Brazil,BRA,DF,1,0,0,0,0,0,0,13,13,3,0,0,0,2 / 0,0,8.0,26.6,100.0,1.82,1.8
+BRA_alisson,Alisson,Brazil,BRA,GK,5,5,0,0,0,0,0,132,107,14,1,1,0,0 / 00 / 00 / 00 / 00 / 0,26,2.0,22.9,81.1,5.33,26.7
+BRA_danilo,Danilo,Brazil,BRA,DF,5,4,0,1,0,2,0,294,262,71,3,1,3,0 / 02 / 02 / 10 / 06 / 2,14,217.0,34.2,89.1,8.94,44.7
+BRA_douglas_santos,Douglas Santos,Brazil,BRA,DF,5,5,0,2,0,1,0,275,256,48,1,1,8,12 / 44 / 31 / 03 / 19 / 1,22,220.0,31.7,93.1,10.49,52.5
+BRA_ederson_silva,Ederson Silva,Brazil,BRA,MF,2,0,0,2,0,0,0,5,5,0,0,0,0,2 / 00 / 0,0,33.0,32.8,100.0,2.25,4.5
+BRA_endrick,Endrick,Brazil,BRA,FW,4,0,0,3,0,0,0,20,16,4,3,3,0,0 / 01 / 02 / 01 / 0,2,57.0,33.9,80.0,3.49,14.0
+BRA_fabinho,Fabinho,Brazil,BRA,MF,3,0,0,1,0,1,0,43,42,6,0,0,1,3 / 00 / 00 / 0,4,36.0,28.1,97.7,3.3,9.9
+BRA_gabriel_magalhaes,Gabriel Magalhaes,Brazil,BRA,DF,5,5,0,1,0,0,0,431,413,76,2,0,5,2 / 00 / 04 / 12 / 01 / 0,21,122.0,31.7,95.8,10.17,50.8
+BRA_luiz_henrique,Luiz Henrique,Brazil,BRA,FW,1,0,0,0,0,0,0,12,12,6,0,0,1,1 / 0,1,26.0,29.0,100.0,3.9,3.9
+BRA_marquinhos,Marquinhos,Brazil,BRA,DF,5,5,0,2,0,0,0,380,367,56,1,0,5,0 / 02 / 10 / 02 / 13 / 3,29,141.0,33.8,96.6,9.87,49.3
+BRA_roger_ibanez,Roger Ibanez,Brazil,BRA,DF,1,1,0,0,0,1,0,22,22,7,3,3,1,4 / 0,1,30.0,29.4,100.0,5.08,5.1
+CAN_alphonso_davies,Alphonso Davies,Canada,CAN,DF,1,0,0,0,0,0,0,18,14,4,4,4,0,0 / 0,0,17.0,29.9,77.8,2.59,2.6
+CAN_ismael_kone,Ismael Kone,Canada,CAN,MF,2,2,0,2,0,0,0,108,93,25,4,3,1,7 / 01 / 1,7,44.0,28.5,86.1,8.49,17.0
+CAN_jacob_shaffelburg,Jacob Shaffelburg,Canada,CAN,MF,5,0,0,3,0,0,0,41,37,11,4,3,0,1 / 10 / 00 / 04 / 00 / 0,3,106.0,34.2,90.2,3.17,15.8
+CAN_jayden_nelson,Jayden Nelson,Canada,CAN,FW,1,0,0,1,0,0,0,8,6,1,3,2,0,0 / 0,1,5.0,29.0,75.0,1.46,1.5
+CAN_jonathan_osorio,Jonathan Osorio,Canada,CAN,MF,2,0,0,1,0,0,0,9,6,2,1,0,0,1 / 00 / 0,0,11.0,30.7,66.7,1.02,2.0
+CAN_liam_millar,Liam Millar,Canada,CAN,MF,3,2,0,1,0,1,0,67,50,13,15,14,0,6 / 00 / 03 / 0,4,114.0,33.8,74.6,6.39,19.2
+CAN_mathieu_choiniere,Mathieu Choiniere,Canada,CAN,MF,1,1,0,0,0,0,0,29,23,9,0,0,0,2 / 1,4,43.0,27.1,79.3,7.6,7.6
+CAN_maxime_crepeau,Maxime Crepeau,Canada,CAN,GK,5,5,0,0,0,0,0,123,92,13,0,0,0,0 / 00 / 00 / 00 / 00 / 0,24,16.0,25.4,74.8,5.63,28.1
+CAN_moise_bombito,Moise Bombito,Canada,CAN,DF,3,2,0,1,0,0,0,111,96,22,1,0,2,0 / 01 / 11 / 0,6,72.0,32.5,86.5,7.08,21.2
+CAN_niko_sigur,Niko Sigur,Canada,CAN,DF,3,1,0,1,0,1,0,64,52,12,1,0,2,0 / 00 / 03 / 1,5,75.0,32.1,81.2,5.97,17.9
+CIV_bazoumana_toure,Bazoumana Toure,Côte d'Ivoire,CIV,FW,3,1,0,0,0,0,0,23,16,1,6,4,0,2 / 00 / 00 / 0,0,53.0,34.6,69.6,3.53,10.6
+CIV_christ_inao_oulai,Christ Inao Oulai,Côte d'Ivoire,CIV,MF,4,2,0,2,0,0,0,125,115,31,15,10,6,0 / 09 / 23 / 13 / 1,13,70.0,32.1,92.0,6.06,24.2
+CIV_christopher_operi,Christopher Operi,Côte d'Ivoire,CIV,DF,1,1,0,0,0,0,0,78,70,24,1,1,1,4 / 2,3,55.0,30.8,89.7,10.7,10.7
+CIV_evann_guessand,Evann Guessand,Côte d'Ivoire,CIV,FW,2,0,0,1,0,0,0,5,4,0,1,1,0,0 / 00 / 0,1,14.0,30.0,80.0,1.37,2.7
+CIV_ghislain_konan,Ghislain Konan,Côte d'Ivoire,CIV,DF,3,3,0,4,0,0,0,149,124,42,13,11,2,1 / 02 / 15 / 2,10,120.0,31.4,83.2,9.87,29.6
+CIV_guela_doue,Guela Doue,Côte d'Ivoire,CIV,DF,4,3,0,1,0,1,0,163,143,40,5,3,2,2 / 11 / 02 / 17 / 0,17,132.0,33.8,87.7,7.83,31.3
+CIV_ibrahim_sangare,Ibrahim Sangare,Côte d'Ivoire,CIV,MF,4,3,0,1,0,0,0,190,172,40,5,1,2,1 / 08 / 38 / 27 / 1,17,110.0,31.9,90.5,8.42,33.7
+CIV_jean_michael_seri,Jean Michael Seri,Côte d'Ivoire,CIV,MF,1,0,0,0,0,0,0,17,16,5,0,0,0,0 / 0,1,7.0,27.2,94.1,2.28,2.3
+CIV_odilon_kossounou,Odilon Kossounou,Côte d'Ivoire,CIV,DF,4,3,0,0,0,0,0,149,141,25,1,0,11,0 / 01 / 03 / 13 / 2,18,79.0,32.3,94.6,7.48,29.9
+CIV_oumar_diakite,Oumar Diakite,Côte d'Ivoire,CIV,FW,2,0,0,0,0,0,0,19,17,2,7,7,0,1 / 01 / 1,2,22.0,32.1,89.5,2.09,4.2
+CIV_ousmane_diomande,Ousmane Diomande,Côte d'Ivoire,CIV,DF,1,1,0,0,0,0,0,74,72,14,1,0,2,0 / 0,4,24.0,29.9,97.3,8.98,9.0
+CIV_simon_adingra,Simon Adingra,Côte d'Ivoire,CIV,FW,1,0,0,0,0,0,0,10,9,2,1,1,0,0 / 0,0,14.0,30.0,90.0,2.77,2.8
+CIV_wilfried_singo,Wilfried Singo,Côte d'Ivoire,CIV,DF,2,2,0,2,0,0,0,92,79,29,14,4,4,1 / 03 / 0,10,65.0,34.4,85.9,9.12,18.2
+CIV_yahia_fofana,Yahia Fofana,Côte d'Ivoire,CIV,GK,4,4,0,0,0,0,0,114,74,32,0,0,0,0 / 00 / 00 / 00 / 0,26,5.0,26.2,64.9,4.99,20.0
+CIV_yan_diomande,Yan Diomande,Côte d'Ivoire,CIV,FW,4,4,0,4,0,0,0,142,127,26,32,30,2,4 / 25 / 11 / 14 / 3,14,178.0,34.7,89.4,8.59,34.3
+COD_aaron_wan_bissaka,Aaron Wan-Bissaka,Congo DR,COD,DF,4,4,0,0,0,0,0,137,109,41,10,8,9,4 / 11 / 11 / 04 / 0,21,194.0,33.7,79.6,10.1,40.4
+COD_arthur_masuaku,Arthur Masuaku,Congo DR,COD,DF,4,4,0,0,0,0,0,169,141,57,10,7,3,3 / 11 / 02 / 14 / 1,11,114.0,33.3,83.4,8.2,32.8
+COD_axel_tuanzebe,Axel Tuanzebe,Congo DR,COD,DF,4,4,0,0,0,0,0,155,140,23,5,0,4,1 / 01 / 12 / 01 / 1,16,128.0,31.4,90.3,9.55,38.2
+COD_cedric_bakambu,Cedric Bakambu,Congo DR,COD,FW,3,3,0,3,0,0,0,23,16,0,3,3,0,2 / 01 / 00 / 0,2,117.0,33.2,69.6,7.17,21.5
+COD_chancel_mbemba,Chancel Mbemba,Congo DR,COD,DF,4,4,0,1,0,1,0,162,130,46,5,3,3,2 / 10 / 02 / 02 / 1,19,135.0,32.2,80.2,9.23,36.9
+COD_charles_pickel,Charles Pickel,Congo DR,COD,MF,2,0,0,1,0,1,0,22,19,2,0,0,0,0 / 00 / 0,1,35.0,33.2,86.4,2.77,5.5
+COD_gedeon_kalulu,Gedeon Kalulu,Congo DR,COD,DF,1,0,0,0,0,0,0,6,5,1,0,0,0,1 / 0,0,6.0,28.0,83.3,1.19,1.2
+COD_joris_kayembe,Joris Kayembe,Congo DR,COD,DF,4,0,0,1,0,0,0,24,19,7,2,1,2,2 / 12 / 20 / 00 / 0,8,34.0,29.7,79.2,1.84,7.4
+COD_lionel_mpasi,Lionel Mpasi,Congo DR,COD,GK,4,4,0,0,0,0,0,139,94,14,0,0,0,0 / 00 / 00 / 00 / 0,23,7.0,26.7,67.6,4.73,18.9
+COD_ngalayel_mukau,Ngalayel Mukau,Congo DR,COD,MF,4,3,0,1,0,0,0,69,60,12,4,4,4,2 / 01 / 01 / 03 / 0,9,105.0,34.4,87.0,6.65,26.6
+COD_noah_sadiki,Noah Sadiki,Congo DR,COD,MF,4,2,0,0,0,2,0,116,103,25,10,4,1,3 / 02 / 08 / 34 / 0,10,141.0,31.6,88.8,8.48,33.9
+COD_samuel_moutoussamy,Samuel Moutoussamy,Congo DR,COD,MF,4,4,0,3,0,1,0,147,122,31,4,2,1,5 / 05 / 25 / 38 / 3,17,169.0,31.9,83.0,10.75,43.0
+COD_simon_banza,Simon Banza,Congo DR,COD,FW,2,0,0,0,0,0,0,6,4,0,0,0,0,0 / 00 / 0,1,23.0,29.9,66.7,2.57,5.1
+COD_steve_kapuadi,Steve Kapuadi,Congo DR,COD,DF,2,2,0,1,0,0,0,55,46,10,1,0,2,1 / 01 / 0,4,60.0,32.8,83.6,9.75,19.5
+COD_theo_bongonda,Theo Bongonda,Congo DR,COD,MF,2,0,0,1,0,0,0,13,9,3,4,3,1,2 / 00 / 0,2,24.0,32.0,69.2,2.74,5.5
+COL_andres_gomez,Andres Gomez,Colombia,COL,FW,1,0,0,0,0,0,0,0,0,0,0,0,0,1 / 0,0,6.0,28.4,,1.04,1.0
+COL_camilo_vargas,Camilo Vargas,Colombia,COL,GK,5,5,0,0,0,0,0,202,157,20,0,0,0,0 / 00 / 00 / 00 / 00 / 0,20,9.0,25.7,77.7,4.63,23.1
+COL_cucho_hernandez,Cucho Hernandez,Colombia,COL,FW,2,0,0,1,0,0,0,8,5,0,2,2,0,0 / 01 / 0,0,31.0,32.3,62.5,3.75,7.5
+COL_deiver_machado,Deiver Machado,Colombia,COL,DF,1,1,0,0,0,0,0,23,22,4,1,1,0,3 / 0,1,56.0,34.0,95.7,10.07,10.1
+COL_jhon_lucumi,Jhon Lucumi,Colombia,COL,DF,5,5,0,2,0,1,0,285,262,37,4,1,6,2 / 10 / 01 / 10 / 01 / 0,21,115.0,34.1,91.9,8.76,43.8
+COL_juan_quintero,Juan Quintero,Colombia,COL,MF,4,0,0,4,0,0,0,89,74,35,1,1,1,0 / 00 / 00 / 00 / 0,1,45.0,31.0,83.1,3.95,15.8
+COL_kevin_castano,Kevin Castano,Colombia,COL,MF,2,0,0,0,0,0,0,14,14,1,0,0,1,0 / 00 / 0,1,15.0,27.2,100.0,1.58,3.2
+COL_luis_suarez,Luis Suarez,Colombia,COL,FW,5,3,0,9,0,1,0,53,39,4,6,5,0,1 / 01 / 00 / 05 / 31 / 0,6,155.0,35.1,73.6,6.54,32.7
+COL_santiago_arias,Santiago Arias,Colombia,COL,DF,1,1,0,0,0,0,0,43,37,10,0,0,0,7 / 2,5,50.0,32.0,86.0,9.05,9.0
+COL_yerry_mina,Yerry Mina,Colombia,COL,DF,1,0,0,0,0,0,0,3,3,0,0,0,1,0 / 0,2,3.0,26.0,100.0,0.38,0.4
+CPV_dailon_livramento,Dailon Livramento,Cabo Verde,CPV,FW,3,2,0,1,0,0,0,19,15,0,3,3,0,1 / 00 / 01 / 0,0,100.0,34.8,78.9,7.69,23.1
+CPV_garry_rodrigues,Garry Rodrigues,Cabo Verde,CPV,MF,2,1,0,1,0,0,0,14,11,2,3,3,1,2 / 12 / 1,3,50.0,31.2,78.6,5.08,10.2
+CPV_gilson_benchimol,Gilson Benchimol,Cabo Verde,CPV,FW,2,1,0,0,0,0,0,11,9,0,3,3,0,1 / 00 / 0,0,54.0,33.4,81.8,5.0,10.0
+CPV_joao_paulo,Joao Paulo,Cabo Verde,CPV,MF,2,1,0,2,0,0,0,62,52,18,7,4,5,1 / 03 / 3,11,58.0,32.1,83.9,6.21,12.4
+CPV_jovane_cabral,Jovane Cabral,Cabo Verde,CPV,MF,2,2,0,2,0,0,0,34,27,6,4,3,2,4 / 12 / 2,7,61.0,28.9,79.4,7.16,14.3
+CPV_nuno_da_costa,Nuno Da Costa,Cabo Verde,CPV,MF,4,1,0,1,0,0,0,23,18,4,6,6,0,2 / 10 / 01 / 00 / 0,1,86.0,31.3,78.3,4.53,18.1
+CPV_pico_lopes,Pico Lopes,Cabo Verde,CPV,DF,4,4,0,2,0,0,0,182,153,59,6,0,5,1 / 15 / 23 / 02 / 1,33,99.0,35.0,84.1,10.44,41.8
+CPV_ryan_mendes,Ryan Mendes,Cabo Verde,CPV,FW,4,4,0,6,0,0,0,82,70,12,11,10,0,3 / 21 / 03 / 34 / 0,9,170.0,33.8,85.4,9.46,37.8
+CPV_steven_moreira,Steven Moreira,Cabo Verde,CPV,DF,4,3,0,2,0,0,0,109,88,20,4,3,2,0 / 04 / 10 / 01 / 0,10,113.0,32.3,80.7,8.48,33.9
+CPV_telmo_arcanjo,Telmo Arcanjo,Cabo Verde,CPV,MF,2,1,0,0,0,0,0,14,12,2,4,3,0,0 / 00 / 0,2,27.0,32.0,85.7,3.26,6.5
+CPV_vozinha,Vozinha,Cabo Verde,CPV,GK,4,4,0,0,0,0,0,166,117,44,1,1,1,0 / 00 / 00 / 00 / 0,41,9.0,25.4,70.5,5.33,21.3
+CPV_wagner_pina,Wagner Pina,Cabo Verde,CPV,DF,1,1,0,1,0,1,0,38,30,9,4,2,1,0 / 0,8,74.0,32.2,78.9,11.15,11.2
+CPV_yannick_semedo,Yannick Semedo,Cabo Verde,CPV,MF,2,0,0,1,0,0,0,35,27,11,0,0,0,0 / 00 / 0,0,30.0,29.6,77.1,2.65,5.3
+CRO_andrej_kramaric,Andrej Kramaric,Croatia,CRO,FW,3,0,0,1,0,0,0,20,17,5,1,1,0,0 / 01 / 10 / 0,1,50.0,30.6,85.0,3.35,10.1
+CRO_dominik_livakovic,Dominik Livakovic,Croatia,CRO,GK,4,4,0,0,0,0,0,129,95,17,0,0,0,0 / 00 / 00 / 00 / 0,23,5.0,26.9,73.6,4.32,17.3
+CRO_josip_stanisic,Josip Stanisic,Croatia,CRO,DF,4,4,0,0,0,0,0,162,140,32,3,2,4,2 / 03 / 01 / 04 / 1,12,196.0,33.7,86.4,10.65,42.6
+CRO_josip_sutalo,Josip Sutalo,Croatia,CRO,DF,4,4,0,1,0,0,0,267,241,29,7,3,7,2 / 00 / 00 / 03 / 1,17,118.0,32.3,90.3,10.24,41.0
+CRO_josko_gvardiol,Josko Gvardiol,Croatia,CRO,DF,4,2,0,1,0,0,0,89,77,24,4,1,2,1 / 02 / 11 / 00 / 0,7,88.0,34.1,86.5,4.7,18.8
+CRO_luka_modric,Luka Modric,Croatia,CRO,MF,4,4,0,1,0,1,0,248,225,57,5,3,4,1 / 04 / 06 / 04 / 2,9,122.0,32.1,90.7,9.14,36.5
+CRO_luka_sucic,Luka Sucic,Croatia,CRO,MF,1,0,0,1,0,0,0,3,1,0,0,0,1,3 / 2,3,17.0,29.8,33.3,2.77,2.8
+CRO_luka_vuskovic,Luka Vuskovic,Croatia,CRO,DF,1,1,0,0,0,0,0,43,38,3,4,2,1,2 / 1,4,21.0,29.0,88.4,7.01,7.0
+CRO_marin_pongracic,Marin Pongracic,Croatia,CRO,DF,3,3,0,1,0,0,0,200,182,27,9,0,3,0 / 02 / 21 / 1,10,102.0,32.4,91.0,9.66,29.0
+CUW_armando_obispo,Armando Obispo,Curaçao,CUW,DF,3,3,0,0,0,0,0,97,87,25,2,1,9,4 / 01 / 00 / 0,20,65.0,33.2,89.7,8.9,26.7
+CUW_brandley_kuwas,Brandley Kuwas,Curaçao,CUW,FW,1,0,0,0,0,0,0,4,3,0,1,1,0,0 / 0,0,7.0,29.2,75.0,0.84,0.8
+CUW_deveron_fonville,Deveron Fonville,Curaçao,CUW,DF,3,3,0,0,0,0,0,66,55,16,13,8,4,2 / 01 / 05 / 0,9,132.0,34.7,83.3,8.51,25.5
+CUW_eloy_room,Eloy Room,Curaçao,CUW,GK,3,3,0,0,0,0,0,89,48,16,0,0,0,0 / 00 / 00 / 0,22,1.0,24.6,53.9,5.2,15.6
+CUW_gervane_kastaneer,Gervane Kastaneer,Curaçao,CUW,FW,3,0,0,1,0,2,0,9,7,2,0,0,0,0 / 01 / 02 / 1,1,21.0,28.4,77.8,1.49,4.5
+CUW_godfried_roemeratoe,Godfried Roemeratoe,Curaçao,CUW,MF,1,0,0,0,0,0,0,3,1,0,0,0,0,0 / 0,0,6.0,24.3,33.3,1.45,1.5
+CUW_jearl_margaritha,Jearl Margaritha,Curaçao,CUW,FW,2,0,0,1,0,0,0,8,8,0,2,2,0,1 / 02 / 1,1,36.0,30.7,100.0,2.84,5.7
+CUW_jeremy_antonisse,Jeremy Antonisse,Curaçao,CUW,FW,2,0,0,1,0,0,0,35,25,7,2,2,0,2 / 11 / 1,2,55.0,31.3,71.4,5.18,10.4
+CUW_joshua_brenet,Joshua Brenet,Curaçao,CUW,DF,2,2,0,0,0,0,0,63,49,19,7,6,3,7 / 14 / 1,11,97.0,32.5,77.8,9.58,19.2
+CUW_juergen_locadia,Juergen Locadia,Curaçao,CUW,FW,3,3,0,1,0,0,0,48,37,2,2,2,1,0 / 00 / 01 / 0,2,92.0,32.6,77.1,7.93,23.8
+CUW_jurien_gaari,Jurien Gaari,Curaçao,CUW,DF,2,2,0,2,0,1,0,54,41,12,1,0,0,4 / 20 / 0,6,71.0,32.5,75.9,8.63,17.3
+CUW_kenji_gorre,Kenji Gorre,Curaçao,CUW,FW,1,0,0,0,0,0,0,2,0,0,0,0,0,1 / 0,0,8.0,28.0,0.0,2.26,2.3
+CUW_riechedly_bazoer,Riechedly Bazoer,Curaçao,CUW,DF,1,1,0,0,0,0,0,36,31,9,0,0,0,4 / 1,4,15.0,27.8,86.1,8.51,8.5
+CUW_roshon_van_eijma,Roshon Van Eijma,Curaçao,CUW,DF,1,0,0,0,0,0,0,1,1,0,0,0,0,2 / 1,2,5.0,26.7,100.0,1.85,1.9
+CUW_sherel_floranus,Sherel Floranus,Curaçao,CUW,DF,3,3,0,2,0,0,0,112,95,31,2,1,2,3 / 02 / 17 / 3,9,116.0,33.3,84.8,9.96,29.9
+CUW_shurandy_sambo,Shurandy Sambo,Curaçao,CUW,DF,1,0,0,0,0,0,0,3,3,0,0,0,0,0 / 0,1,4.0,24.9,100.0,0.73,0.7
+CUW_tyrese_noslin,Tyrese Noslin,Curaçao,CUW,FW,1,0,0,0,0,0,0,9,5,0,0,0,0,0 / 0,0,19.0,30.7,55.6,2.45,2.5
+CZE_alexandr_sojka,Alexandr Sojka,Czechia,CZE,MF,3,2,0,0,0,0,0,65,52,14,4,3,1,4 / 00 / 00 / 0,5,108.0,29.9,80.0,6.54,19.6
+CZE_david_doudera,David Doudera,Czechia,CZE,DF,1,1,0,4,0,0,0,47,34,11,2,2,0,1 / 0,1,34.0,29.2,72.3,10.49,10.5
+CZE_david_zima,David Zima,Czechia,CZE,DF,1,0,0,0,0,0,0,7,6,4,0,0,0,0 / 0,2,9.0,24.6,85.7,2.31,2.3
+CZE_denis_visinsky,Denis Visinsky,Czechia,CZE,FW,1,1,0,3,0,0,0,14,14,2,5,5,0,1 / 0,0,46.0,32.1,100.0,6.96,7.0
+CZE_jaroslav_zeleny,Jaroslav Zeleny,Czechia,CZE,DF,2,1,0,1,0,0,0,47,35,9,4,2,2,1 / 01 / 0,4,69.0,30.4,74.5,7.74,15.5
+CZE_lukas_provod,Lukas Provod,Czechia,CZE,MF,3,1,0,1,0,0,0,48,37,10,4,3,0,3 / 12 / 11 / 0,4,88.0,33.3,77.1,5.34,16.0
+CZE_matej_kovar,Matej Kovar,Czechia,CZE,GK,3,3,0,0,0,0,0,97,62,17,0,0,0,0 / 00 / 00 / 0,18,2.0,23.4,63.9,4.79,14.4
+CZE_mojmir_chytil,Mojmir Chytil,Czechia,CZE,FW,1,0,0,0,0,0,0,2,2,1,0,0,0,0 / 0,0,8.0,29.7,100.0,1.63,1.6
+CZE_pavel_sulc,Pavel Sulc,Czechia,CZE,FW,3,2,0,2,0,0,0,51,39,2,7,6,1,4 / 21 / 02 / 1,7,102.0,33.0,76.5,7.62,22.9
+CZE_robin_hranac,Robin Hranac,Czechia,CZE,DF,3,3,0,0,0,0,0,116,104,12,0,0,3,2 / 13 / 01 / 0,10,94.0,32.0,89.7,9.81,29.4
+CZE_stepan_chaloupek,Stepan Chaloupek,Czechia,CZE,DF,1,1,0,0,0,0,0,22,15,6,0,0,1,5 / 2,9,46.0,34.0,68.2,10.87,10.9
+CZE_tomas_chory,Tomas Chory,Czechia,CZE,FW,2,0,0,0,0,0,0,8,7,2,0,0,1,0 / 00 / 0,2,28.0,28.3,87.5,2.28,4.6
+CZE_tomas_holes,Tomas Holes,Czechia,CZE,DF,2,2,0,0,0,0,0,66,55,16,2,2,2,0 / 04 / 3,12,58.0,32.5,83.3,8.74,17.5
+CZE_tomas_soucek,Tomas Soucek,Czechia,CZE,MF,3,1,0,1,0,0,0,44,35,10,0,0,0,2 / 02 / 10 / 0,2,57.0,28.5,79.5,5.98,17.9
+CZE_vladimir_coufal,Vladimir Coufal,Czechia,CZE,DF,3,3,0,1,0,0,0,110,79,23,3,3,4,1 / 04 / 01 / 1,7,154.0,30.6,71.8,11.41,34.2
+CZE_vladimir_darida,Vladimir Darida,Czechia,CZE,MF,1,1,0,1,0,0,0,18,14,5,2,2,0,1 / 0,3,49.0,29.5,77.8,7.51,7.5
+ECU_alan_franco,Alan Franco,Ecuador,ECU,MF,4,4,0,0,0,2,0,148,140,39,6,0,3,4 / 22 / 24 / 22 / 0,18,134.0,32.2,94.6,6.87,27.5
+ECU_alan_minda,Alan Minda,Ecuador,ECU,MF,1,1,0,2,0,0,0,16,12,1,1,1,0,1 / 1,2,31.0,35.5,75.0,6.17,6.2
+ECU_angelo_preciado,Angelo Preciado,Ecuador,ECU,DF,4,0,0,0,0,0,0,47,32,7,2,1,2,3 / 20 / 00 / 02 / 0,7,61.0,33.2,68.1,3.51,14.0
+ECU_felix_torres,Felix Torres,Ecuador,ECU,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,1 / 0,0,0.0,20.5,,0.99,1.0
+ECU_hernan_galindez,Hernan Galindez,Ecuador,ECU,GK,4,4,0,0,0,0,0,105,70,21,0,0,0,0 / 00 / 00 / 00 / 0,18,3.0,21.6,66.7,4.26,17.0
+ECU_jackson_porozo,Jackson Porozo,Ecuador,ECU,DF,1,0,0,0,0,1,0,12,12,0,0,0,0,0 / 0,0,13.0,32.7,100.0,3.23,3.2
+ECU_joel_ordonez,Joel Ordonez,Ecuador,ECU,DF,3,3,0,2,0,0,0,113,101,14,2,2,1,3 / 17 / 30 / 0,12,82.0,30.9,89.4,7.86,23.6
+ECU_jordy_alcivar,Jordy Alcivar,Ecuador,ECU,MF,1,1,0,1,0,1,0,33,31,6,0,0,3,1 / 0,4,23.0,30.3,93.9,5.07,5.1
+ECU_jordy_caicedo,Jordy Caicedo,Ecuador,ECU,FW,3,0,0,1,0,0,0,6,6,0,0,0,0,0 / 01 / 00 / 0,1,22.0,30.4,100.0,1.37,4.1
+ECU_kendry_paez,Kendry Paez,Ecuador,ECU,MF,1,0,0,0,0,1,0,10,9,3,1,1,0,2 / 0,0,15.0,29.6,90.0,2.32,2.3
+ECU_pervis_estupinan,Pervis Estupinan,Ecuador,ECU,DF,2,1,0,0,0,0,0,61,55,11,0,0,2,4 / 11 / 0,5,70.0,30.8,90.2,5.51,11.0
+ECU_piero_hincapie,Piero Hincapie,Ecuador,ECU,DF,4,4,0,3,0,1,1,189,160,30,7,6,6,8 / 38 / 42 / 15 / 2,29,192.0,33.6,84.7,9.96,39.8
+ECU_yaimar_medina,Yaimar Medina,Ecuador,ECU,DF,1,0,0,1,0,0,0,19,17,3,0,0,1,2 / 0,3,28.0,30.5,89.5,5.49,5.5
+EGY_haissem_hassan,Haissem Hassan,Egypt,EGY,FW,2,1,0,1,0,2,0,41,35,23,18,16,0,0 / 03 / 0,2,62.0,32.9,85.4,7.7,15.4
+EGY_hamdy_fathy,Hamdy Fathy,Egypt,EGY,MF,4,3,0,0,0,1,0,130,119,15,1,1,0,4 / 02 / 11 / 04 / 2,12,96.0,31.4,91.5,6.77,27.1
+EGY_hamza_abdelkarim,Hamza Abdelkarim,Egypt,EGY,FW,4,0,0,0,0,0,0,10,7,1,0,0,0,2 / 00 / 01 / 00 / 0,3,56.0,31.7,70.0,2.33,9.3
+EGY_hossam_abdelmaguid,Hossam Abdelmaguid,Egypt,EGY,DF,2,0,0,0,0,0,0,32,28,1,0,0,0,0 / 04 / 1,8,26.0,29.1,87.5,3.38,6.8
+EGY_ibrahim_adel,Ibrahim Adel,Egypt,EGY,FW,1,0,0,0,0,0,0,6,4,3,0,0,0,1 / 0,0,8.0,27.9,66.7,1.01,1.0
+EGY_karim_hafez,Karim Hafez,Egypt,EGY,DF,3,2,0,1,0,0,0,113,99,19,3,1,4,0 / 07 / 02 / 0,7,76.0,31.2,87.6,6.81,20.4
+EGY_marawan_attia,Marawan Attia,Egypt,EGY,MF,5,4,0,4,0,2,0,357,313,91,4,1,1,7 / 20 / 00 / 06 / 17 / 0,15,260.0,33.0,87.7,11.32,56.6
+EGY_mohamed_abdelmoneim,Mohamed Abdelmoneim,Egypt,EGY,DF,2,1,0,0,0,0,0,14,14,3,0,0,1,0 / 01 / 1,3,10.0,27.9,100.0,0.77,1.5
+EGY_mohamed_hany,Mohamed Hany,Egypt,EGY,DF,5,5,0,4,0,0,0,282,245,55,8,7,7,9 / 22 / 06 / 33 / 04 / 0,26,201.0,31.2,86.9,10.43,52.1
+EGY_mohanad_lashin,Mohanad Lashin,Egypt,EGY,MF,4,4,0,2,0,2,0,191,169,36,4,3,2,17 / 49 / 43 / 04 / 0,22,161.0,31.6,88.5,11.07,44.3
+EGY_mostafa_shoubir,Mostafa Shoubir,Egypt,EGY,GK,5,5,0,0,0,1,0,147,114,21,0,0,0,0 / 00 / 00 / 00 / 00 / 0,29,14.0,26.2,77.6,5.88,29.4
+ENG_dan_burn,Dan Burn,England,ENG,DF,3,0,0,0,0,0,0,4,2,0,0,0,0,0 / 00 / 00 / 0,2,14.0,30.8,50.0,1.92,5.8
+ENG_dean_henderson,Dean Henderson,England,ENG,GK,1,1,0,0,0,0,0,41,32,10,0,0,0,0 / 0,4,1.0,22.7,78.0,5.5,5.5
+ENG_eberechi_eze,Eberechi Eze,England,ENG,MF,5,1,0,5,0,0,0,97,89,18,10,8,0,0 / 00 / 00 / 00 / 00 / 0,2,106.0,32.3,91.8,5.12,25.6
+ENG_jarell_quansah,Jarell Quansah,England,ENG,DF,3,3,0,0,0,1,1,106,92,20,1,0,3,2 / 02 / 13 / 0,8,86.0,34.1,86.8,6.89,20.7
+ENG_john_stones,John Stones,England,ENG,DF,5,3,0,1,0,0,0,184,178,28,3,0,2,2 / 10 / 00 / 00 / 01 / 0,13,93.0,30.0,96.7,6.84,34.2
+ENG_jordan_henderson,Jordan Henderson,England,ENG,MF,1,0,0,0,0,0,0,13,12,3,0,0,0,1 / 1,1,6.0,28.3,92.3,1.79,1.8
+ENG_jordan_pickford,Jordan Pickford,England,ENG,GK,7,7,0,0,0,0,0,265,190,53,0,0,0,0 / 00 / 00 / 00 / 00 / 00 / 00 / 0,37,27.0,30.2,71.7,5.97,41.8
+ENG_marc_guehi,Marc Guehi,England,ENG,DF,8,7,0,1,0,1,0,532,514,91,13,2,7,0 / 00 / 00 / 00 / 00 / 00 / 00 / 02 / 0,39,203.0,32.9,96.6,8.87,71.0
+ENG_ollie_watkins,Ollie Watkins,England,ENG,FW,2,0,0,1,0,0,0,10,9,3,3,3,0,0 / 02 / 1,2,39.0,34.2,90.0,3.54,7.1
+ENG_reece_james,Reece James,England,ENG,DF,5,3,0,1,0,0,0,188,173,32,3,3,3,2 / 03 / 04 / 11 / 11 / 1,14,131.0,33.6,92.0,7.28,36.4
+ENG_trevoh_chalobah,Trevoh Chalobah,England,ENG,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,2.0,26.2,,0.63,0.6
+ESP_borja_iglesias,Borja Iglesias,Spain,ESP,FW,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,2.0,29.3,,0.25,0.3
+ESP_eric_garcia,Eric Garcia,Spain,ESP,DF,1,0,0,0,0,0,0,11,10,2,0,0,0,0 / 0,2,6.0,25.1,90.9,2.7,2.7
+ESP_gavi,Gavi,Spain,ESP,MF,2,1,0,1,0,0,0,31,29,2,0,0,0,4 / 00 / 0,2,45.0,29.9,93.5,5.35,10.7
+ESP_marc_pubill,Marc Pubill,Spain,ESP,DF,1,0,0,0,0,0,0,2,2,1,0,0,0,0 / 0,0,3.0,26.2,100.0,0.46,0.5
+ESP_marcos_llorente,Marcos Llorente,Spain,ESP,DF,3,2,0,0,0,0,0,152,142,23,2,2,0,4 / 06 / 21 / 0,6,94.0,32.6,93.4,7.41,22.2
+ESP_martin_zubimendi,Martin Zubimendi,Spain,ESP,MF,1,0,0,0,0,0,0,24,22,4,0,0,0,2 / 0,1,7.0,26.4,91.7,3.57,3.6
+ESP_rodri,Rodri,Spain,ESP,MF,8,8,0,7,0,0,0,799,747,171,12,3,8,1 / 12 / 26 / 37 / 34 / 31 / 16 / 24 / 3,48,318.0,31.5,93.5,12.03,96.2
+ESP_unai_simon,Unai Simon,Spain,ESP,GK,8,8,0,0,0,0,0,314,253,50,0,0,0,0 / 00 / 00 / 00 / 00 / 00 / 00 / 00 / 0,71,44.0,29.9,80.6,6.01,48.1
+ESP_yeremy_pino,Yeremy Pino,Spain,ESP,FW,2,0,0,0,0,0,0,29,25,3,0,0,0,1 / 02 / 0,2,45.0,30.7,86.2,4.42,8.8
+FRA_aurelien_tchouameni,Aurelien Tchouameni,France,FRA,MF,4,4,0,3,0,1,0,254,239,41,1,0,3,5 / 112 / 52 / 15 / 2,23,155.0,31.4,94.1,11.27,45.1
+FRA_ibrahima_konate,Ibrahima Konate,France,FRA,DF,2,1,0,0,0,0,0,34,32,10,1,0,2,0 / 01 / 0,4,23.0,30.6,94.1,3.23,6.5
+FRA_jules_kounde,Jules Kounde,France,FRA,DF,8,7,0,2,0,0,0,353,314,82,10,4,6,3 / 04 / 24 / 13 / 02 / 01 / 02 / 10 / 0,24,323.0,32.8,89.0,8.75,70.0
+FRA_maghnes_akliouche,Maghnes Akliouche,France,FRA,MF,1,0,0,0,0,0,0,7,5,0,0,0,0,2 / 0,0,5.0,26.6,71.4,1.37,1.4
+FRA_malo_gusto,Malo Gusto,France,FRA,DF,5,1,0,0,0,0,0,76,69,17,2,1,2,1 / 02 / 02 / 01 / 18 / 1,6,78.0,33.5,90.8,3.01,15.0
+FRA_marcus_thuram,Marcus Thuram,France,FRA,FW,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,2.0,22.1,,0.3,0.3
+FRA_maxence_lacroix,Maxence Lacroix,France,FRA,DF,3,2,0,0,0,0,0,130,125,24,4,2,2,2 / 12 / 04 / 1,18,93.0,33.7,96.2,8.84,26.5
+FRA_mike_maignan,Mike Maignan,France,FRA,GK,8,8,0,0,0,0,0,225,179,31,0,0,1,0 / 00 / 00 / 00 / 00 / 00 / 00 / 00 / 0,42,14.0,29.6,79.6,5.31,42.5
+FRA_theo_hernandez,Theo Hernandez,France,FRA,DF,5,3,0,3,0,0,0,149,139,42,6,2,5,5 / 32 / 10 / 00 / 00 / 0,18,134.0,36.2,93.3,5.94,29.7
+FRA_warren_zaire_emery,Warren Zaire-Emery,France,FRA,MF,2,1,0,1,0,0,0,70,66,14,0,0,2,2 / 02 / 0,3,63.0,33.0,94.3,7.02,14.0
+FRA_william_saliba,William Saliba,France,FRA,DF,6,6,0,1,0,0,0,315,307,28,3,1,7,1 / 04 / 03 / 11 / 00 / 00 / 0,31,157.0,34.1,97.5,8.25,49.5
+GER_aleksandar_pavlovic,Aleksandar Pavlovic,Germany,GER,MF,4,4,0,4,0,1,0,260,240,56,5,2,2,4 / 22 / 01 / 03 / 0,7,165.0,31.4,92.3,9.5,38.0
+GER_angelo_stiller,Angelo Stiller,Germany,GER,MF,1,0,0,0,0,0,0,34,31,8,0,0,1,2 / 1,2,18.0,26.6,91.2,5.95,5.9
+GER_antonio_ruediger,Antonio Ruediger,Germany,GER,DF,4,2,0,1,0,0,0,246,230,43,1,0,5,1 / 01 / 02 / 10 / 0,18,72.0,33.1,93.5,7.2,28.8
+GER_jamie_leweling,Jamie Leweling,Germany,GER,MF,1,0,0,1,0,0,0,14,11,1,2,1,0,1 / 0,0,20.0,31.2,78.6,4.28,4.3
+GER_leon_goretzka,Leon Goretzka,Germany,GER,MF,3,0,0,2,0,0,0,30,23,6,3,1,1,0 / 01 / 11 / 0,3,49.0,33.7,76.7,4.16,12.5
+GER_malick_thiaw,Malick Thiaw,Germany,GER,DF,2,0,0,0,0,0,0,38,33,12,1,1,0,2 / 20 / 0,5,20.0,32.2,86.8,2.55,5.1
+GER_manuel_neuer,Manuel Neuer,Germany,GER,GK,4,4,0,0,0,0,0,129,118,26,0,0,0,0 / 00 / 00 / 00 / 0,29,19.0,28.1,91.5,6.42,25.7
+GER_maximilian_beier,Maximilian Beier,Germany,GER,FW,1,0,0,0,0,0,0,13,6,2,1,1,0,1 / 0,1,16.0,32.7,46.2,3.57,3.6
+GER_nick_woltemade,Nick Woltemade,Germany,GER,FW,1,0,0,2,0,0,0,1,1,0,0,0,1,1 / 1,3,13.0,31.4,100.0,4.2,4.2
+GER_pascal_gross,Pascal Gross,Germany,GER,MF,1,0,0,1,0,0,0,14,14,5,1,1,0,1 / 0,0,15.0,30.7,100.0,3.22,3.2
+GHA_abdul_fatawu,Abdul Fatawu,Ghana,GHA,FW,4,0,0,3,0,1,0,22,18,10,22,18,0,0 / 02 / 21 / 10 / 0,5,93.0,32.9,81.8,4.2,16.8
+GHA_alidu_seidu,Alidu Seidu,Ghana,GHA,DF,1,0,0,0,0,1,0,27,25,5,3,1,2,2 / 0,4,34.0,33.8,92.6,8.38,8.4
+GHA_antoine_semenyo,Antoine Semenyo,Ghana,GHA,MF,4,4,0,6,0,0,0,68,52,12,18,11,0,3 / 33 / 02 / 03 / 1,9,167.0,35.1,76.5,9.98,39.9
+GHA_baba_rahman,Baba Rahman,Ghana,GHA,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,1.0,23.7,,0.17,0.2
+GHA_benjamin_asare,Benjamin Asare,Ghana,GHA,GK,3,2,0,0,0,0,0,59,41,14,0,0,0,0 / 00 / 00 / 0,16,2.0,26.6,69.5,3.61,10.8
+GHA_brandon_thomas_asante,Brandon Thomas-Asante,Ghana,GHA,FW,2,0,0,0,0,0,0,6,3,1,2,1,0,0 / 00 / 0,0,49.0,33.2,50.0,3.72,7.4
+GHA_elisha_owusu,Elisha Owusu,Ghana,GHA,MF,3,2,0,0,0,0,0,58,50,6,3,2,1,2 / 12 / 12 / 0,7,74.0,29.2,86.2,6.28,18.8
+GHA_ernest_nuamah,Ernest Nuamah,Ghana,GHA,FW,3,1,0,0,0,0,0,29,20,4,11,10,0,0 / 02 / 20 / 0,4,60.0,33.3,69.0,4.02,12.1
+GHA_gideon_mensah,Gideon Mensah,Ghana,GHA,DF,4,4,0,0,0,0,0,182,156,41,3,3,7,3 / 07 / 04 / 00 / 0,20,158.0,33.2,85.7,9.92,39.7
+GHA_inaki_williams,Inaki Williams,Ghana,GHA,FW,2,2,0,3,0,1,0,23,15,4,2,2,1,1 / 01 / 0,1,64.0,33.5,65.2,6.43,12.9
+GHA_jerome_opoku,Jerome Opoku,Ghana,GHA,DF,3,3,0,0,0,0,0,115,95,14,2,1,3,1 / 11 / 01 / 0,10,74.0,32.7,82.6,9.79,29.4
+GHA_jordan_ayew,Jordan Ayew,Ghana,GHA,FW,4,4,0,0,0,0,0,47,33,1,3,3,0,1 / 05 / 21 / 00 / 0,3,167.0,31.0,70.2,8.72,34.9
+GHA_kamaldeen_sulemana,Kamaldeen Sulemana,Ghana,GHA,FW,2,2,0,1,0,0,0,31,27,9,11,10,1,3 / 12 / 1,4,75.0,33.2,87.1,7.4,14.8
+GHA_kojo_peprah_oppong,Kojo Peprah Oppong,Ghana,GHA,DF,2,0,0,0,0,1,0,22,21,2,0,0,0,0 / 01 / 0,1,16.0,30.6,95.5,2.83,5.7
+GHA_kwasi_sibo,Kwasi Sibo,Ghana,GHA,MF,4,3,0,0,0,0,0,93,88,14,2,1,0,1 / 14 / 03 / 10 / 0,4,96.0,30.0,94.6,7.78,31.1
+GHA_lawrence_ati_zigi,Lawrence Ati Zigi,Ghana,GHA,GK,2,2,0,0,0,0,0,52,39,5,0,0,0,0 / 00 / 0,10,1.0,22.3,75.0,3.51,7.0
+GHA_marvin_senaya,Marvin Senaya,Ghana,GHA,DF,4,4,0,2,0,0,0,91,75,20,5,5,3,7 / 19 / 110 / 22 / 1,17,171.0,31.6,82.4,7.78,31.1
+GHA_prince_adu,Prince Adu,Ghana,GHA,FW,3,0,0,1,0,0,0,5,4,1,2,2,0,1 / 00 / 00 / 0,1,31.0,33.7,80.0,2.09,6.3
+GHA_thomas_partey,Thomas Partey,Ghana,GHA,MF,3,3,0,2,0,0,0,152,134,30,10,4,2,6 / 11 / 03 / 0,10,77.0,28.5,88.2,10.34,31.0
+HAI_carlens_arcus,Carlens Arcus,Haiti,HAI,DF,3,2,0,0,0,1,0,61,54,9,1,1,2,2 / 06 / 10 / 0,7,86.0,30.2,88.5,6.0,18.0
+HAI_danley_jean_jacques,Danley Jean Jacques,Haiti,HAI,MF,3,3,0,0,0,1,0,116,102,27,4,3,0,4 / 23 / 09 / 5,14,138.0,33.3,87.9,11.05,33.1
+HAI_derrick_etienne,Derrick Etienne,Haiti,HAI,FW,1,0,0,0,0,0,0,8,4,0,0,0,0,1 / 0,0,8.0,33.7,50.0,1.84,1.8
+HAI_hannes_delcroix,Hannes Delcroix,Haiti,HAI,DF,3,3,0,0,0,0,0,151,146,37,1,0,5,2 / 24 / 11 / 0,20,89.0,32.2,96.7,10.0,30.0
+HAI_jean_kevin_duverne,Jean-Kevin Duverne,Haiti,HAI,DF,2,2,0,1,0,0,0,69,59,15,7,4,4,5 / 25 / 0,14,82.0,33.5,85.5,9.59,19.2
+HAI_jean_ricner_bellegarde,Jean-Ricner Bellegarde,Haiti,HAI,MF,3,3,0,6,0,1,0,130,112,30,9,4,1,3 / 11 / 06 / 1,10,112.0,34.2,86.2,10.79,32.4
+HAI_johny_placide,Johny Placide,Haiti,HAI,GK,3,3,0,0,0,1,0,105,67,18,0,0,1,0 / 00 / 00 / 0,15,4.0,23.6,63.8,4.29,12.9
+HAI_josue_casimir,Josue Casimir,Haiti,HAI,FW,3,2,0,1,0,1,0,52,43,8,6,5,0,2 / 02 / 03 / 0,0,113.0,34.4,82.7,6.99,21.0
+HAI_lenny_joseph,Lenny Joseph,Haiti,HAI,FW,3,1,0,2,0,0,0,20,13,2,12,10,0,0 / 00 / 03 / 0,1,60.0,32.2,65.0,4.31,12.9
+HAI_louicius_deedson,Louicius Deedson,Haiti,HAI,FW,3,1,0,2,0,0,0,15,13,5,11,10,1,0 / 00 / 00 / 0,3,67.0,32.0,86.7,4.43,13.3
+HAI_martin_experience,Martin Experience,Haiti,HAI,DF,3,3,0,1,0,0,0,111,93,19,8,5,3,5 / 110 / 36 / 2,15,187.0,32.9,83.8,11.33,34.0
+HAI_yassin_fortune,Yassin Fortune,Haiti,HAI,FW,1,0,0,0,0,0,0,5,5,1,1,1,0,0 / 0,0,5.0,28.2,100.0,1.5,1.5
+IRN_ali_alipour,Ali Alipour,IR Iran,IRN,FW,1,0,0,1,0,0,0,8,4,2,1,0,0,3 / 1,2,27.0,29.9,50.0,4.66,4.7
+IRN_ali_nemati,Ali Nemati,IR Iran,IRN,DF,3,3,0,1,0,1,0,129,114,15,3,1,2,2 / 12 / 04 / 1,18,108.0,32.9,88.4,10.54,31.6
+IRN_alireza_beiranvand,Alireza Beiranvand,IR Iran,IRN,GK,3,3,0,0,0,0,0,93,62,24,2,2,1,0 / 00 / 00 / 0,27,0.0,21.5,66.7,4.45,13.3
+IRN_alireza_jahanbakhsh,Alireza Jahanbakhsh,IR Iran,IRN,MF,2,0,0,1,0,0,0,11,7,1,1,1,1,3 / 10 / 0,3,30.0,30.1,63.6,3.26,6.5
+IRN_amirhossein_hosseinzadeh,Amirhossein Hosseinzadeh,IR Iran,IRN,FW,2,0,0,1,0,0,0,14,10,3,2,1,0,2 / 22 / 1,3,17.0,29.0,71.4,1.6,3.2
+IRN_ehsan_hajisafi,Ehsan Hajisafi,IR Iran,IRN,DF,2,1,0,1,0,1,0,20,11,2,4,2,2,1 / 02 / 1,4,48.0,28.2,55.0,5.73,11.5
+IRN_mehdi_ghayedi,Mehdi Ghayedi,IR Iran,IRN,FW,1,0,0,1,0,0,0,9,6,2,1,1,0,2 / 1,1,24.0,30.2,66.7,4.68,4.7
+IRN_mehdi_torabi,Mehdi Torabi,IR Iran,IRN,MF,1,0,0,0,0,0,0,20,17,4,0,0,1,4 / 0,1,18.0,27.6,85.0,3.46,3.5
+IRN_mohammad_ghorbani,Mohammad Ghorbani,IR Iran,IRN,MF,1,1,0,2,0,0,0,19,16,3,1,1,1,7 / 1,5,53.0,28.1,84.2,12.48,12.5
+IRN_saleh_hardani,Saleh Hardani,IR Iran,IRN,DF,2,1,0,0,0,0,0,29,21,9,1,1,3,4 / 12 / 1,8,37.0,31.7,72.4,5.05,10.1
+IRN_saman_ghoddos,Saman Ghoddos,IR Iran,IRN,MF,3,3,0,4,0,0,0,64,45,12,5,4,3,3 / 05 / 13 / 1,9,99.0,29.4,70.3,8.74,26.2
+IRN_shahriyar_moghanloo,Shahriyar Moghanloo,IR Iran,IRN,FW,3,1,0,3,0,0,0,25,15,1,1,1,0,3 / 11 / 01 / 1,7,47.0,28.9,60.0,4.08,12.3
+IRN_shoja_khalilzadeh,Shoja Khalilzadeh,IR Iran,IRN,DF,3,3,0,2,0,1,0,141,118,17,1,0,2,5 / 04 / 04 / 0,8,78.0,32.0,83.7,9.6,28.8
+IRQ_ahmed_basil,Ahmed Basil,Iraq,IRQ,GK,2,2,0,0,0,0,0,71,42,8,0,0,0,0 / 00 / 0,9,2.0,25.5,59.2,3.52,7.0
+IRQ_ahmed_maknazi,Ahmed Maknazi,Iraq,IRQ,DF,1,0,0,0,0,0,0,5,3,1,2,2,0,5 / 2,4,16.0,29.7,60.0,4.28,4.3
+IRQ_ahmed_qasem,Ahmed Qasem,Iraq,IRQ,FW,3,2,0,0,0,0,0,16,13,2,0,0,0,3 / 11 / 00 / 0,1,78.0,32.0,81.2,5.15,15.5
+IRQ_aimar_sher,Aimar Sher,Iraq,IRQ,MF,1,0,0,0,0,0,0,22,20,4,1,1,1,1 / 0,1,6.0,24.6,90.9,3.14,3.1
+IRQ_akam_hashim,Akam Hashim,Iraq,IRQ,DF,3,3,0,1,0,0,0,148,126,21,10,7,2,3 / 12 / 12 / 1,17,79.0,33.7,85.1,9.37,28.1
+IRQ_ali_alhamadi,Ali Alhamadi,Iraq,IRQ,FW,3,2,0,6,0,0,0,35,26,2,4,3,0,4 / 00 / 02 / 1,4,112.0,33.5,74.3,7.56,22.7
+IRQ_ali_yousif,Ali Yousif,Iraq,IRQ,FW,1,0,0,0,0,0,0,4,4,0,0,0,0,0 / 0,0,22.0,32.4,100.0,4.54,4.5
+IRQ_amir_alammari,Amir Alammari,Iraq,IRQ,MF,3,3,0,0,0,2,0,125,99,28,1,1,3,2 / 04 / 23 / 1,16,104.0,31.4,79.2,10.19,30.6
+IRQ_frans_putros,Frans Putros,Iraq,IRQ,DF,1,1,0,0,0,0,0,28,26,14,0,0,2,4 / 1,4,32.0,28.6,92.9,10.28,10.3
+IRQ_hussein_ali,Hussein Ali,Iraq,IRQ,DF,2,2,0,1,0,0,0,40,32,9,3,1,1,1 / 03 / 0,4,71.0,32.1,80.0,9.11,18.2
+IRQ_ibrahim_bayesh,Ibrahim Bayesh,Iraq,IRQ,MF,3,3,0,1,0,0,0,48,40,7,14,12,1,1 / 04 / 26 / 4,10,112.0,31.9,83.3,9.2,27.6
+IRQ_jalal_hassan,Jalal Hassan,Iraq,IRQ,GK,2,1,0,0,0,0,0,51,33,14,0,0,0,0 / 00 / 0,11,2.0,24.2,64.7,3.54,7.1
+IRQ_kevin_yakob,Kevin Yakob,Iraq,IRQ,MF,1,0,0,1,0,0,0,12,9,2,2,2,0,2 / 0,1,15.0,27.8,75.0,3.61,3.6
+IRQ_marko_farji,Marko Farji,Iraq,IRQ,FW,2,0,0,0,0,0,0,11,7,1,6,6,2,1 / 10 / 0,3,30.0,31.9,63.6,3.49,7.0
+IRQ_merchas_doski,Merchas Doski,Iraq,IRQ,DF,3,3,0,1,0,1,0,141,115,33,9,6,5,9 / 59 / 45 / 3,22,128.0,32.1,81.6,10.48,31.4
+IRQ_mohanad_ali,Mohanad Ali,Iraq,IRQ,FW,1,0,0,0,0,0,0,2,1,0,0,0,0,1 / 0,0,16.0,28.9,50.0,2.37,2.4
+IRQ_munaf_younus,Munaf Younus,Iraq,IRQ,DF,1,0,0,0,0,0,0,19,17,4,0,0,0,2 / 0,3,22.0,30.1,89.5,8.75,8.7
+IRQ_mustafa_saadoon,Mustafa Saadoon,Iraq,IRQ,DF,1,0,0,0,0,0,0,1,1,0,0,0,0,2 / 1,2,15.0,31.6,100.0,2.48,2.5
+IRQ_rebin_sulaka,Rebin Sulaka,Iraq,IRQ,DF,2,1,0,1,0,0,1,29,23,3,0,0,0,0 / 00 / 0,3,15.0,30.7,79.3,2.21,4.4
+IRQ_youssef_amyn,Youssef Amyn,Iraq,IRQ,MF,1,0,0,0,0,0,0,6,5,1,2,1,0,1 / 1,1,18.0,28.3,83.3,3.95,4.0
+IRQ_zaid_ismael,Zaid Ismael,Iraq,IRQ,MF,2,2,0,0,0,0,0,71,63,9,1,1,1,7 / 25 / 4,10,58.0,30.8,88.7,8.12,16.2
+IRQ_zaid_tahseen,Zaid Tahseen,Iraq,IRQ,DF,2,2,0,2,0,1,0,64,53,13,1,0,3,2 / 01 / 0,7,49.0,31.9,82.8,8.4,16.8
+IRQ_zidane_iqbal,Zidane Iqbal,Iraq,IRQ,MF,3,2,0,0,0,0,0,128,118,26,8,5,0,0 / 07 / 02 / 0,1,61.0,30.2,92.2,8.08,24.2
+JOR_abdallah_nasib,Abdallah Nasib,Jordan,JOR,DF,3,3,0,0,0,0,0,97,70,34,1,0,3,4 / 24 / 01 / 0,23,86.0,32.4,72.2,8.96,26.9
+JOR_ali_azaizeh,Ali Azaizeh,Jordan,JOR,FW,3,1,0,2,0,0,0,13,12,2,2,1,0,0 / 01 / 02 / 1,3,40.0,30.0,92.3,3.08,9.2
+JOR_amer_jamous,Amer Jamous,Jordan,JOR,MF,1,0,0,0,0,0,0,4,4,1,0,0,0,1 / 0,0,10.0,27.1,100.0,2.14,2.1
+JOR_ehsan_haddad,Ehsan Haddad,Jordan,JOR,DF,3,3,0,1,0,0,0,73,54,17,4,2,2,0 / 09 / 01 / 0,9,118.0,30.9,74.0,10.31,30.9
+JOR_husam_abudahab,Husam Abudahab,Jordan,JOR,DF,2,2,0,0,0,1,0,58,43,19,0,0,0,5 / 16 / 0,7,75.0,32.4,74.1,9.92,19.8
+JOR_mohammad_abualnadi,Mohammad Abualnadi,Jordan,JOR,DF,1,1,0,0,0,0,0,31,24,9,0,0,0,0 / 0,2,31.0,31.2,77.4,8.42,8.4
+JOR_mohammad_abuhasheesh,Mohammad Abuhasheesh,Jordan,JOR,DF,1,0,0,0,0,0,0,3,3,1,0,0,0,2 / 1,1,12.0,27.6,100.0,1.66,1.7
+JOR_mohammad_abuzraiq,Mohammad Abuzraiq,Jordan,JOR,FW,2,0,0,0,0,1,0,5,4,0,0,0,0,2 / 10 / 0,1,15.0,31.4,80.0,0.82,1.6
+JOR_mohammad_aldaoud,Mohammad Aldaoud,Jordan,JOR,MF,1,0,0,0,0,0,0,5,2,0,1,1,0,0 / 0,1,7.0,25.9,40.0,1.62,1.6
+JOR_mohannad_abutaha,Mohannad Abutaha,Jordan,JOR,MF,3,3,0,1,0,1,0,87,59,15,9,8,8,4 / 010 / 23 / 1,21,170.0,31.8,67.8,10.62,31.9
+JOR_noor_alrawabdeh,Noor Alrawabdeh,Jordan,JOR,MF,3,3,0,1,0,0,0,111,84,23,8,7,3,2 / 28 / 43 / 1,16,142.0,32.3,75.7,12.81,38.4
+JOR_saed_alrosan,Saed Alrosan,Jordan,JOR,DF,1,0,0,0,0,0,0,13,12,2,0,0,0,0 / 0,0,12.0,31.0,92.3,2.43,2.4
+JOR_saleem_obaid,Saleem Obaid,Jordan,JOR,DF,3,0,0,0,0,0,0,18,12,3,0,0,0,2 / 01 / 10 / 0,2,19.0,26.7,66.7,1.4,4.2
+JOR_yazan_alarab,Yazan Alarab,Jordan,JOR,DF,3,3,0,0,0,1,0,106,94,23,8,3,1,4 / 22 / 04 / 0,18,78.0,32.4,88.7,9.42,28.3
+JOR_yazeed_abulaila,Yazeed Abulaila,Jordan,JOR,GK,3,3,0,0,0,0,0,66,42,12,0,0,0,0 / 00 / 00 / 0,16,2.0,23.5,63.6,4.53,13.6
+JPN_ao_tanaka,Ao Tanaka,Japan,JPN,MF,3,2,0,2,0,0,0,160,145,27,5,3,2,4 / 28 / 34 / 3,13,67.0,32.0,90.6,7.83,23.5
+JPN_ayumu_seko,Ayumu Seko,Japan,JPN,DF,2,1,0,0,0,0,0,50,42,8,0,0,1,0 / 02 / 1,6,26.0,29.2,84.0,4.86,9.7
+JPN_hiroki_ito,Hiroki Ito,Japan,JPN,DF,4,4,0,1,0,0,0,199,178,50,2,1,2,1 / 06 / 16 / 12 / 1,16,119.0,32.9,89.4,9.88,39.5
+JPN_junnosuke_suzuki,Junnosuke Suzuki,Japan,JPN,DF,2,0,0,0,0,1,0,7,6,1,0,0,1,0 / 02 / 0,4,34.0,29.2,85.7,2.88,5.8
+JPN_keisuke_goto,Keisuke Goto,Japan,JPN,FW,1,0,0,0,0,0,0,1,1,1,0,0,0,1 / 1,1,10.0,31.1,100.0,1.4,1.4
+JPN_kento_shiogai,Kento Shiogai,Japan,JPN,FW,1,0,0,0,0,0,0,1,1,1,0,0,0,0 / 0,0,11.0,32.8,100.0,1.76,1.8
+JPN_koki_ogawa,Koki Ogawa,Japan,JPN,FW,3,0,0,3,0,0,0,3,3,0,0,0,0,0 / 00 / 00 / 0,0,29.0,28.1,100.0,1.98,5.9
+JPN_kou_itakura,Kou Itakura,Japan,JPN,DF,2,2,0,0,0,0,0,110,107,7,0,0,1,1 / 00 / 0,8,34.0,30.9,97.3,6.69,13.4
+JPN_ritsu_doan,Ritsu Doan,Japan,JPN,MF,4,4,0,1,0,0,0,105,89,15,4,3,1,2 / 02 / 01 / 02 / 0,8,152.0,31.3,84.8,8.14,32.6
+JPN_shogo_taniguchi,Shogo Taniguchi,Japan,JPN,DF,3,2,0,0,0,1,0,127,122,17,2,0,0,0 / 01 / 00 / 0,12,56.0,30.8,96.1,8.25,24.8
+JPN_shuto_machino,Shuto Machino,Japan,JPN,FW,1,0,0,0,0,0,0,4,3,1,1,1,0,0 / 0,0,8.0,32.6,75.0,2.49,2.5
+JPN_takefusa_kubo,Takefusa Kubo,Japan,JPN,MF,1,1,0,1,0,0,0,16,12,6,1,0,0,0 / 0,1,32.0,31.2,75.0,7.81,7.8
+JPN_tsuyoshi_watanabe,Tsuyoshi Watanabe,Japan,JPN,DF,2,1,0,0,0,0,0,34,31,7,1,1,0,2 / 11 / 0,5,28.0,32.9,91.2,4.77,9.5
+JPN_yuito_suzuki,Yuito Suzuki,Japan,JPN,MF,1,0,0,0,0,0,0,4,4,0,3,3,0,0 / 0,0,14.0,33.6,100.0,2.23,2.2
+JPN_yuto_nagatomo,Yuto Nagatomo,Japan,JPN,DF,1,0,0,0,0,0,0,5,3,1,0,0,2,0 / 0,3,9.0,28.6,60.0,2.55,2.6
+JPN_zion_suzuki,Zion Suzuki,Japan,JPN,GK,4,4,0,0,0,0,0,109,76,21,0,0,0,0 / 00 / 00 / 00 / 0,24,5.0,25.7,69.7,5.11,20.4
+KOR_castrop_jens,Castrop Jens,Korea Republic,KOR,DF,1,0,0,0,0,0,0,30,27,3,4,4,0,2 / 1,2,32.0,31.2,90.0,5.52,5.5
+KOR_eom_jisung,Eom Jisung,Korea Republic,KOR,MF,2,0,0,0,0,0,0,9,9,4,2,2,0,1 / 00 / 0,0,36.0,30.9,100.0,3.12,6.2
+KOR_hwang_heechan,Hwang Heechan,Korea Republic,KOR,MF,3,1,0,1,0,0,0,47,40,7,7,6,0,0 / 01 / 02 / 1,2,62.0,30.1,85.1,4.31,12.9
+KOR_kim_jingyu,Kim Jingyu,Korea Republic,KOR,MF,2,0,0,1,0,0,0,56,54,21,0,0,0,0 / 02 / 0,3,26.0,29.6,96.4,3.9,7.8
+KOR_kim_minjae,Kim Minjae,Korea Republic,KOR,DF,3,3,0,1,0,0,0,226,221,25,3,1,5,2 / 11 / 10 / 0,20,91.0,34.4,97.8,8.94,26.8
+KOR_kim_moonhwan,Kim Moonhwan,Korea Republic,KOR,DF,1,1,0,0,0,0,0,25,22,1,0,0,1,2 / 0,1,52.0,32.1,88.0,8.57,8.6
+KOR_kim_seunggyu,Kim Seunggyu,Korea Republic,KOR,GK,3,3,0,0,0,0,0,116,85,12,0,0,0,0 / 00 / 00 / 0,20,14.0,26.9,73.3,5.23,15.7
+KOR_lee_gihyuk,Lee Gihyuk,Korea Republic,KOR,MF,3,3,0,0,0,1,0,236,217,40,4,1,7,1 / 03 / 22 / 0,27,125.0,32.8,91.9,10.3,30.9
+KOR_lee_hanbeom,Lee Hanbeom,Korea Republic,KOR,DF,3,3,0,2,0,0,0,200,183,30,3,0,3,1 / 04 / 13 / 1,21,107.0,32.3,91.5,10.38,31.2
+KOR_lee_taeseok,Lee Taeseok,Korea Republic,KOR,DF,2,2,0,0,0,0,0,45,39,10,2,2,0,1 / 14 / 1,6,68.0,32.4,86.7,6.65,13.3
+KOR_paik_seungho,Paik Seungho,Korea Republic,KOR,MF,3,3,0,0,0,1,0,152,135,25,1,0,0,0 / 02 / 11 / 0,6,63.0,29.3,88.8,7.97,23.9
+KOR_seol_youngwoo,Seol Youngwoo,Korea Republic,KOR,DF,3,3,0,2,0,0,0,123,113,17,3,1,2,3 / 00 / 02 / 1,7,155.0,34.1,91.9,10.19,30.6
+KSA_abdullah_alkhaibari,Abdullah Alkhaibari,Saudi Arabia,KSA,MF,3,3,0,1,0,0,0,58,48,11,2,1,0,1 / 11 / 01 / 0,5,76.0,28.2,82.8,7.87,23.6
+KSA_ala_alhajji,Ala Alhajji,Saudi Arabia,KSA,MF,2,0,0,0,0,0,0,17,16,4,1,0,1,0 / 00 / 0,2,33.0,26.8,94.1,2.68,5.4
+KSA_ali_lajami,Ali Lajami,Saudi Arabia,KSA,DF,3,1,0,0,0,0,0,68,56,12,2,0,3,0 / 05 / 22 / 1,16,54.0,31.6,82.4,5.51,16.5
+KSA_feras_albrikan,Feras Albrikan,Saudi Arabia,KSA,FW,3,3,0,0,0,1,0,51,32,2,2,2,0,1 / 02 / 02 / 0,2,123.0,31.5,62.7,9.43,28.3
+KSA_hassan_altambakti,Hassan Altambakti,Saudi Arabia,KSA,DF,3,3,0,0,0,0,0,87,71,14,3,1,2,1 / 06 / 02 / 1,11,67.0,32.2,81.6,7.57,22.7
+KSA_khalid_alghannam,Khalid Alghannam,Saudi Arabia,KSA,FW,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,4.0,23.4,,0.79,0.8
+KSA_mohammed_alowais,Mohammed Alowais,Saudi Arabia,KSA,GK,3,3,0,0,0,0,0,93,53,14,0,0,0,0 / 00 / 00 / 0,11,1.0,24.1,57.0,4.28,12.8
+KSA_moteb_alharbi,Moteb Alharbi,Saudi Arabia,KSA,DF,3,2,0,0,0,0,0,77,57,16,4,2,5,0 / 01 / 00 / 0,9,107.0,33.8,74.0,7.5,22.5
+KSA_musab_aljuwayr,Musab Aljuwayr,Saudi Arabia,KSA,MF,3,2,0,0,0,0,0,79,64,11,4,3,1,1 / 03 / 21 / 0,3,85.0,30.3,81.0,6.99,21.0
+KSA_nasser_aldawsari,Nasser Aldawsari,Saudi Arabia,KSA,MF,3,2,0,1,0,1,0,107,92,19,12,5,2,2 / 17 / 27 / 0,12,150.0,31.4,86.0,9.35,28.0
+KSA_nawaf_bu_washl,Nawaf Bu Washl,Saudi Arabia,KSA,DF,2,1,0,0,0,0,0,46,35,11,1,0,2,0 / 04 / 0,5,56.0,32.6,76.1,5.3,10.6
+KSA_salem_aldawsari,Salem Aldawsari,Saudi Arabia,KSA,FW,3,3,0,3,0,1,0,81,58,14,9,9,1,1 / 05 / 17 / 0,4,160.0,33.3,71.6,9.82,29.5
+KSA_saud_abdulhamid,Saud Abdulhamid,Saudi Arabia,KSA,DF,3,3,0,2,0,1,0,113,88,24,5,3,2,9 / 23 / 06 / 3,12,150.0,32.7,77.9,9.93,29.8
+KSA_sultan_mandash,Sultan Mandash,Saudi Arabia,KSA,FW,1,1,0,0,0,0,0,9,7,1,1,1,1,11 / 4,6,50.0,33.1,77.8,8.46,8.5
+MAR_amine_sbai,Amine Sbai,Morocco,MAR,FW,1,0,0,0,0,0,0,4,3,2,2,1,0,2 / 0,0,15.0,28.5,75.0,1.76,1.8
+MAR_anass_salah_eddine,Anass Salah Eddine,Morocco,MAR,DF,4,2,0,1,0,0,0,166,152,23,1,0,2,1 / 03 / 31 / 03 / 2,16,77.0,32.4,91.6,5.64,22.6
+MAR_ayyoub_bouaddi,Ayyoub Bouaddi,Morocco,MAR,MF,5,5,0,3,0,0,0,264,237,28,14,10,8,5 / 11 / 02 / 14 / 26 / 1,18,166.0,31.6,89.8,9.5,47.5
+MAR_chadi_riad,Chadi Riad,Morocco,MAR,DF,4,4,0,1,0,0,0,226,212,21,7,2,2,1 / 12 / 03 / 11 / 0,25,99.0,32.9,93.8,9.65,38.6
+MAR_chemsdine_talbi,Chemsdine Talbi,Morocco,MAR,MF,5,1,0,2,0,0,0,54,47,6,9,5,1,0 / 00 / 01 / 01 / 00 / 0,5,128.0,35.3,87.0,4.76,23.8
+MAR_marwane_saadane,Marwane Saadane,Morocco,MAR,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,1,2.0,21.6,,1.19,1.2
+MAR_noussair_mazraoui,Noussair Mazraoui,Morocco,MAR,DF,6,5,0,0,0,0,0,275,251,51,12,7,3,4 / 14 / 20 / 05 / 21 / 02 / 1,31,146.0,33.9,91.3,8.01,48.0
+MAR_redouane_halhal,Redouane Halhal,Morocco,MAR,DF,2,2,0,0,0,1,0,119,113,22,3,0,2,1 / 03 / 0,5,62.0,32.8,95.0,9.69,19.4
+MAR_samir_el_mourabet,Samir El Mourabet,Morocco,MAR,MF,5,0,0,0,0,0,0,110,100,11,3,1,1,0 / 01 / 02 / 12 / 01 / 0,3,85.0,33.1,90.9,2.92,14.6
+MAR_sofyan_amrabat,Sofyan Amrabat,Morocco,MAR,MF,3,1,0,0,0,0,0,106,98,22,1,1,1,7 / 20 / 02 / 0,5,81.0,32.4,92.5,6.29,18.9
+MAR_yassine_bounou,Yassine Bounou,Morocco,MAR,GK,6,6,0,0,0,0,0,211,142,12,0,0,1,0 / 00 / 00 / 00 / 00 / 00 / 0,38,5.0,24.5,67.3,4.67,28.0
+MAR_zakaria_el_ouahdi,Zakaria El Ouahdi,Morocco,MAR,DF,1,0,0,0,0,0,0,14,14,2,1,1,0,1 / 0,2,15.0,29.3,100.0,2.85,2.8
+MEX_alexis_vega,Alexis Vega,Mexico,MEX,FW,1,0,0,0,0,0,0,10,10,0,1,1,0,0 / 0,0,10.0,28.0,100.0,1.92,1.9
+MEX_armando_gonzalez,Armando Gonzalez,Mexico,MEX,FW,1,0,0,0,0,0,0,1,1,0,0,0,0,0 / 0,0,14.0,32.0,100.0,2.09,2.1
+MEX_cesar_huerta,Cesar Huerta,Mexico,MEX,FW,1,0,0,0,0,0,0,2,2,0,0,0,0,0 / 0,2,7.0,28.4,100.0,1.58,1.6
+MEX_edson_alvarez,Edson Alvarez,Mexico,MEX,DF,4,2,0,2,0,1,0,153,138,29,2,1,1,3 / 13 / 26 / 23 / 1,11,104.0,31.5,90.2,7.13,28.5
+MEX_erik_lira,Erik Lira,Mexico,MEX,MF,4,4,0,0,0,0,0,199,182,40,4,3,4,2 / 13 / 12 / 16 / 2,13,137.0,33.0,91.5,10.88,43.5
+MEX_gilberto_mora,Gilberto Mora,Mexico,MEX,MF,4,3,0,5,0,0,0,87,79,18,11,9,2,0 / 00 / 01 / 12 / 1,4,125.0,29.5,90.8,6.45,25.8
+MEX_guillermo_martinez,Guillermo Martinez,Mexico,MEX,FW,2,1,0,0,0,0,0,13,12,1,0,0,0,1 / 00 / 0,1,46.0,29.7,92.3,4.68,9.4
+MEX_guillermo_ochoa,Guillermo Ochoa,Mexico,MEX,GK,1,0,0,0,0,0,0,9,4,3,0,0,0,0 / 0,0,0.0,18.7,44.4,1.15,1.1
+MEX_israel_reyes,Israel Reyes,Mexico,MEX,DF,4,2,0,2,0,0,0,102,93,21,0,0,2,0 / 01 / 01 / 01 / 1,12,65.0,30.2,91.2,6.21,24.8
+MEX_jesus_gallardo,Jesus Gallardo,Mexico,MEX,DF,5,4,0,4,0,0,0,167,140,36,9,7,6,1 / 03 / 00 / 02 / 02 / 1,26,136.0,33.8,83.8,8.66,43.3
+MEX_johan_vasquez,Johan Vasquez,Mexico,MEX,DF,4,4,0,1,0,1,0,237,221,33,6,0,1,2 / 00 / 01 / 03 / 1,18,132.0,30.7,93.2,10.49,42.0
+MEX_luis_chavez,Luis Chavez,Mexico,MEX,MF,1,0,0,0,0,0,0,28,28,8,1,0,0,2 / 1,1,16.0,27.1,100.0,2.88,2.9
+MEX_orbelin_pineda,Orbelin Pineda,Mexico,MEX,MF,2,0,0,1,0,0,0,5,5,1,2,1,0,0 / 00 / 0,0,32.0,31.4,100.0,2.88,5.8
+MEX_raul_rangel,Raul Rangel,Mexico,MEX,GK,5,5,0,0,0,0,0,155,120,41,0,0,0,0 / 00 / 00 / 00 / 00 / 0,32,12.0,25.8,77.4,5.17,25.8
+NED_bart_verbruggen,Bart Verbruggen,Netherlands,NED,GK,4,4,0,0,0,0,0,123,89,18,0,0,0,0 / 00 / 00 / 00 / 0,21,6.0,24.2,72.4,5.4,21.6
+NED_frenkie_de_jong,Frenkie De Jong,Netherlands,NED,MF,4,4,0,1,0,0,0,243,224,45,7,1,7,8 / 26 / 20 / 05 / 2,15,109.0,30.4,92.2,9.66,38.7
+NED_guus_til,Guus Til,Netherlands,NED,MF,1,0,0,0,0,0,0,8,7,1,1,0,1,1 / 0,1,28.0,30.0,87.5,4.27,4.3
+NED_jorrel_hato,Jorrel Hato,Netherlands,NED,DF,1,0,0,0,0,0,0,4,2,2,0,0,0,2 / 0,3,17.0,33.2,50.0,4.44,4.4
+NED_justin_kluivert,Justin Kluivert,Netherlands,NED,MF,2,0,0,0,0,0,0,7,7,0,0,0,0,0 / 00 / 0,0,20.0,30.1,100.0,1.93,3.9
+NED_marten_de_roon,Marten De Roon,Netherlands,NED,MF,1,0,0,0,0,0,0,1,1,0,0,0,0,0 / 0,0,4.0,24.0,100.0,1.37,1.4
+NED_memphis_depay,Memphis Depay,Netherlands,NED,FW,3,0,0,0,0,1,0,17,15,2,1,1,0,0 / 00 / 00 / 0,0,50.0,31.3,88.2,2.73,8.2
+NED_nathan_ake,Nathan Ake,Netherlands,NED,DF,3,2,0,1,0,0,0,123,112,23,1,0,1,0 / 04 / 11 / 1,7,49.0,33.4,91.1,6.19,18.6
+NED_noa_lang,Noa Lang,Netherlands,NED,FW,2,0,0,0,0,0,0,13,11,2,1,1,0,0 / 00 / 0,1,12.0,28.7,84.6,1.06,2.1
+NED_quinten_timber,Quinten Timber,Netherlands,NED,MF,2,0,0,0,0,0,0,12,10,3,4,3,0,0 / 02 / 1,3,29.0,31.9,83.3,3.89,7.8
+NED_ryan_gravenberch,Ryan Gravenberch,Netherlands,NED,MF,4,4,0,5,0,0,0,126,111,28,12,9,5,1 / 15 / 03 / 00 / 0,13,129.0,35.6,88.1,9.36,37.4
+NED_wout_weghorst,Wout Weghorst,Netherlands,NED,FW,1,0,0,0,0,0,0,7,4,1,2,1,1,3 / 2,3,30.0,28.6,57.1,7.01,7.0
+NOR_alexander_sorloth,Alexander Sorloth,Norway,NOR,FW,5,5,0,5,0,0,0,110,88,11,14,13,2,2 / 13 / 02 / 00 / 01 / 0,5,187.0,33.7,80.0,7.76,38.8
+NOR_david_moller_wolfe,David Moller Wolfe,Norway,NOR,DF,5,5,0,0,0,0,0,186,162,46,8,5,5,1 / 02 / 13 / 04 / 20 / 0,19,216.0,33.4,87.1,9.72,48.6
+NOR_egil_selvik,Egil Selvik,Norway,NOR,GK,1,1,0,0,0,0,0,31,20,10,0,0,0,0 / 0,6,0.0,22.5,64.5,4.99,5.0
+NOR_fredrik_andre_bjorkan,Fredrik Andre Bjorkan,Norway,NOR,DF,1,1,0,0,0,0,0,21,19,5,1,0,3,1 / 0,3,29.0,31.0,90.5,5.78,5.8
+NOR_fredrik_aursnes,Fredrik Aursnes,Norway,NOR,MF,6,3,0,2,0,0,0,178,158,44,4,2,3,4 / 13 / 18 / 41 / 12 / 05 / 0,16,173.0,32.9,88.8,6.77,40.6
+NOR_henrik_falchener,Henrik Falchener,Norway,NOR,DF,1,1,0,0,0,0,0,23,18,2,0,0,2,1 / 1,3,23.0,33.2,78.3,6.89,6.9
+NOR_jens_petter_hauge,Jens Petter Hauge,Norway,NOR,MF,1,0,0,0,0,0,0,3,2,1,0,0,0,0 / 0,0,14.0,29.2,66.7,1.72,1.7
+NOR_julian_ryerson,Julian Ryerson,Norway,NOR,FW,4,4,0,0,0,0,0,149,131,42,5,5,2,9 / 21 / 02 / 28 / 2,10,91.0,30.2,87.9,6.57,26.3
+NOR_morten_thorsby,Morten Thorsby,Norway,NOR,MF,1,0,0,0,0,0,0,18,17,2,0,0,0,0 / 0,0,30.0,29.8,94.4,6.15,6.2
+NOR_orjan_nyland,Orjan Nyland,Norway,NOR,GK,5,5,0,0,0,0,0,204,138,60,0,0,0,0 / 00 / 00 / 00 / 00 / 0,29,6.0,27.6,67.6,6.59,32.9
+NOR_patrick_berg,Patrick Berg,Norway,NOR,MF,6,4,0,3,0,1,0,174,161,23,11,6,1,1 / 02 / 01 / 03 / 14 / 16 / 1,9,263.0,32.2,92.5,9.87,59.2
+NOR_sander_berge,Sander Berge,Norway,NOR,MF,5,5,0,0,0,0,0,425,412,79,2,1,7,3 / 13 / 14 / 00 / 00 / 0,17,192.0,33.1,96.9,12.62,63.1
+NOR_sondre_langas,Sondre Langas,Norway,NOR,DF,1,0,0,0,0,0,0,10,9,4,0,0,0,0 / 0,0,11.0,35.5,90.0,2.88,2.9
+NOR_torbjorn_heggem,Torbjorn Heggem,Norway,NOR,DF,5,5,0,1,0,0,0,301,282,46,8,2,1,1 / 01 / 02 / 03 / 22 / 0,13,141.0,33.1,93.7,10.35,51.7
+NZL_ben_old,Ben Old,New Zealand,NZL,MF,3,0,0,0,0,0,0,33,25,5,4,3,0,0 / 00 / 00 / 0,4,74.0,32.4,75.8,4.05,12.2
+NZL_callan_elliot,Callan Elliot,New Zealand,NZL,DF,1,0,0,0,0,0,0,6,4,1,0,0,0,1 / 0,2,8.0,30.9,66.7,1.88,1.9
+NZL_francis_de_vries,Francis De Vries,New Zealand,NZL,DF,2,0,0,0,0,0,0,16,7,2,1,1,0,0 / 00 / 0,1,24.0,32.3,43.8,1.96,3.9
+NZL_jesse_randall,Jesse Randall,New Zealand,NZL,FW,3,0,0,1,0,0,0,16,12,1,4,3,0,0 / 00 / 00 / 0,1,69.0,34.6,75.0,3.11,9.3
+NZL_joe_bell,Joe Bell,New Zealand,NZL,MF,3,3,0,1,0,0,0,143,120,22,2,2,3,4 / 03 / 10 / 0,12,112.0,28.7,83.9,10.72,32.2
+NZL_marko_stamenic,Marko Stamenic,New Zealand,NZL,MF,3,3,0,3,0,1,0,171,156,37,5,2,2,7 / 56 / 14 / 0,15,133.0,32.3,91.2,10.97,32.9
+NZL_max_crocombe,Max Crocombe,New Zealand,NZL,GK,3,3,0,0,0,0,0,107,78,22,0,0,0,0 / 00 / 00 / 0,22,2.0,24.0,72.9,4.35,13.1
+NZL_michael_boxall,Michael Boxall,New Zealand,NZL,DF,3,2,0,0,0,0,0,115,104,19,5,0,5,1 / 14 / 11 / 0,23,75.0,32.9,90.4,7.39,22.2
+NZL_ryan_thomas,Ryan Thomas,New Zealand,NZL,MF,3,1,0,0,0,0,0,25,18,3,0,0,0,1 / 01 / 14 / 1,5,78.0,30.5,72.0,4.33,13.0
+NZL_sarpreet_singh,Sarpreet Singh,New Zealand,NZL,MF,3,3,0,4,0,1,0,76,58,7,4,4,1,1 / 10 / 01 / 0,5,118.0,31.5,76.3,9.14,27.4
+NZL_tim_payne,Tim Payne,New Zealand,NZL,DF,3,3,0,1,0,0,0,87,72,25,2,1,2,4 / 13 / 22 / 0,8,105.0,33.7,82.8,8.35,25.0
+PAN_alberto_quintero,Alberto Quintero,Panama,PAN,MF,1,0,0,0,0,0,0,3,3,1,0,0,0,0 / 0,0,8.0,29.5,100.0,1.25,1.2
+PAN_andres_andrade,Andres Andrade,Panama,PAN,DF,3,3,0,0,0,1,0,178,147,64,0,0,6,7 / 21 / 05 / 2,29,117.0,33.2,82.6,10.13,30.4
+PAN_anibal_godoy,Anibal Godoy,Panama,PAN,MF,1,0,0,0,0,0,0,8,8,4,0,0,0,0 / 0,0,4.0,27.2,100.0,1.24,1.2
+PAN_azarias_londono,Azarias Londono,Panama,PAN,FW,3,0,0,1,0,0,0,21,20,5,4,4,1,0 / 00 / 00 / 0,4,41.0,32.7,95.2,2.85,8.5
+PAN_cristian_martinez,Cristian Martinez,Panama,PAN,MF,3,3,0,1,0,0,0,78,57,9,4,4,0,9 / 12 / 24 / 1,5,147.0,31.9,73.1,9.85,29.6
+PAN_edgar_yoel_barcenas,Edgar Yoel Barcenas,Panama,PAN,MF,3,3,0,2,0,1,0,109,96,22,8,5,3,0 / 01 / 04 / 0,12,101.0,31.4,88.1,10.26,30.8
+PAN_eric_davis,Eric Davis,Panama,PAN,DF,2,0,0,1,0,0,0,7,3,1,0,0,0,2 / 10 / 0,4,18.0,26.9,42.9,0.9,1.8
+PAN_fidel_escobar,Fidel Escobar,Panama,PAN,DF,1,1,0,0,0,0,0,27,20,12,1,0,1,5 / 0,5,45.0,30.2,74.1,9.54,9.5
+PAN_jiovany_ramos,Jiovany Ramos,Panama,PAN,DF,2,2,0,2,0,0,0,121,108,27,7,3,2,8 / 44 / 0,12,63.0,31.7,89.3,9.25,18.5
+PAN_jorge_gutierrez,Jorge Gutierrez,Panama,PAN,DF,1,1,0,0,0,0,0,23,19,4,1,1,1,4 / 1,4,43.0,30.2,82.6,9.49,9.5
+PAN_jose_cordoba,Jose Cordoba,Panama,PAN,DF,3,3,0,0,0,0,0,183,169,29,2,1,7,3 / 13 / 13 / 1,17,114.0,33.8,92.3,10.25,30.8
+PAN_jose_fajardo,Jose Fajardo,Panama,PAN,FW,3,1,0,1,0,1,0,18,11,2,0,0,0,3 / 07 / 01 / 0,0,110.0,33.2,61.1,6.4,19.2
+PAN_orlando_mosquera,Orlando Mosquera,Panama,PAN,GK,3,3,0,0,0,0,0,103,74,18,0,0,0,0 / 00 / 00 / 0,18,11.0,24.8,71.8,5.04,15.1
+PAR_alejandro_romero_gamarra,Alejandro Romero Gamarra,Paraguay,PAR,FW,1,0,0,0,0,0,0,10,6,4,0,0,0,3 / 0,0,11.0,23.5,60.0,2.18,2.2
+PAR_alex_arce,Alex Arce,Paraguay,PAR,FW,2,0,0,0,0,1,0,10,7,1,0,0,0,2 / 10 / 0,3,46.0,30.1,70.0,3.86,7.7
+PAR_alexandro_maidana,Alexandro Maidana,Paraguay,PAR,DF,2,1,0,0,0,0,0,19,13,2,0,0,0,0 / 02 / 0,1,38.0,30.6,68.4,4.17,8.3
+PAR_andres_cubas,Andres Cubas,Paraguay,PAR,MF,5,5,0,1,0,1,0,117,97,24,1,0,3,11 / 37 / 27 / 211 / 59 / 1,36,205.0,31.2,82.9,12.15,60.7
+PAR_antonio_sanabria,Antonio Sanabria,Paraguay,PAR,FW,2,1,0,0,0,0,0,10,7,0,2,1,0,1 / 02 / 2,2,45.0,31.1,70.0,4.98,10.0
+PAR_braian_ojeda,Braian Ojeda,Paraguay,PAR,MF,1,0,0,0,0,0,0,7,6,2,0,0,0,1 / 0,0,13.0,28.0,85.7,2.76,2.8
+PAR_damian_bobadilla,Damian Bobadilla,Paraguay,PAR,MF,4,2,0,0,0,0,0,32,24,2,0,0,2,3 / 04 / 00 / 05 / 3,8,98.0,31.1,75.0,6.46,25.8
+PAR_fabian_balbuena,Fabian Balbuena,Paraguay,PAR,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,1.0,21.6,,0.09,0.1
+PAR_gabriel_avalos,Gabriel Avalos,Paraguay,PAR,FW,4,2,0,1,0,0,0,23,12,1,0,0,0,1 / 02 / 00 / 00 / 0,3,69.0,31.2,52.2,4.69,18.8
+PAR_gustavo_velazquez,Gustavo Velazquez,Paraguay,PAR,DF,5,2,0,0,0,0,0,80,57,13,1,0,3,1 / 00 / 00 / 01 / 03 / 0,10,66.0,31.9,71.2,5.08,25.4
+PAR_isidro_pitta,Isidro Pitta,Paraguay,PAR,FW,1,1,0,0,0,0,0,4,3,1,0,0,0,0 / 0,0,23.0,33.6,75.0,6.04,6.0
+PAR_jose_canale,Jose Canale,Paraguay,PAR,DF,4,1,0,0,0,0,0,27,18,8,0,0,1,1 / 00 / 05 / 20 / 0,11,37.0,31.7,66.7,4.33,17.3
+PAR_miguel_almiron,Miguel Almiron,Paraguay,PAR,MF,4,4,0,4,0,1,1,67,49,11,18,14,2,4 / 14 / 04 / 19 / 3,11,129.0,33.3,73.1,8.29,33.2
+PAR_omar_alderete,Omar Alderete,Paraguay,PAR,DF,4,4,0,1,0,0,0,97,70,17,1,1,2,1 / 00 / 00 / 00 / 0,12,94.0,32.1,72.2,8.26,33.0
+PAR_orlando_gill,Orlando Gill,Paraguay,PAR,GK,5,5,0,0,0,0,0,159,68,40,0,0,0,0 / 00 / 00 / 00 / 00 / 0,45,5.0,24.6,42.8,6.29,31.4
+PAR_ramon_sosa,Ramon Sosa,Paraguay,PAR,MF,1,0,0,0,0,0,0,3,3,0,1,0,0,1 / 0,0,16.0,26.1,100.0,2.29,2.3
+POR_bernardo_silva,Bernardo Silva,Portugal,POR,MF,4,1,0,1,0,2,0,59,55,6,2,1,2,2 / 01 / 00 / 00 / 0,3,79.0,29.6,93.2,4.02,16.1
+POR_diogo_costa,Diogo Costa,Portugal,POR,GK,5,5,0,0,0,0,0,125,98,16,0,0,0,0 / 00 / 00 / 00 / 00 / 0,26,8.0,26.7,78.4,4.76,23.8
+POR_diogo_dalot,Diogo Dalot,Portugal,POR,DF,2,0,0,1,0,0,0,39,34,12,3,3,0,1 / 12 / 1,3,39.0,32.4,87.2,3.94,7.9
+POR_francisco_conceicao,Francisco Conceicao,Portugal,POR,FW,4,0,0,2,0,0,0,73,65,8,13,12,0,1 / 12 / 00 / 00 / 0,3,87.0,33.4,89.0,4.38,17.5
+POR_francisco_trincao,Francisco Trincao,Portugal,POR,FW,1,0,0,1,0,0,0,16,13,2,0,0,0,1 / 0,1,32.0,29.2,81.2,4.07,4.1
+POR_joao_cancelo,Joao Cancelo,Portugal,POR,DF,5,5,0,3,0,0,0,184,160,36,12,10,3,6 / 10 / 00 / 05 / 21 / 0,11,151.0,32.9,87.0,7.37,36.8
+POR_matheus_nunes,Matheus Nunes,Portugal,POR,MF,1,0,0,0,0,0,0,1,1,0,0,0,0,0 / 0,0,2.0,23.3,100.0,0.43,0.4
+POR_nelson_semedo,Nelson Semedo,Portugal,POR,DF,4,0,0,0,0,1,0,91,84,28,7,5,4,0 / 00 / 00 / 01 / 0,8,79.0,35.9,92.3,4.16,16.6
+POR_pedro_neto,Pedro Neto,Portugal,POR,FW,5,5,0,1,0,0,0,155,137,22,20,14,4,1 / 00 / 01 / 02 / 23 / 0,7,208.0,35.3,88.4,7.52,37.6
+POR_renato_veiga,Renato Veiga,Portugal,POR,DF,5,5,0,2,0,2,0,336,320,73,8,2,10,3 / 01 / 01 / 01 / 11 / 1,34,145.0,32.4,95.2,9.97,49.9
+POR_ruben_dias,Ruben Dias,Portugal,POR,DF,4,4,0,0,0,1,0,249,233,46,2,1,3,3 / 10 / 04 / 20 / 0,26,110.0,32.1,93.6,10.9,43.6
+POR_ruben_neves,Ruben Neves,Portugal,POR,MF,2,1,0,2,0,0,0,29,27,5,0,0,0,0 / 00 / 0,0,36.0,30.2,93.1,4.62,9.2
+POR_samu_costa,Samu Costa,Portugal,POR,DF,1,0,0,0,0,0,0,11,11,5,1,1,0,2 / 1,1,7.0,30.6,100.0,2.86,2.9
+POR_tomas_araujo,Tomas Araujo,Portugal,POR,DF,1,1,0,0,0,1,0,102,98,32,1,0,2,0 / 0,6,39.0,29.4,96.1,10.21,10.2
+POR_vitinha,Vitinha,Portugal,POR,MF,5,5,0,4,0,0,0,403,379,84,15,5,6,0 / 05 / 01 / 05 / 01 / 0,6,174.0,31.4,94.0,9.25,46.3
+QAT_abdulaziz_hatem,Abdulaziz Hatem,Qatar,QAT,MF,1,0,0,0,0,0,0,32,26,5,0,0,0,2 / 1,2,28.0,27.1,81.2,5.83,5.8
+QAT_ahmed_alganehi,Ahmed Alganehi,Qatar,QAT,MF,1,0,0,1,0,0,0,12,11,2,1,1,0,2 / 0,1,24.0,30.0,91.7,4.2,4.2
+QAT_ahmed_fathy,Ahmed Fathy,Qatar,QAT,MF,3,1,0,0,0,2,0,65,59,7,0,0,3,1 / 11 / 04 / 2,8,80.0,29.5,90.8,6.09,18.3
+QAT_akram_afif,Akram Afif,Qatar,QAT,FW,3,3,0,2,0,0,0,93,73,24,11,7,1,2 / 10 / 00 / 0,4,104.0,33.2,78.5,7.85,23.5
+QAT_alhashmi_alhussein,Alhashmi Alhussein,Qatar,QAT,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,4 / 2,5,20.0,30.2,,4.07,4.1
+QAT_assim_madibo,Assim Madibo,Qatar,QAT,MF,2,2,0,0,0,0,1,33,27,3,2,2,0,2 / 03 / 1,6,30.0,29.0,81.8,7.35,14.7
+QAT_ayoub_aloui,Ayoub Aloui,Qatar,QAT,DF,2,2,0,0,0,0,0,28,11,3,1,0,2,4 / 03 / 1,5,55.0,32.1,39.3,7.96,15.9
+QAT_boualem_khoukhi,Boualem Khoukhi,Qatar,QAT,DF,3,3,0,2,0,0,0,117,94,26,2,0,4,2 / 13 / 12 / 1,15,62.0,31.6,80.3,8.47,25.4
+QAT_homam_ahmed,Homam Ahmed,Qatar,QAT,DF,2,2,0,1,0,0,1,33,25,10,1,1,1,2 / 03 / 0,4,57.0,32.6,75.8,6.81,13.6
+QAT_issa_laye,Issa Laye,Qatar,QAT,DF,3,3,0,1,0,0,0,90,85,14,2,2,3,3 / 02 / 00 / 0,11,88.0,32.5,94.4,9.68,29.0
+QAT_jassem_gaber,Jassem Gaber,Qatar,QAT,DF,3,3,0,0,0,1,0,32,25,2,0,0,0,6 / 03 / 22 / 0,3,55.0,28.5,78.1,5.68,17.1
+QAT_karim_boudiaf,Karim Boudiaf,Qatar,QAT,MF,2,1,0,1,0,0,0,69,65,18,0,0,0,1 / 12 / 0,4,30.0,28.1,94.2,6.56,13.1
+QAT_lucas_mendes,Lucas Mendes,Qatar,QAT,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,1 / 0,0,9.0,27.0,,1.54,1.5
+QAT_mahmoud_abunada,Mahmoud Abunada,Qatar,QAT,GK,3,3,0,0,0,1,0,93,50,14,0,0,0,0 / 00 / 00 / 0,20,2.0,26.8,53.8,5.34,16.0
+QAT_mohamed_manai,Mohamed Manai,Qatar,QAT,FW,3,0,0,0,0,0,0,15,7,2,1,1,1,1 / 00 / 02 / 0,3,43.0,30.2,46.7,3.39,10.2
+QAT_sultan_albrake,Sultan Albrake,Qatar,QAT,DF,2,1,0,0,0,0,0,42,33,7,0,0,1,1 / 03 / 1,4,70.0,31.9,78.6,8.84,17.7
+QAT_yusuf_abdurisag,Yusuf Abdurisag,Qatar,QAT,FW,2,2,0,0,0,0,0,14,9,3,3,2,0,3 / 12 / 0,1,66.0,30.4,64.3,6.15,12.3
+RSA_ime_okon,Ime Okon,South Africa,RSA,DF,4,4,0,1,0,0,0,280,257,43,4,0,3,2 / 10 / 01 / 10 / 0,24,183.0,33.8,91.8,9.89,39.6
+RSA_iqraam_rayners,Iqraam Rayners,South Africa,RSA,FW,4,2,0,1,0,0,0,24,21,2,1,0,0,1 / 00 / 00 / 00 / 0,2,108.0,34.1,87.5,4.83,19.3
+RSA_jayden_adams,Jayden Adams,South Africa,RSA,MF,3,2,0,0,0,0,0,44,40,8,0,0,0,1 / 02 / 00 / 0,2,57.0,28.6,90.9,4.83,14.5
+RSA_kamogelo_sebelebele,Kamogelo Sebelebele,South Africa,RSA,FW,1,0,0,0,0,0,0,5,4,0,0,0,0,2 / 1,1,11.0,28.3,80.0,1.74,1.7
+RSA_khuliso_mudau,Khuliso Mudau,South Africa,RSA,DF,4,4,0,0,0,0,0,187,168,38,11,9,8,5 / 03 / 11 / 03 / 1,19,189.0,34.3,89.8,9.78,39.1
+RSA_lyle_foster,Lyle Foster,South Africa,RSA,FW,1,1,0,1,0,0,0,5,1,0,1,1,0,1 / 0,0,16.0,31.2,20.0,5.97,6.0
+RSA_nkosinathi_sibisi,Nkosinathi Sibisi,South Africa,RSA,DF,1,1,0,0,0,1,0,52,42,14,0,0,2,0 / 0,5,38.0,29.9,80.8,9.39,9.4
+RSA_ronwen_williams,Ronwen Williams,South Africa,RSA,GK,4,4,0,0,0,0,0,237,179,34,0,0,1,0 / 00 / 00 / 00 / 0,20,7.0,25.7,75.5,5.18,20.7
+RSA_sphephelo_sithole,Sphephelo Sithole,South Africa,RSA,MF,3,3,0,0,0,0,1,129,109,22,1,0,3,2 / 01 / 05 / 2,19,119.0,31.2,84.5,9.38,28.2
+RSA_themba_zwane,Themba Zwane,South Africa,RSA,MF,1,0,0,0,0,0,1,7,5,1,0,0,0,1 / 0,1,10.0,27.4,71.4,2.02,2.0
+RSA_tshepang_moremi,Tshepang Moremi,South Africa,RSA,FW,2,0,0,0,0,0,0,9,6,0,1,1,0,1 / 00 / 0,0,41.0,33.0,66.7,2.79,5.6
+SCO_aaron_hickey,Aaron Hickey,Scotland,SCO,DF,1,1,0,0,0,1,0,42,38,8,1,1,2,2 / 1,7,30.0,32.4,90.5,8.36,8.4
+SCO_andy_robertson,Andy Robertson,Scotland,SCO,DF,3,3,0,0,0,1,0,153,124,32,2,1,2,2 / 01 / 00 / 0,5,107.0,33.9,81.0,8.46,25.4
+SCO_angus_gunn,Angus Gunn,Scotland,SCO,GK,3,3,0,0,0,0,0,119,90,24,0,0,1,0 / 00 / 00 / 0,26,6.0,24.4,75.6,5.84,17.5
+SCO_findlay_curtis,Findlay Curtis,Scotland,SCO,FW,2,0,0,0,0,1,0,2,2,2,2,1,0,0 / 00 / 0,0,16.0,33.8,100.0,1.46,2.9
+SCO_grant_hanley,Grant Hanley,Scotland,SCO,DF,2,2,0,0,0,0,0,101,94,20,0,0,1,1 / 10 / 0,10,45.0,32.4,93.1,9.89,19.8
+SCO_jack_hendry,Jack Hendry,Scotland,SCO,DF,3,3,0,0,0,0,0,180,171,32,8,0,3,0 / 02 / 10 / 0,10,123.0,33.6,95.0,10.18,30.5
+SCO_kenny_mclean,Kenny McLEAN,Scotland,SCO,MF,3,1,0,1,0,1,0,63,56,20,7,2,1,2 / 03 / 14 / 0,3,56.0,29.2,88.9,5.48,16.4
+SCO_kieran_tierney,Kieran Tierney,Scotland,SCO,DF,2,1,0,2,0,0,0,48,36,7,0,0,2,4 / 11 / 0,4,65.0,33.4,75.0,6.15,12.3
+SCO_lawrence_shankland,Lawrence Shankland,Scotland,SCO,FW,2,2,0,4,0,0,0,34,20,0,0,0,0,3 / 01 / 0,2,70.0,29.2,58.8,10.53,21.1
+SCO_lyndon_dykes,Lyndon Dykes,Scotland,SCO,FW,2,0,0,1,0,0,0,11,7,1,1,1,0,0 / 01 / 0,1,34.0,28.2,63.6,2.95,5.9
+SCO_nathan_patterson,Nathan Patterson,Scotland,SCO,DF,3,2,0,0,0,0,0,109,94,20,4,2,3,2 / 01 / 06 / 3,8,86.0,32.1,86.2,7.01,21.0
+SCO_ross_stewart,Ross Stewart,Scotland,SCO,FW,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,7.0,27.6,,1.16,1.2
+SCO_ryan_christie,Ryan Christie,Scotland,SCO,MF,3,1,0,2,0,1,0,35,29,5,4,3,1,3 / 03 / 21 / 0,5,53.0,31.4,82.9,4.75,14.3
+SCO_scott_mckenna,Scott McKENNA,Scotland,SCO,DF,1,1,0,0,0,0,0,52,49,8,0,0,1,0 / 0,5,17.0,30.0,94.2,9.6,9.6
+SEN_abdoulaye_seck,Abdoulaye Seck,Senegal,SEN,DF,1,1,0,2,0,1,0,30,26,0,0,0,0,0 / 0,1,16.0,33.0,86.7,6.14,6.1
+SEN_assane_diao,Assane Diao,Senegal,SEN,FW,1,0,0,0,0,0,0,12,12,3,4,4,0,1 / 1,1,12.0,29.6,100.0,1.84,1.8
+SEN_bamba_dieng,Bamba Dieng,Senegal,SEN,FW,1,0,0,0,0,0,0,3,3,1,0,0,0,0 / 0,0,15.0,26.9,100.0,1.88,1.9
+SEN_edouard_mendy,Edouard Mendy,Senegal,SEN,GK,2,2,0,0,0,0,0,60,49,14,0,0,0,0 / 00 / 0,11,2.0,22.6,81.7,4.94,9.9
+SEN_el_hadji_malick_diouf,El Hadji Malick Diouf,Senegal,SEN,DF,3,2,0,0,0,0,0,89,74,21,1,0,3,4 / 14 / 11 / 0,10,97.0,31.2,83.1,7.26,21.8
+SEN_ismail_jakobs,Ismail Jakobs,Senegal,SEN,DF,3,2,0,1,0,0,0,117,106,18,2,2,2,3 / 03 / 04 / 1,12,141.0,34.7,90.6,9.82,29.5
+SEN_kalidou_koulibaly,Kalidou Koulibaly,Senegal,SEN,DF,2,2,0,0,0,0,0,83,73,17,2,0,3,9 / 12 / 1,7,44.0,31.1,88.0,8.04,16.1
+SEN_krepin_diatta,Krepin Diatta,Senegal,SEN,DF,4,4,0,1,0,0,0,283,255,57,17,10,7,4 / 22 / 04 / 34 / 2,26,164.0,32.8,90.1,11.36,45.5
+SEN_lamine_camara,Lamine Camara,Senegal,SEN,MF,4,3,0,3,0,1,0,131,117,14,7,4,0,2 / 11 / 12 / 02 / 0,11,176.0,32.6,89.3,7.87,31.5
+SEN_mory_diaw,Mory Diaw,Senegal,SEN,GK,3,2,0,0,0,0,0,95,64,19,0,0,0,0 / 00 / 00 / 0,19,4.0,23.5,67.4,4.18,12.5
+SEN_moussa_niakhate,Moussa Niakhate,Senegal,SEN,DF,4,4,0,1,0,0,0,290,271,69,6,0,4,0 / 01 / 10 / 02 / 0,24,119.0,30.9,93.4,10.65,42.6
+SUI_ardon_jashari,Ardon Jashari,Switzerland,SUI,MF,3,1,0,2,0,0,0,30,25,5,2,1,0,1 / 01 / 01 / 0,1,53.0,32.2,83.3,3.43,10.3
+SUI_cedric_itten,Cedric Itten,Switzerland,SUI,FW,3,0,0,0,0,0,0,5,3,0,0,0,1,0 / 00 / 00 / 0,1,33.0,30.1,60.0,2.48,7.4
+SUI_christian_fassnacht,Christian Fassnacht,Switzerland,SUI,FW,1,0,0,0,0,0,0,5,5,0,1,1,0,2 / 2,3,14.0,31.7,100.0,1.74,1.7
+SUI_eray_coemert,Eray Coemert,Switzerland,SUI,DF,1,0,0,0,0,0,0,5,5,1,0,0,1,2 / 0,1,11.0,32.6,100.0,3.96,4.0
+SUI_gregor_kobel,Gregor Kobel,Switzerland,SUI,GK,6,6,0,0,0,0,0,255,190,30,0,0,0,0 / 00 / 00 / 00 / 00 / 00 / 0,33,13.0,28.8,74.5,6.33,38.0
+SUI_luca_jaquez,Luca Jaquez,Switzerland,SUI,DF,2,1,0,0,0,0,0,41,31,6,1,1,2,0 / 02 / 2,5,39.0,33.6,75.6,4.81,9.6
+SUI_michel_aebischer,Michel Aebischer,Switzerland,SUI,MF,4,2,0,2,0,0,0,76,66,12,3,2,2,0 / 05 / 11 / 10 / 0,8,117.0,31.3,86.8,5.26,21.0
+SUI_miro_muheim,Miro Muheim,Switzerland,SUI,DF,3,0,0,0,0,1,0,40,31,7,1,1,0,0 / 05 / 00 / 0,6,44.0,31.9,77.5,4.02,12.1
+SUI_nico_elvedi,Nico Elvedi,Switzerland,SUI,DF,6,6,0,3,0,1,0,438,406,104,23,3,14,0 / 02 / 01 / 02 / 12 / 02 / 1,42,199.0,32.5,92.7,10.53,63.2
+SUI_noah_okafor,Noah Okafor,Switzerland,SUI,FW,1,0,0,1,0,0,0,9,7,0,2,2,0,3 / 1,1,11.0,32.9,77.8,2.91,2.9
+SUI_ricardo_rodriguez,Ricardo Rodriguez,Switzerland,SUI,DF,6,6,0,1,0,0,0,295,243,71,4,2,1,1 / 04 / 25 / 23 / 10 / 02 / 1,21,200.0,31.1,82.4,9.21,55.2
+SUI_silvan_widmer,Silvan Widmer,Switzerland,SUI,DF,5,1,0,0,0,0,0,73,57,10,3,2,3,2 / 01 / 02 / 04 / 01 / 1,11,97.0,32.5,78.1,4.53,22.7
+SUI_zeki_amdouni,Zeki Amdouni,Switzerland,SUI,FW,4,0,0,1,0,0,0,11,8,2,9,8,0,1 / 01 / 10 / 01 / 0,3,40.0,31.7,72.7,2.88,11.5
+SWE_benjamin_nygren,Benjamin Nygren,Sweden,SWE,MF,4,2,0,1,0,0,0,50,46,8,2,2,2,3 / 00 / 00 / 00 / 0,2,104.0,31.5,92.0,4.74,19.0
+SWE_carl_starfelt,Carl Starfelt,Sweden,SWE,DF,1,0,0,0,0,0,0,12,11,0,0,0,0,0 / 0,0,3.0,26.3,91.7,1.12,1.1
+SWE_daniel_svensson,Daniel Svensson,Sweden,SWE,DF,3,1,0,1,0,0,0,46,38,9,0,0,0,0 / 00 / 03 / 1,1,63.0,31.9,82.6,4.36,13.1
+SWE_elliot_stroud,Elliot Stroud,Sweden,SWE,DF,4,2,0,1,0,0,0,49,38,11,6,5,0,0 / 00 / 01 / 02 / 0,3,94.0,32.8,77.6,5.13,20.5
+SWE_gabriel_gudmundsson,Gabriel Gudmundsson,Sweden,SWE,DF,4,4,0,0,0,1,0,147,112,24,4,2,0,4 / 12 / 01 / 03 / 1,15,137.0,33.7,76.2,9.2,36.8
+SWE_gustaf_nilsson,Gustaf Nilsson,Sweden,SWE,FW,1,0,0,1,0,0,0,2,1,0,0,0,0,0 / 0,0,2.0,24.2,50.0,0.71,0.7
+SWE_isak_hien,Isak Hien,Sweden,SWE,DF,3,3,0,0,0,1,0,128,122,14,0,0,4,2 / 03 / 20 / 0,20,69.0,33.5,95.3,7.49,22.5
+SWE_jacob_widell_zetterstrom,Jacob Widell Zetterstrom,Sweden,SWE,GK,2,2,0,0,0,0,0,73,39,16,0,0,0,0 / 00 / 0,17,8.0,27.7,53.4,5.28,10.6
+SWE_jesper_karlstrom,Jesper Karlstrom,Sweden,SWE,MF,2,2,0,1,0,0,0,37,31,8,2,1,2,3 / 13 / 1,9,48.0,31.3,83.8,8.42,16.8
+SWE_ken_sema,Ken Sema,Sweden,SWE,MF,1,0,0,1,0,0,0,3,3,0,1,1,0,1 / 1,1,7.0,27.7,100.0,2.29,2.3
+SWE_kristoffer_nordfeldt,Kristoffer Nordfeldt,Sweden,SWE,GK,2,2,0,0,0,0,0,66,45,9,0,0,0,0 / 00 / 0,10,1.0,25.0,68.2,4.93,9.9
+SWE_lucas_bergvall,Lucas Bergvall,Sweden,SWE,MF,4,1,0,2,0,1,0,88,80,24,4,2,2,1 / 01 / 02 / 03 / 1,6,89.0,32.6,90.9,5.97,23.9
+SWE_taha_ali,Taha Ali,Sweden,SWE,FW,2,0,0,0,0,0,0,16,15,5,9,7,0,0 / 00 / 0,2,26.0,31.2,93.8,2.41,4.8
+TUN_ali_abdi,Ali Abdi,Tunisia,TUN,DF,3,3,0,1,0,0,0,74,51,11,5,4,2,7 / 19 / 34 / 2,15,150.0,34.8,68.9,9.98,29.9
+TUN_anis_slimane,Anis Slimane,Tunisia,TUN,MF,3,3,0,1,0,0,0,75,59,15,5,2,0,1 / 03 / 21 / 0,7,123.0,30.3,78.7,10.22,30.7
+TUN_aymen_dahmen,Aymen Dahmen,Tunisia,TUN,GK,2,2,0,0,0,0,0,48,24,11,0,0,0,0 / 00 / 0,9,0.0,19.7,50.0,3.9,7.8
+TUN_dylan_bronn,Dylan Bronn,Tunisia,TUN,DF,1,1,0,0,0,0,0,20,16,3,0,0,0,0 / 0,3,13.0,27.8,80.0,5.01,5.0
+TUN_elias_saad,Elias Saad,Tunisia,TUN,FW,2,2,0,1,0,0,0,29,22,1,3,3,0,1 / 10 / 0,2,86.0,32.3,75.9,7.74,15.5
+TUN_ellyes_skhiri,Ellyes Skhiri,Tunisia,TUN,MF,3,3,0,0,0,0,0,109,99,26,2,1,4,4 / 01 / 02 / 0,12,59.0,31.2,90.8,9.78,29.3
+TUN_firas_chaouat,Firas Chaouat,Tunisia,TUN,FW,3,0,0,0,0,0,0,7,7,0,0,0,0,0 / 00 / 00 / 0,0,35.0,34.4,100.0,2.32,6.9
+TUN_ismael_gharbi,Ismael Gharbi,Tunisia,TUN,MF,3,1,0,3,0,0,0,36,35,2,5,5,0,0 / 01 / 05 / 1,1,65.0,31.0,97.2,5.25,15.8
+TUN_mohamed_amine_ben_hmida,Mohamed Amine Ben Hmida,Tunisia,TUN,DF,3,2,0,0,0,0,0,98,81,30,4,0,5,4 / 16 / 05 / 1,16,70.0,33.8,82.7,7.34,22.0
+TUN_mohamed_hadj_mahmoud,Mohamed Hadj Mahmoud,Tunisia,TUN,MF,2,0,0,0,0,0,0,13,12,4,0,0,0,2 / 11 / 0,3,36.0,31.0,92.3,2.96,5.9
+TUN_montassar_talbi,Montassar Talbi,Tunisia,TUN,DF,3,3,0,1,0,0,0,113,107,12,0,0,4,1 / 02 / 13 / 1,13,77.0,30.6,94.7,9.98,29.9
+TUN_mortadha_ben_ouanes,Mortadha Ben Ouanes,Tunisia,TUN,DF,1,0,0,0,0,0,0,4,3,0,0,0,0,2 / 0,0,18.0,28.6,75.0,3.38,3.4
+TUN_mouhib_chamakh,Mouhib Chamakh,Tunisia,TUN,GK,1,1,0,0,0,0,0,23,16,3,0,0,0,0 / 0,5,0.0,21.3,69.6,3.89,3.9
+TUN_rani_khedira,Rani Khedira,Tunisia,TUN,MF,3,2,0,1,0,1,0,30,25,3,0,0,1,2 / 10 / 02 / 0,4,49.0,28.7,83.3,6.19,18.6
+TUN_sebastian_tounekti,Sebastian Tounekti,Tunisia,TUN,MF,3,1,0,0,0,0,0,18,16,0,3,3,0,1 / 00 / 00 / 0,0,55.0,32.9,88.9,3.71,11.1
+TUN_yan_valery,Yan Valery,Tunisia,TUN,DF,3,3,0,0,0,0,0,80,54,8,4,4,0,1 / 03 / 15 / 0,9,130.0,33.1,67.5,9.75,29.3
+TUR_abdulkerim_bardakci,Abdulkerim Bardakci,Türkiye,TUR,DF,3,3,0,3,0,0,0,242,222,50,5,2,4,7 / 12 / 15 / 0,21,93.0,31.5,91.7,10.14,30.4
+TUR_caglar_soyuncu,Caglar Soyuncu,Türkiye,TUR,DF,1,0,0,0,0,0,0,4,3,0,0,0,0,0 / 0,0,3.0,24.2,75.0,1.39,1.4
+TUR_eren_elmali,Eren Elmali,Türkiye,TUR,DF,2,1,0,0,0,1,0,59,52,11,4,3,0,1 / 03 / 0,7,60.0,34.8,88.1,7.26,14.5
+TUR_ferdi_kadioglu,Ferdi Kadioglu,Türkiye,TUR,DF,2,2,0,1,0,0,0,175,161,46,6,2,3,0 / 04 / 1,8,101.0,32.1,92.0,9.78,19.6
+TUR_irfan_can_kahveci,Irfan Can Kahveci,Türkiye,TUR,FW,1,0,0,0,0,0,0,2,2,0,0,0,0,1 / 0,0,6.0,32.6,100.0,1.02,1.0
+TUR_ismail_yuksek,Ismail Yuksek,Türkiye,TUR,MF,2,2,0,5,0,0,0,111,104,20,5,3,4,7 / 36 / 2,18,43.0,32.3,93.7,8.46,16.9
+TUR_mert_muldur,Mert Muldur,Türkiye,TUR,DF,3,1,0,3,0,0,0,81,72,17,4,1,0,0 / 05 / 20 / 0,5,57.0,31.5,88.9,5.04,15.1
+TUR_oguz_aydin,Oguz Aydin,Türkiye,TUR,FW,1,1,0,0,0,0,0,46,39,7,2,1,0,8 / 1,1,55.0,34.5,84.8,10.32,10.3
+TUR_orkun_kokcu,Orkun Kokcu,Türkiye,TUR,MF,3,2,0,3,0,0,0,85,60,19,5,4,2,3 / 00 / 07 / 2,4,67.0,31.3,70.6,6.41,19.2
+TUR_ozan_kabak,Ozan Kabak,Türkiye,TUR,DF,1,1,0,0,0,0,0,36,26,6,2,2,0,5 / 3,5,33.0,30.8,72.2,10.37,10.4
+TUR_salih_ozcan,Salih Ozcan,Türkiye,TUR,MF,2,1,0,0,0,0,0,61,52,12,0,0,3,0 / 08 / 4,10,60.0,28.6,85.2,6.6,13.2
+TUR_ugurcan_cakir,Ugurcan Cakir,Türkiye,TUR,GK,3,3,0,0,0,0,0,98,77,11,0,0,0,0 / 00 / 00 / 0,9,10.0,28.8,78.6,5.29,15.9
+TUR_yunus_akgun,Yunus Akgun,Türkiye,TUR,FW,2,1,0,0,0,1,0,52,41,6,3,2,0,1 / 02 / 1,1,52.0,31.7,78.8,5.4,10.8
+URU_darwin_nunez,Darwin Nunez,Uruguay,URU,FW,3,2,0,2,0,0,0,25,20,5,3,3,2,1 / 11 / 01 / 0,4,93.0,34.8,80.0,6.35,19.0
+URU_fernando_muslera,Fernando Muslera,Uruguay,URU,GK,3,3,0,0,0,0,0,71,57,11,0,0,0,0 / 00 / 00 / 0,12,7.0,29.7,80.3,3.69,11.1
+URU_guillermo_varela,Guillermo Varela,Uruguay,URU,DF,3,3,0,2,0,1,0,134,119,34,2,2,2,1 / 02 / 11 / 0,18,149.0,33.3,88.8,10.92,32.8
+URU_juan_manuel_sanabria,Juan Manuel Sanabria,Uruguay,URU,MF,3,2,0,3,0,1,0,103,89,20,1,1,4,0 / 01 / 011 / 5,12,129.0,32.6,86.4,8.36,25.1
+URU_mathias_olivera,Mathias Olivera,Uruguay,URU,DF,3,3,0,1,0,1,0,226,213,42,15,2,2,4 / 11 / 17 / 3,22,126.0,28.4,94.2,11.53,34.6
+URU_matias_vina,Matias Vina,Uruguay,URU,DF,1,1,0,0,0,0,0,29,23,7,2,1,0,0 / 0,1,30.0,30.5,79.3,5.23,5.2
+URU_rodrigo_aguirre,Rodrigo Aguirre,Uruguay,URU,FW,1,0,0,0,0,0,0,1,0,0,0,0,0,0 / 0,0,4.0,30.6,0.0,0.9,0.9
+URU_rodrigo_bentancur,Rodrigo Bentancur,Uruguay,URU,MF,3,3,0,4,0,1,0,174,157,34,9,6,9,1 / 04 / 28 / 2,19,145.0,32.6,90.2,11.21,33.6
+URU_sebastian_caceres,Sebastian Caceres,Uruguay,URU,DF,3,3,0,3,0,0,0,172,154,31,6,2,2,0 / 03 / 03 / 1,20,98.0,33.0,89.5,10.12,30.4
+URU_sergio_rochet,Sergio Rochet,Uruguay,URU,GK,1,0,0,0,0,0,0,19,10,4,0,0,0,0 / 0,4,3.0,28.2,52.6,3.08,3.1
+USA_alex_zendejas,Alex Zendejas,USA,USA,FW,1,0,0,1,0,0,0,7,6,3,1,0,0,3 / 0,0,20.0,27.9,85.7,3.06,3.1
+USA_antonee_robinson,Antonee Robinson,USA,USA,DF,4,4,0,0,0,1,0,221,181,46,20,18,5,3 / 06 / 13 / 010 / 3,20,206.0,34.0,81.9,10.95,43.8
+USA_chris_richards,Chris Richards,USA,USA,DF,4,4,0,1,0,1,0,291,277,31,2,0,3,1 / 02 / 21 / 03 / 0,29,97.0,30.7,95.2,10.72,42.9
+USA_haji_wright,Haji Wright,USA,USA,FW,2,0,0,0,0,0,0,1,1,0,0,0,0,0 / 00 / 0,0,4.0,31.2,100.0,0.27,0.5
+USA_joe_scally,Joe Scally,USA,USA,DF,2,1,0,0,0,0,0,53,46,9,0,0,4,0 / 01 / 0,8,53.0,31.8,86.8,5.71,11.4
+USA_mark_mckenzie,Mark McKENZIE,USA,USA,DF,1,1,0,0,0,0,0,51,47,10,0,0,1,1 / 1,8,50.0,33.0,92.2,11.34,11.3
+USA_matt_freese,Matt Freese,USA,USA,GK,4,4,0,0,0,0,0,95,63,14,0,0,0,0 / 00 / 00 / 00 / 0,23,6.0,25.5,66.3,6.03,24.1
+USA_matt_turner,Matt Turner,USA,USA,GK,1,1,0,0,0,0,0,33,24,2,0,0,0,0 / 0,9,2.0,28.3,72.7,5.94,5.9
+USA_max_arfsten,Max Arfsten,USA,USA,DF,1,0,0,0,0,0,0,0,0,0,0,0,0,0 / 0,0,2.0,27.4,,0.23,0.2
+USA_miles_robinson,Miles Robinson,USA,USA,DF,1,1,0,1,0,0,0,58,54,12,1,0,3,2 / 2,7,43.0,34.3,93.1,11.91,11.9
+USA_ricardo_pepi,Ricardo Pepi,USA,USA,FW,5,2,0,5,0,0,0,38,33,2,4,4,0,1 / 11 / 02 / 00 / 01 / 1,3,148.0,33.2,86.8,5.57,27.9
+USA_tim_ream,Tim Ream,USA,USA,DF,4,4,0,0,0,0,0,298,281,77,5,2,6,2 / 01 / 00 / 02 / 0,18,109.0,32.3,94.3,9.52,38.1
+USA_timothy_weah,Timothy Weah,USA,USA,FW,2,1,0,2,0,0,0,34,30,2,1,1,0,0 / 01 / 0,2,75.0,31.1,88.2,5.42,10.8
+USA_tyler_adams,Tyler Adams,USA,USA,MF,4,4,0,0,0,1,0,231,211,50,4,2,4,3 / 26 / 02 / 15 / 1,25,175.0,32.2,91.3,10.46,41.8
+UZB_abdukodir_khusanov,Abdukodir Khusanov,Uzbekistan,UZB,DF,3,3,0,0,0,2,0,98,81,22,0,0,5,4 / 12 / 04 / 1,17,93.0,36.5,82.7,9.3,27.9
+UZB_abdulla_abdullaev,Abdulla Abdullaev,Uzbekistan,UZB,DF,2,2,0,0,0,0,0,72,65,19,2,1,0,5 / 12 / 1,8,57.0,32.5,90.3,9.88,19.8
+UZB_abduvohid_nematov,Abduvohid Nematov,Uzbekistan,UZB,GK,2,2,0,0,0,0,0,56,28,8,0,0,0,0 / 00 / 0,9,2.0,25.1,50.0,4.62,9.2
+UZB_akmal_mozgovoy,Akmal Mozgovoy,Uzbekistan,UZB,MF,3,2,0,1,0,0,0,79,65,20,3,3,4,0 / 00 / 04 / 0,9,94.0,32.2,82.3,9.18,27.5
+UZB_azizbek_amonov,Azizbek Amonov,Uzbekistan,UZB,FW,1,0,0,1,0,0,0,6,5,1,2,2,0,0 / 0,0,16.0,30.1,83.3,2.71,2.7
+UZB_azizjon_ganiev,Azizjon Ganiev,Uzbekistan,UZB,MF,2,1,0,1,0,0,0,59,48,9,2,1,0,4 / 27 / 3,5,96.0,29.9,81.4,7.93,15.9
+UZB_behruzjon_karimov,Behruzjon Karimov,Uzbekistan,UZB,DF,2,2,0,2,0,0,0,55,43,7,10,7,3,3 / 18 / 2,8,107.0,32.2,78.2,10.34,20.7
+UZB_dostonbek_khamdamov,Dostonbek Khamdamov,Uzbekistan,UZB,MF,2,1,0,2,0,0,0,34,29,3,1,1,1,2 / 18 / 1,4,63.0,32.3,85.3,6.81,13.6
+UZB_farrukh_sayfiev,Farrukh Sayfiev,Uzbekistan,UZB,DF,1,0,0,0,0,0,0,14,12,3,2,2,0,1 / 0,2,31.0,30.6,85.7,5.77,5.8
+UZB_igor_sergeev,Igor Sergeev,Uzbekistan,UZB,FW,3,0,0,0,0,0,0,4,4,0,0,0,0,0 / 00 / 00 / 0,0,26.0,27.0,100.0,1.86,5.6
+UZB_jakhongir_urozov,Jakhongir Urozov,Uzbekistan,UZB,DF,2,1,0,0,0,0,0,45,31,10,2,0,2,1 / 02 / 0,7,39.0,30.8,68.9,5.73,11.5
+UZB_jamshid_iskanderov,Jamshid Iskanderov,Uzbekistan,UZB,MF,1,0,0,0,0,0,0,17,11,2,0,0,1,0 / 0,1,8.0,28.4,64.7,2.15,2.1
+UZB_khojiakbar_alijonov,Khojiakbar Alijonov,Uzbekistan,UZB,DF,2,1,0,0,0,0,0,41,27,5,7,7,2,1 / 09 / 3,8,87.0,32.4,65.9,8.04,16.1
+UZB_odiljon_xamrobekov,Odiljon Xamrobekov,Uzbekistan,UZB,MF,2,1,0,1,0,1,0,43,38,11,0,0,1,2 / 00 / 0,2,39.0,29.5,88.4,5.16,10.3
+UZB_oston_urunov,Oston Urunov,Uzbekistan,UZB,MF,2,1,0,0,0,0,0,10,8,1,2,2,0,0 / 00 / 0,1,35.0,30.4,80.0,4.23,8.5
+UZB_otabek_shukurov,Otabek Shukurov,Uzbekistan,UZB,MF,3,3,0,2,0,0,0,117,103,32,8,5,1,5 / 05 / 22 / 0,9,85.0,30.7,88.0,9.96,29.9
+UZB_ruslanbek_jiyanov,Ruslanbek Jiyanov,Uzbekistan,UZB,MF,1,0,0,0,0,0,0,0,0,0,0,0,0,1 / 0,0,4.0,29.4,,0.59,0.6
+UZB_rustam_ashurmatov,Rustam Ashurmatov,Uzbekistan,UZB,DF,3,3,0,0,0,0,0,123,101,39,0,0,3,1 / 03 / 01 / 0,15,80.0,31.4,82.1,9.0,27.0
+UZB_sherzod_esanov,Sherzod Esanov,Uzbekistan,UZB,MF,1,0,0,0,0,0,0,1,1,0,0,0,0,0 / 0,1,6.0,26.8,100.0,0.66,0.7
+UZB_utkir_yusupov,Utkir Yusupov,Uzbekistan,UZB,GK,1,1,0,0,0,0,0,29,17,3,0,0,0,0 / 0,11,1.0,22.5,58.6,5.09,5.1

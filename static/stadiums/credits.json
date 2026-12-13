@@ -1,0 +1,82 @@
+{
+ "vancouver": {
+  "file": "vancouver.jpg",
+  "title": "File:BC Place Opening Day 2011-09-30.jpg",
+  "author": "Yvrphoto",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BC_Place_Opening_Day_2011-09-30.jpg"
+ },
+ "boston": {
+  "file": "boston.jpg",
+  "title": "File:Gillette Stadium02.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gillette_Stadium02.jpg"
+ },
+ "dallas": {
+  "file": "dallas.jpg",
+  "title": "File:Arlington June 2020 4 (AT&T Stadium).jpg",
+  "author": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arlington_June_2020_4_(AT%26T_Stadium).jpg"
+ },
+ "houston": {
+  "file": "houston.jpg",
+  "title": "File:NRG Stadium SBLI.jpg",
+  "author": "VOA News - B Allen",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:NRG_Stadium_SBLI.jpg"
+ },
+ "kansas_city": {
+  "file": "kansas_city.jpg",
+  "title": "File:Arrowhead Stadium (Kansas City).jpg",
+  "author": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arrowhead_Stadium_(Kansas_City).jpg"
+ },
+ "mexico_city": {
+  "file": "mexico_city.jpg",
+  "title": "File:Estadio Azteca1706p2.jpg",
+  "author": "Carlos Valenzuela Montuy",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Estadio_Azteca1706p2.jpg"
+ },
+ "miami": {
+  "file": "miami.jpg",
+  "title": "File:Cleveland Browns 17-39 Miami Dolphins (Nov 13, 2022) - Hard Rock Stadium - file 33.jpg",
+  "author": "Elbert Hampton",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Cleveland_Browns_17-39_Miami_Dolphins_(Nov_13,_2022)_-_Hard_Rock_Stadium_-_file_33.jpg"
+ },
+ "monterrey": {
+  "file": "monterrey.jpg",
+  "title": "File:Estadio BBVA Bancomer (1).jpg",
+  "author": "Presidencia de la República Mexicana",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Estadio_BBVA_Bancomer_(1).jpg"
+ },
+ "philadelphia": {
+  "file": "philadelphia.jpg",
+  "title": "File:Lincoln Financial Field, Philadelphia.jpg",
+  "author": "The original uploader was Betp at French Wikipedia. - modifications by User:Maps and stuff: perspective correction to st",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Financial_Field,_Philadelphia.jpg"
+ },
+ "san_francisco": {
+  "file": "san_francisco.jpg",
+  "title": "File:Levi's Stadium interior 1.jpg",
+  "author": "Matthew Roth",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Levi%27s_Stadium_interior_1.jpg"
+ }
+}

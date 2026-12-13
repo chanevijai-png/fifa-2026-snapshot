@@ -1,0 +1,50 @@
+{
+ "FRA_kylian_mbappe": {
+  "file": "FRA_kylian_mbappe.jpg",
+  "title": "File:Kylian Mbappé 2018.jpg",
+  "author": "Антон Зайцев",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg"
+ },
+ "ENG_harry_kane": {
+  "file": "ENG_harry_kane.jpg",
+  "title": "File:Harry Kane 2023.jpg",
+  "author": "Number 10",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Harry_Kane_2023.jpg"
+ },
+ "SEN_ismaila_sarr": {
+  "file": "SEN_ismaila_sarr.jpg",
+  "title": "File:Ismaila Sarr 2022.jpg",
+  "author": "SENEGO TV HD",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ismaila_Sarr_2022.jpg"
+ },
+ "ARG_alexis_mac_allister": {
+  "file": "ARG_alexis_mac_allister.jpg",
+  "title": "File:Alexis Mac Allister WC 2022.jpg",
+  "author": "Hossein Zohrevand",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_WC_2022.jpg"
+ },
+ "ESP_pedri": {
+  "file": "ESP_pedri.jpg",
+  "title": "File:Pedri France v Spain 7.24.26-244.jpg",
+  "author": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pedri_France_v_Spain_7.24.26-244.jpg"
+ },
+ "ESP_lamine_yamal": {
+  "file": "ESP_lamine_yamal.jpg",
+  "title": "File:Lamine Yamal in 2025.jpg",
+  "author": "Biso",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+ }
+}

@@ -1,0 +1,49 @@
+team,team_id,matches,wins,draws,losses,goals_for,goals_against,goal_difference,furthest_stage,finish,avg_total_pressures,avg_forced_turnovers,avg_ball_recovery_time_s,shots,shots_on_target
+France,FRA,8,6,0,2,20,10,10,Bronze final,Fourth place,246.5,41.2,15.4,139,60
+England,ENG,8,6,1,1,20,12,8,Bronze final,Third place,241.4,34.2,16.0,118,54
+Argentina,ARG,8,7,0,1,19,8,11,Final,Runner-up,256.8,43.9,16.1,115,46
+Belgium,BEL,6,3,2,1,14,7,7,Quarter-final,Eliminated: Quarter-final,263.7,43.8,15.3,112,36
+Spain,ESP,8,7,1,0,14,1,13,Final,Champion,242.6,49.9,11.4,140,54
+Norway,NOR,6,4,0,2,13,11,2,Quarter-final,Eliminated: Quarter-final,236.5,32.2,16.6,65,26
+Germany,GER,4,2,0,2,11,5,6,Round of 32,Eliminated: Round of 32,228.8,47.2,12.4,74,28
+Netherlands,NED,4,2,1,1,11,5,6,Round of 32,Eliminated: Round of 32,234.8,41.2,16.4,46,23
+USA,USA,5,3,0,2,11,8,3,Round of 16,Eliminated: Round of 16,215.2,44.0,13.2,59,19
+Mexico,MEX,5,4,0,1,10,3,7,Round of 16,Eliminated: Round of 16,213.0,35.6,14.8,70,24
+Brazil,BRA,5,3,1,1,10,4,6,Round of 16,Eliminated: Round of 16,267.6,37.2,19.3,73,28
+Switzerland,SUI,6,4,1,1,10,6,4,Quarter-final,Eliminated: Quarter-final,263.5,47.5,14.1,74,30
+Senegal,SEN,4,1,0,3,10,9,1,Round of 32,Eliminated: Round of 32,263.8,41.2,17.0,68,23
+Morocco,MAR,6,4,1,1,10,6,4,Quarter-final,Eliminated: Quarter-final,239.3,43.7,13.7,69,28
+Canada,CAN,5,2,1,2,9,6,3,Round of 16,Eliminated: Round of 16,236.6,45.6,13.3,81,28
+Portugal,POR,5,2,2,1,8,3,5,Round of 16,Eliminated: Round of 16,256.4,37.6,16.2,62,17
+Japan,JPN,4,1,2,1,8,5,3,Round of 32,Eliminated: Round of 32,279.5,34.8,20.2,32,12
+Egypt,EGY,5,1,3,1,8,7,1,Round of 16,Eliminated: Round of 16,272.0,44.8,16.6,67,19
+Sweden,SWE,4,1,1,2,7,10,-3,Round of 32,Eliminated: Round of 32,214.8,37.5,18.2,48,25
+Croatia,CRO,4,2,0,2,6,7,-1,Round of 32,Eliminated: Round of 32,252.8,37.2,17.6,37,19
+Austria,AUT,4,1,1,2,6,9,-3,Round of 32,Eliminated: Round of 32,305.0,37.5,21.0,31,7
+Bosnia and Herzegovina,BIH,4,1,1,2,5,8,-3,Round of 32,Eliminated: Round of 32,249.5,42.0,13.5,37,14
+Algeria,ALG,4,1,1,2,5,9,-4,Round of 32,Eliminated: Round of 32,253.8,45.2,15.1,44,15
+Côte d'Ivoire,CIV,4,2,0,2,5,4,1,Round of 32,Eliminated: Round of 32,280.8,44.0,17.7,45,14
+Congo DR,COD,4,1,1,2,5,5,0,Round of 32,Eliminated: Round of 32,308.5,43.0,21.3,41,9
+Colombia,COL,5,3,1,1,5,1,4,Round of 16,Eliminated: Round of 16,217.6,38.8,14.4,94,30
+Cabo Verde,CPV,4,0,3,1,4,5,-1,Round of 32,Eliminated: Round of 32,313.0,47.8,19.1,49,13
+New Zealand,NZL,3,0,1,2,4,10,-6,Group stage,Eliminated: Group stage,281.3,39.3,16.0,31,13
+Türkiye,TUR,3,1,0,2,3,5,-2,Group stage,Eliminated: Group stage,163.3,40.3,10.0,70,14
+Jordan,JOR,3,0,0,3,3,8,-5,Group stage,Eliminated: Group stage,382.7,46.3,22.7,24,9
+Paraguay,PAR,5,2,1,2,3,6,-3,Round of 16,Eliminated: Round of 16,337.8,49.8,17.8,35,12
+Australia,AUS,4,1,2,1,3,3,0,Round of 32,Eliminated: Round of 32,307.2,43.5,18.5,42,13
+IR Iran,IRN,3,0,3,0,3,3,0,Group stage,Eliminated: Group stage,291.3,44.0,15.9,37,10
+Uruguay,URU,3,0,2,1,3,4,-1,Group stage,Eliminated: Group stage,248.3,44.3,13.4,49,13
+Czechia,CZE,3,0,1,2,2,6,-4,Group stage,Eliminated: Group stage,285.7,39.7,18.9,34,8
+Ecuador,ECU,4,1,1,2,2,4,-2,Round of 32,Eliminated: Round of 32,231.2,44.0,13.4,53,20
+Uzbekistan,UZB,3,0,0,3,2,11,-9,Group stage,Eliminated: Group stage,314.7,45.0,16.7,18,5
+Korea Republic,KOR,3,1,0,2,2,3,-1,Group stage,Eliminated: Group stage,187.7,35.3,14.9,32,11
+Haiti,HAI,3,0,0,3,2,8,-6,Group stage,Eliminated: Group stage,270.0,37.7,16.4,31,8
+Ghana,GHA,4,1,1,2,2,3,-1,Round of 32,Eliminated: Round of 32,290.0,39.0,22.4,23,3
+Tunisia,TUN,3,0,0,3,2,12,-10,Group stage,Eliminated: Group stage,267.3,36.3,23.0,18,5
+Qatar,QAT,3,0,1,2,2,10,-8,Group stage,Eliminated: Group stage,277.3,33.7,20.2,17,6
+South Africa,RSA,4,1,1,2,2,4,-2,Round of 32,Eliminated: Round of 32,270.2,39.5,18.3,39,12
+Curaçao,CUW,3,0,1,2,1,9,-8,Group stage,Eliminated: Group stage,327.7,40.3,18.9,29,8
+Iraq,IRQ,3,0,0,3,1,12,-11,Group stage,Eliminated: Group stage,283.7,40.7,20.4,21,2
+Scotland,SCO,3,1,0,2,1,4,-3,Group stage,Eliminated: Group stage,258.3,35.7,23.4,29,8
+Saudi Arabia,KSA,3,0,2,1,1,5,-4,Group stage,Eliminated: Group stage,345.0,42.7,17.7,17,8
+Panama,PAN,3,0,0,3,0,4,-4,Group stage,Eliminated: Group stage,251.0,49.0,15.5,32,8
