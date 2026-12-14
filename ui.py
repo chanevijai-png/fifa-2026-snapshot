@@ -129,6 +129,24 @@ h1 {{ text-transform: uppercase; }}
 [data-testid="stDataFrame"] {{ border-radius: 16px; overflow: hidden; }}
 .footer {{ color: {MUTED}; font-size: 0.8rem; margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); }}
 .footer a {{ color: {WHITE}; }}
+/* Power BI style KPI tiles */
+.kpi-strip {{ display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap:12px; margin: 4px 0 18px; }}
+.kpi {{ background: rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.10); border-radius:16px;
+        padding: 12px 14px 12px 16px; position:relative; overflow:hidden; }}
+.kpi::before {{ content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:{GRADIENT}; }}
+.kpi .k-label {{ color:{MUTED}; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; }}
+.kpi .k-value {{ font-family:'Space Grotesk',sans-serif; font-size:1.7rem; font-weight:700; line-height:1.15; }}
+.kpi .k-sub {{ color:{MUTED}; font-size:0.75rem; }}
+.kpi .k-bar {{ height:5px; border-radius:99px; background:rgba(255,255,255,0.08); margin-top:6px; overflow:hidden; }}
+.kpi .k-bar > div {{ height:100%; background:{GRADIENT}; }}
+.filter-chip {{ display:inline-block; padding:4px 12px; border-radius:999px; font-size:0.8rem; font-weight:600;
+                background:rgba(61,123,255,0.18); border:1px solid rgba(61,123,255,0.55); }}
+
+/* Head-to-head bars (Match Centre) */
+.h2h-row {{ display:grid; grid-template-columns: 70px 1fr 70px; align-items:center; gap:10px; margin:6px 0; }}
+.h2h-row .v {{ font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:1.05rem; }}
+.h2h-row .lbl {{ text-align:center; color:{MUTED}; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:4px; }}
+.h2h-row .track {{ display:flex; height:10px; border-radius:99px; overflow:hidden; background:rgba(255,255,255,0.06); }}
 </style>
 """
 
@@ -284,3 +302,90 @@ def style_chart(fig, height: int | None = None, **layout):
     fig.update_xaxes(gridcolor="rgba(255,255,255,0.06)", zerolinecolor="rgba(255,255,255,0.1)")
     fig.update_yaxes(gridcolor="rgba(255,255,255,0.06)", zerolinecolor="rgba(255,255,255,0.1)")
     return fig
+
+
+# ---------------------------------------------------------------------------
+# Power BI style KPI tiles and cross-filtering helpers
+# ---------------------------------------------------------------------------
+def kpi(label: str, value, sub: str = "", share: float | None = None) -> str:
+    """One compact KPI tile. share (0-1) draws a small progress bar under the number."""
+    bar = ""
+    if share is not None and not pd_isna(share):
+        bar = f'<div class="k-bar"><div style="width:{max(0, min(1, share)) * 100:.0f}%"></div></div>'
+    return (f'<div class="kpi"><div class="k-label">{esc(label)}</div><div class="k-value">{value}</div>'
+            f'{bar}<div class="k-sub">{sub}</div></div>')
+
+
+def kpi_strip(tiles: list[str]) -> None:
+    st.markdown(f'<div class="kpi-strip">{"".join(tiles)}</div>', unsafe_allow_html=True)
+
+
+def pd_isna(v) -> bool:
+    try:
+        return v != v  # NaN is the only value not equal to itself
+    except Exception:
+        return False
+
+
+def pct(part, whole) -> float:
+    return float(part) / float(whole) if whole else float("nan")
+
+
+def fmt_pct(share: float) -> str:
+    return "–" if pd_isna(share) else f"{share * 100:.0f}%"
+
+
+def chart_key(name: str) -> str:
+    """Key for a clickable chart. It changes when the filter is cleared, which resets the selection."""
+    return f"{name}_{st.session_state.get(name + '__v', 0)}"
+
+
+def clear_selection(*names: str) -> None:
+    for name in names:
+        st.session_state[name + "__v"] = st.session_state.get(name + "__v", 0) + 1
+
+
+def selected_points(name: str) -> list[dict]:
+    """Points the user clicked on a chart drawn with key=chart_key(name)."""
+    state = st.session_state.get(chart_key(name))
+    try:
+        return list(state["selection"]["points"])
+    except (KeyError, TypeError):
+        return []
+
+
+def selected_rows(name: str) -> list[int]:
+    """Rows the user clicked in a dataframe drawn with key=chart_key(name)."""
+    state = st.session_state.get(chart_key(name))
+    try:
+        return list(state["selection"]["rows"])
+    except (KeyError, TypeError):
+        return []
+
+
+def new_value(name: str, value):
+    """Return value only the first time it appears, so an old click doesn't keep overriding a dropdown."""
+    seen_key = "__seen_" + name
+    previous = st.session_state.get(seen_key)
+    st.session_state[seen_key] = value
+    return value if value is not None and value != previous else None
+
+
+def h2h_bars(home: str, away: str, rows: list[tuple[str, float, float, str]]) -> None:
+    """Head-to-head bars: for each stat, home value | split bar | away value.
+
+    rows: (label, home value, away value, format spec).
+    """
+    out = []
+    for label, h, a, f in rows:
+        total = (h or 0) + (a or 0)
+        hs = (h or 0) / total * 100 if total else 50
+        out.append(
+            f'<div class="h2h-row">'
+            f'<div class="v" style="color:{RED};">{format(h, f)}</div>'
+            f'<div><div class="lbl">{esc(label)}</div>'
+            f'<div class="track"><div style="width:{hs:.1f}%; background:{RED};"></div>'
+            f'<div style="width:{100 - hs:.1f}%; background:{BLUE};"></div></div></div>'
+            f'<div class="v" style="color:{BLUE}; text-align:right;">{format(a, f)}</div></div>'
+        )
+    st.markdown(f'<div class="glass">{"".join(out)}</div>', unsafe_allow_html=True)

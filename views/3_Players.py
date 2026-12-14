@@ -3,19 +3,36 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
+import charts
 import ui
-from data_loader import load_player_match_stats, load_players
+from data_loader import load_matches, load_player_match_stats, load_players
 
 POSITIONS = {"GK": "Goalkeeper", "DF": "Defender", "MF": "Midfielder", "FW": "Forward"}
 
 players = load_players()
 pms = load_player_match_stats()
+matches = load_matches()
 
 # A label that is unique even when two players share a name.
 players["label"] = players["player_name"] + " (" + players["team"] + ")"
 labels = sorted(players["label"])
 
 ui.page_header("1,042 players", "Players", "Top scorers, speed demons, a searchable list of every player, and player profiles.")
+
+_pm = pms
+ui.kpi_strip([
+    ui.kpi("Players used", f"{len(players):,}", f"{int((players['starts'] > 0).sum()):,} started a match"),
+    ui.kpi("Different scorers", int((players["goals"] > 0).sum()), f"{int(players['goals'].sum())} goals between them"),
+    ui.kpi("Shot accuracy", ui.fmt_pct(ui.pct(players["shots_on_target"].sum(), players["shots"].sum())),
+           f"{int(players['shots'].sum()):,} shots", ui.pct(players["shots_on_target"].sum(), players["shots"].sum())),
+    ui.kpi("Pass accuracy", ui.fmt_pct(ui.pct(_pm["passes_completed"].sum(), _pm["passes_attempted"].sum())),
+           f"{int(_pm['passes_completed'].sum()):,} passes completed",
+           ui.pct(_pm["passes_completed"].sum(), _pm["passes_attempted"].sum())),
+    ui.kpi("Fastest sprint", f"{players['top_speed_kmh'].max():.1f}",
+           f"km/h · {ui.esc(players.loc[players['top_speed_kmh'].idxmax(), 'player_name'])}"),
+    ui.kpi("Most km run", f"{players['total_distance_km'].max():.0f}",
+           f"km · {ui.esc(players.loc[players['total_distance_km'].idxmax(), 'player_name'])}"),
+])
 
 # ---------------------------------------------------------------------------
 # 1. Golden Boot
@@ -76,12 +93,15 @@ for tab, (name, df, col, axis, caption, fmt) in zip(tabs, BOARDS):
             top, x=col, y="label", orientation="h", text=col,
             labels={col: axis, "label": "Player"}, color=col, color_continuous_scale=[ui.BLUE, ui.RED],
         )
-        fig.update_traces(texttemplate=f"%{{text:{fmt}}}", textposition="outside")
-        ui.style_chart(fig, height=440, xaxis_title=axis, yaxis_title="Player", coloraxis_showscale=False)
+        fig.update_traces(texttemplate=f"%{{text:{fmt}}}", textposition="outside",
+                          unselected=dict(marker=dict(opacity=0.35)))
+        ui.style_chart(fig, height=440, xaxis_title=axis, yaxis_title="Player", coloraxis_showscale=False,
+                       clickmode="event+select", dragmode=False)
         if col == "pass_completion_pct":
             fig.update_xaxes(range=[min(80, top[col].min() - 2), 100])
-        st.plotly_chart(fig, width="stretch", key=f"board_{col}")
-        st.caption(f"Top 10 players. {caption}")
+        st.plotly_chart(fig, width="stretch", on_select="rerun", selection_mode="points", config={"displayModeBar": False},
+                        key=ui.chart_key(f"board_{col}"))
+        st.caption(f"Top 10 players. {caption} Click a bar to open that player's profile below.")
 
 st.divider()
 
@@ -104,14 +124,16 @@ if pos_filter:
     table = table[table["position"].isin(pos_filter)]
 
 table = table.assign(flag=table["team_id"].map(ui.flag_data_uri))
+shown = table.sort_values(["goals", "appearances"], ascending=False)
 st.dataframe(
-    table[[
+    shown[[
         "flag", "player_name", "team", "position", "appearances", "starts", "goals", "shots",
         "pass_completion_pct", "interceptions", "tackles_won", "total_distance_km", "top_speed_kmh",
-    ]].sort_values(["goals", "appearances"], ascending=False),
+    ]],
     hide_index=True,
     width="stretch",
     height=380,
+    on_select="rerun", selection_mode="single-row", key=ui.chart_key("pl_table"),
     column_config={
         "flag": st.column_config.ImageColumn("", width="small"),
         "player_name": "Player", "team": "Team", "position": "Pos", "appearances": "Apps",
@@ -122,7 +144,7 @@ st.dataframe(
         "top_speed_kmh": st.column_config.NumberColumn("Top speed (km/h)", format="%.1f"),
     },
 )
-st.caption(f"{len(table)} of {len(players)} players match your filters. Click a column header to sort.")
+st.caption(f"{len(table)} of {len(players)} players match your filters. Click a column header to sort, or tick a row to open that player's profile.")
 
 st.divider()
 
@@ -130,8 +152,18 @@ st.divider()
 # 4. Player profile
 # ---------------------------------------------------------------------------
 st.subheader("Player profile")
-default = labels.index(players.loc[players["goals"].idxmax(), "label"])
-chosen = st.selectbox("Pick a player", labels, index=default)
+# Cross-filtering: a click on any leaderboard bar or table row picks the player here.
+for _name, _df, _col, *_ in BOARDS:
+    _pts = ui.selected_points(f"board_{_col}")
+    _new = ui.new_value(f"board_{_col}", _pts[0].get("y") if _pts else None)
+    if _new in labels:
+        st.session_state["profile_pick"] = _new
+_rows = ui.selected_rows("pl_table")
+_new = ui.new_value("pl_table", shown.iloc[_rows[0]]["label"] if _rows and _rows[0] < len(shown) else None)
+if _new in labels:
+    st.session_state["profile_pick"] = _new
+st.session_state.setdefault("profile_pick", players.loc[players["goals"].idxmax(), "label"])
+chosen = st.selectbox("Pick a player", labels, key="profile_pick")
 p = players[players["label"] == chosen].iloc[0]
 
 photo_col, stats_col = st.columns([1, 3])
@@ -182,6 +214,38 @@ ui.style_chart(fig_p, xaxis_title="Match (date · stage)", yaxis_title="Passes",
 c2.plotly_chart(fig_p, width="stretch")
 c2.caption("Passes attempted and completed in each match the player appeared in.")
 
+# Form heatmap: every match the player played, each stat coloured against all players in the same position.
+st.markdown("#### Match-by-match form")
+FORM = {
+    "Goals": ("goals", ".0f"), "Shots": ("shots", ".0f"), "On target": ("shots_on_target", ".0f"),
+    "Passes done": ("passes_completed", ".0f"), "Pass %": ("pass_completion_pct", ".0f"),
+    "Line breaks": ("line_breaks_completed", ".0f"), "Take-ons": ("take_ons", ".0f"),
+    "Tackles won": ("tackles_won", ".0f"), "Intercepts": ("interceptions", ".0f"),
+    "Ball won back": ("possession_regains", ".0f"), "Distance (km)": ("distance_km", ".1f"),
+    "Top speed": ("top_speed_kmh", ".1f"), "Sprints": ("sprints_zone4_5", ".0f"),
+}
+_peer = pms[pms["position"] == p["position"]].copy()
+_peer["distance_km"] = _peer["total_distance_m"] / 1000
+_ranked = pd.DataFrame({k: _peer[c].rank(pct=True) * 100 for k, (c, _f) in FORM.items()}, index=_peer.index)
+_opp = matches.set_index("match_id")
+_g = games.copy()
+_g["opp"] = [
+    (_opp.at[mid, "away_team_id"] if _opp.at[mid, "home_team_id"] == tid else _opp.at[mid, "home_team_id"])
+    for mid, tid in zip(_g["match_id"], _g["team_id"])
+]
+_g["row"] = _g["date"].map(lambda d: f"{d:%d %b}") + " vs " + _g["opp"] + " · " + _g["stage"]
+form_vals = pd.DataFrame({k: _g[c].values for k, (c, _f) in FORM.items()}, index=_g["row"].values)
+form_pct = _ranked.loc[_g.index].set_axis(_g["row"].values)
+_fig_form = charts.percentile_heatmap(
+    form_vals, form_pct, {k: f for k, (_c, f) in FORM.items()}, height=110 + 38 * len(_g),
+)
+st.plotly_chart(_fig_form, width="stretch", config={"displayModeBar": False})
+st.caption(
+    f"One row per match {p['player_name']} played, one column per stat. The number is what they did in that match; "
+    f"the colour compares it with every {POSITIONS.get(p['position'], 'player').lower()} appearance at the "
+    "tournament (red = among the best, dark navy = among the lowest)."
+)
+
 st.divider()
 
 # ---------------------------------------------------------------------------
@@ -199,15 +263,24 @@ RADAR = {
     "Interceptions": rates["interceptions"] / apps,
     "Tackles won": rates["tackles_won"] / apps,
     "Distance (km)": rates["distance_per_match_km"],
+    "Shots": rates["shots"] / apps,
+    "Ball progressions": rates["ball_progressions"] / apps,
 }
 radar_raw = pd.DataFrame(RADAR)
-# Percentile: 100 means the best of all 1,042 players on that stat, 50 means middle of the pack.
-radar_pct = radar_raw.rank(pct=True) * 100
+basis = st.radio(
+    "Rank each player against", ["Everyone", "Players in the same position"], horizontal=True,
+    help="'Same position' compares a defender with other defenders, a forward with other forwards, and so on.",
+)
+if basis == "Everyone":
+    # Percentile: 100 means the best of all 1,042 players on that stat, 50 means middle of the pack.
+    radar_pct = radar_raw.rank(pct=True) * 100
+else:
+    radar_pct = radar_raw.groupby(players["position"]).rank(pct=True) * 100
 
 c1, c2 = st.columns(2)
 messi = next((l for l in labels if l.startswith("Lionel Messi")), labels[0])
 a = c1.selectbox("Player A", labels, index=labels.index(messi))
-b = c2.selectbox("Player B", labels, index=default)
+b = c2.selectbox("Player B", labels, index=labels.index(players.loc[players["goals"].idxmax(), "label"]))
 pa = players[players["label"] == a].iloc[0]
 pb = players[players["label"] == b].iloc[0]
 v1, v2, v3 = st.columns([2, 1, 2])
@@ -239,8 +312,8 @@ ui.style_chart(
 )
 st.plotly_chart(fig_r, width="stretch")
 st.caption(
-    "Each spoke is a per-match average, shown as a percentile against all players: 100 is the best in the "
-    "tournament, 50 is the middle. Hover to see the actual per-match number."
+    "Each spoke is a per-match average, shown as a percentile: 100 is the best, 50 is the middle. Choose whether "
+    "that is against every player or only players in the same position. Hover to see the actual per-match number."
 )
 
 ui.footer()

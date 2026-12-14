@@ -5,6 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
+import charts
 import ui
 from data_loader import (
     load_events,
@@ -87,6 +88,51 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+# ---------------------------------------------------------------------------
+# Head-to-head KPI bars
+# ---------------------------------------------------------------------------
+_sh = shots[shots["match_id"] == match_id]
+_pm = pms[pms["match_id"] == match_id]
+
+
+def _team_numbers(tid: str) -> dict:
+    t_sh = _sh[_sh["team_id"] == tid]
+    t_pm = _pm[_pm["team_id"] == tid]
+    return {
+        "shots": len(t_sh), "on_target": int(t_sh["on_target"].sum()),
+        "shot_acc": ui.pct(t_sh["on_target"].sum(), len(t_sh)) * 100 if len(t_sh) else 0,
+        "passes": int(t_pm["passes_completed"].sum()),
+        "pass_acc": ui.pct(t_pm["passes_completed"].sum(), t_pm["passes_attempted"].sum()) * 100 if len(t_pm) else 0,
+        "line_breaks": int(t_pm["line_breaks_completed"].sum()),
+        "regains": int(t_pm["possession_regains"].sum()),
+        "km": t_pm["total_distance_m"].sum() / 1000,
+    }
+
+
+_h, _a = _team_numbers(home_id), _team_numbers(away_id)
+_share = ui.pct(_h["passes"], _h["passes"] + _a["passes"])
+st.markdown(
+    f"<div style='display:flex; justify-content:space-between; font-weight:700; margin-top:4px;'>"
+    f"<span>{ui.team_label(home, home_id)}</span><span style='color:{ui.MUTED}; font-size:0.8rem; "
+    f"letter-spacing:0.1em;'>MATCH STATS</span><span>{ui.team_label(away, away_id)}</span></div>",
+    unsafe_allow_html=True,
+)
+ui.h2h_bars(home, away, [
+    ("Goals", m["home_score"], m["away_score"], "d"),
+    ("Shots", _h["shots"], _a["shots"], "d"),
+    ("Shots on target", _h["on_target"], _a["on_target"], "d"),
+    ("Shot accuracy %", _h["shot_acc"], _a["shot_acc"], ".0f"),
+    ("Share of passes %", (_share if _share == _share else 0.5) * 100, (1 - (_share if _share == _share else 0.5)) * 100, ".0f"),
+    ("Passes completed", _h["passes"], _a["passes"], "d"),
+    ("Pass accuracy %", _h["pass_acc"], _a["pass_acc"], ".0f"),
+    ("Line breaks", _h["line_breaks"], _a["line_breaks"], "d"),
+    ("Ball won back", _h["regains"], _a["regains"], "d"),
+    ("Distance run (km)", _h["km"], _a["km"], ".0f"),
+])
+st.caption("Each bar splits the stat between the two teams: red for the home team, blue for the away team. "
+           "'Share of passes' is a stand-in for possession, which the data doesn't include.")
+st.write("")
+
 tab_timeline, tab_shots, tab_lineups, tab_network = st.tabs(
     ["Timeline", "Shots", "Line-ups", "Passing network"]
 )
@@ -158,13 +204,38 @@ with tab_shots:
         color_discrete_sequence=[ui.RED, ui.BLUE],
         labels={"outcome_group": "Shot outcome", "shots": "Shots", "team": "Team"},
     )
-    fig.update_traces(textposition="outside")
+    fig.update_traces(textposition="outside", cliponaxis=False)
     ui.style_chart(fig, xaxis_title="Shot outcome", yaxis_title="Number of shots")
     st.plotly_chart(fig, width="stretch")
     st.caption(
         "What happened to each team's shots. 'Other' covers shots the source could not classify. "
         "The shot data can record a goal differently from the scoreline, so trust the scoreboard for the score."
     )
+
+    st.markdown("#### Match momentum")
+    _ev = events[(events["match_id"] == match_id) & events["event_type"].isin(["goal", "own_goal"])].copy()
+    _ev["side"] = _ev["team_id"]
+    _og = _ev["event_type"] == "own_goal"
+    _ev.loc[_og, "side"] = _ev.loc[_og, "team_id"].map({home_id: away_id, away_id: home_id})
+    st.plotly_chart(
+        charts.momentum(sh, _ev, [(home, home_id, ui.RED), (away, away_id, ui.BLUE)]),
+        width="stretch", config={"displayModeBar": False},
+    )
+    st.caption(
+        "The running total of shots as the match went on. A steep climb means a team was on top; ⚽ marks each goal "
+        "(own goals sit on the side they counted for). Dotted lines are half time and full time."
+    )
+
+    st.markdown("#### Shot flow")
+    if len(sh):
+        st.plotly_chart(charts.shot_flow(sh, {home: ui.RED, away: ui.BLUE}), width="stretch",
+                        config={"displayModeBar": False})
+        st.caption(
+            "Follow every shot from left to right: what the player hit it with, how the chance came about, and what "
+            "happened to it. Red streams are the home team's shots, blue the away team's. Hover for the counts."
+        )
+    else:
+        st.info("No shots were recorded for this match.")
 
 # ---------------------------------------------------------------------------
 # 5. Line-ups
@@ -279,5 +350,23 @@ with tab_network:
         f"bigger dots completed more passes. Lines join pairs who made at least {MIN_PASSES} passes to each other "
         "in one direction; thicker, brighter lines mean more passes. Hover a line or dot for the numbers."
     )
+
+    st.markdown("#### Pass grid")
+    _all_links = network[
+        (network["match_id"] == match_id) & (network["team_id"] == tid)
+        & (network["from_player_id"] != network["to_player_id"])
+    ]
+    _squad = pms[(pms["match_id"] == match_id) & (pms["team_id"] == tid)].copy()
+    _squad["line"] = _squad["position"].map(POSITION_LINE)
+    _squad = _squad[_squad["player_name"].isin(set(_all_links.loc[_all_links["pass_count"] > 0, "from_player"])
+                                               | set(_all_links.loc[_all_links["pass_count"] > 0, "to_player"]))]
+    _order = _squad.sort_values(["line", "shirt_number"])["player_name"].drop_duplicates().tolist()
+    if _order:
+        st.plotly_chart(charts.pass_grid(_all_links, _order, ui.RED if tid == home_id else ui.BLUE),
+                        width="stretch", config={"displayModeBar": False})
+        st.caption(
+            f"Every pass between {team} players in this match. Read across a row to see who that player passed to, "
+            "down a column to see who fed them. Players run goalkeeper first, forwards last."
+        )
 
 ui.footer()
