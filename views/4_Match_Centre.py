@@ -6,6 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 import charts
+import filters
 import ui
 from data_loader import (
     load_events,
@@ -32,14 +33,20 @@ network = load_passing_network()
 ui.page_header("Every game", "Match Centre", "Pick any of the 104 matches for the scoreboard, timeline, shots, line-ups and passing network.")
 
 # ---------------------------------------------------------------------------
-# 1. Match picker, grouped by stage
+# 1. Match picker, grouped by stage (only matches in the sidebar filters)
 # ---------------------------------------------------------------------------
+flt = filters.current()
+filters.banner(flt, "The match list below only offers matches that fit these filters.")
+picker = filters.filter_matches(matches, flt)
+if picker.empty:
+    st.warning("No matches fit the sidebar filters. Try widening the dates or clearing a filter.")
+    st.stop()
 stages = (
-    matches[["stage_order", "stage"]].drop_duplicates().sort_values("stage_order", ascending=False)["stage"].tolist()
+    picker[["stage_order", "stage"]].drop_duplicates().sort_values("stage_order", ascending=False)["stage"].tolist()
 )
 p1, p2 = st.columns([1, 3])
 stage = p1.selectbox("Stage", stages, index=0)  # starts on the Final
-stage_matches = matches[matches["stage"] == stage].sort_values("match_number")
+stage_matches = picker[picker["stage"] == stage].sort_values("match_number")
 labels = {
     r["match_id"]: f"Match {r['match_number']} · {r['date']:%d %b} · {r['result']}" for _, r in stage_matches.iterrows()
 }

@@ -1,6 +1,7 @@
 """Entry point: sets up the sidebar menu and the shared look, then runs the chosen page."""
 import streamlit as st
 
+import filters
 import ui
 
 st.set_page_config(page_title="FIFA 2026 Snapshot", page_icon="⚽", layout="wide")
@@ -23,4 +24,6 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-st.navigation(pages).run()
+nav = st.navigation(pages)
+filters.render_sidebar()  # drawn on every page, so the choices carry over
+nav.run()
