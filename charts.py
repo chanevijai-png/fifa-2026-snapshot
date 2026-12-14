@@ -259,3 +259,27 @@ def pass_grid(links: pd.DataFrame, order: list[str], colour: str) -> go.Figure:
     fig.update_yaxes(autorange="reversed", showgrid=False)
     fig.update_xaxes(showgrid=False, tickangle=-45)
     return fig
+
+
+# ---------------------------------------------------------------------------
+# Flags beside category labels
+# ---------------------------------------------------------------------------
+def add_row_flags(fig: go.Figure, rows: list[tuple[str, str]], gap_px: int = 34, inside: bool = False) -> go.Figure:
+    """Put a small flag next to each y-axis label.
+
+    rows: (y value as drawn on the chart, team_id).
+    inside=False puts the flag between the label and the plot (for heatmaps);
+    inside=True puts it at the start of a horizontal bar.
+    """
+    for y, tid in rows:
+        src = ui.flag_data_uri(tid)
+        if not src:
+            continue
+        fig.add_layout_image(
+            source=src, xref="paper", yref="y", x=(0.005 if inside else -0.004), y=y,
+            xanchor="left" if inside else "right", yanchor="middle",
+            sizex=0.04, sizey=0.55, sizing="contain", layer="above",
+        )
+    if not inside:
+        fig.update_yaxes(ticklabelstandoff=gap_px)
+    return fig

@@ -191,18 +191,39 @@ st.divider()
 # ---------------------------------------------------------------------------
 # 5. Highest-scoring matches (follows the filters)
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# Venues strip (follows the filters)
+# ---------------------------------------------------------------------------
+st.subheader("Venues")
+by_venue = fm.groupby("venue", as_index=False).agg(matches=("match_id", "size"), goals=("total_goals", "sum"))
+by_venue = by_venue.sort_values(["matches", "goals"], ascending=False)
+cards = "".join(
+    f"<div>{ui.stadium_card(v.venue, f'{v.matches} match' + ('es' if v.matches != 1 else '') + f' · {v.goals} goals')}</div>"
+    for v in by_venue.itertuples()
+)
+st.markdown(f'<div class="venue-strip">{cards}</div>', unsafe_allow_html=True)
+st.caption("Every stadium used in the matches you've filtered to, busiest first. Scroll sideways to see them all.")
+
+st.divider()
+
 st.subheader("Highest-scoring matches")
 top10 = fm.sort_values(["total_goals", "date"], ascending=[False, True]).head(10).copy()
+photo_cols = st.columns(4)
+for col, (_, mrow) in zip(photo_cols, top10.head(4).iterrows()):
+    col.markdown(ui.match_photo_card(mrow, f"{mrow['total_goals']} goals"), unsafe_allow_html=True)
+st.write("")
 top10["home_flag"] = top10["home_team_id"].map(ui.flag_data_uri)
 top10["away_flag"] = top10["away_team_id"].map(ui.flag_data_uri)
+top10["stadium"] = top10["venue"].map(ui.stadium_thumb_uri)
 st.dataframe(
-    top10[["date", "stage", "home_flag", "result", "away_flag", "total_goals", "venue"]],
+    top10[["date", "stage", "home_flag", "result", "away_flag", "total_goals", "stadium", "venue"]],
     hide_index=True,
     width="stretch",
     column_config={
         "date": "Date", "stage": "Stage", "result": "Result", "venue": "Venue",
         "home_flag": st.column_config.ImageColumn("", width="small"),
         "away_flag": st.column_config.ImageColumn("", width="small"),
+        "stadium": st.column_config.ImageColumn("Stadium", width="small"),
         "total_goals": st.column_config.ProgressColumn("Goals", format="%d", min_value=0, max_value=int(top10["total_goals"].max()) if len(top10) else 1),
     },
 )

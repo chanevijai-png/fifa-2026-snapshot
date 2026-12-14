@@ -84,6 +84,20 @@ st.caption(
 
 st.divider()
 
+# Photo strip: every player in the filters who has a free photo
+_stars = players[players["player_id"].map(ui.has_player_photo)].sort_values(["goals", "appearances"], ascending=False)
+if len(_stars):
+    st.markdown("#### In pictures")
+    _cards = "".join(
+        f"<div>{ui.player_card(r.player_id, r.player_name, r.team, r.team_id, meta=f'{r.appearances} apps', badge=f'⚽ {r.goals}')}</div>"
+        for r in _stars.itertuples()
+    )
+    st.markdown(f'<div class="venue-strip">{_cards}</div>', unsafe_allow_html=True)
+    st.caption("Players in your filters who have a freely licensed photo, top scorers first. Scroll sideways for more. "
+               "Photo credits are on the Credits page.")
+
+st.divider()
+
 # ---------------------------------------------------------------------------
 # 2. Leaderboards
 # ---------------------------------------------------------------------------
@@ -112,6 +126,7 @@ for tab, (name, df, col, axis, caption, fmt) in zip(tabs, BOARDS):
                        clickmode="event+select", dragmode=False)
         if col == "pass_completion_pct":
             fig.update_xaxes(range=[min(80, top[col].min() - 2), 100])
+        charts.add_row_flags(fig, list(zip(top["label"], top["team_id"])), inside=True)
         st.plotly_chart(fig, width="stretch", on_select="rerun", selection_mode="points", config={"displayModeBar": False},
                         key=ui.chart_key(f"board_{col}"))
         st.caption(f"Top 10 players. {caption} Click a bar to open that player's profile below.")
@@ -257,6 +272,7 @@ form_pct = _ranked.loc[_g.index].set_axis(_g["row"].values)
 _fig_form = charts.percentile_heatmap(
     form_vals, form_pct, {k: f for k, (_c, f) in FORM.items()}, height=110 + 38 * len(_g),
 )
+charts.add_row_flags(_fig_form, list(zip(_g["row"], _g["opp"])))
 st.plotly_chart(_fig_form, width="stretch", config={"displayModeBar": False})
 st.caption(
     f"One row per match {p['player_name']} played, one column per stat. The number is what they did in that match; "

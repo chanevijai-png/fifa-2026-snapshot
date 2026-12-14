@@ -147,6 +147,20 @@ h1 {{ text-transform: uppercase; }}
 .h2h-row .v {{ font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:1.05rem; }}
 .h2h-row .lbl {{ text-align:center; color:{MUTED}; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:4px; }}
 .h2h-row .track {{ display:flex; height:10px; border-radius:99px; overflow:hidden; background:rgba(255,255,255,0.06); }}
+/* Match cards on stadium photos, and the venue strip */
+.match-card {{ border-radius:18px; overflow:hidden; background-size:cover; background-position:center; position:relative;
+               min-height:170px; border:1px solid rgba(255,255,255,0.12); box-shadow:0 10px 30px rgba(0,0,0,0.3); }}
+.match-card::before {{ content:""; position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(10,15,44,0.25), rgba(10,15,44,0.92)), linear-gradient(120deg, rgba(255,59,92,0.25), rgba(61,123,255,0.2)); }}
+.match-card .mc-inner {{ position:relative; padding:14px 16px; display:flex; flex-direction:column; justify-content:flex-end; min-height:170px; }}
+.match-card .mc-top {{ font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; opacity:0.85; margin-bottom:auto; }}
+.match-card .mc-row {{ display:flex; align-items:center; gap:6px; font-family:'Space Grotesk',sans-serif; font-size:1.05rem; }}
+.match-card .mc-row span {{ flex:1; }}
+.match-card .mc-row b {{ font-size:1.3rem; }}
+.match-card .mc-venue {{ font-size:0.75rem; color:{MUTED}; margin-top:6px; }}
+.venue-strip {{ display:flex; gap:12px; overflow-x:auto; padding-bottom:10px; scroll-snap-type:x mandatory; }}
+.venue-strip > div {{ flex:0 0 230px; scroll-snap-align:start; }}
+.venue-strip .photo-card .stat {{ font-family:'Space Grotesk',sans-serif; font-weight:700; }}
 </style>
 """
 
@@ -214,6 +228,22 @@ def stadium_photo(venue: str) -> tuple[str | None, dict | None, str]:
     return None, None, city
 
 
+@lru_cache(maxsize=None)
+def stadium_thumb_uri(venue: str, width: int = 240) -> str | None:
+    """A small stadium photo as a data URI, for tables and charts (which can't use app/static links)."""
+    key, _city = STADIUMS.get(venue, (None, venue))
+    credit = _credits("stadiums").get(key) if key else None
+    if not credit or not (STATIC / "stadiums" / credit["file"]).exists():
+        return None
+    import io
+    from PIL import Image
+    im = Image.open(STATIC / "stadiums" / credit["file"]).convert("RGB")
+    im.thumbnail((width, width))
+    buf = io.BytesIO()
+    im.save(buf, format="JPEG", quality=75)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
 def credit_line(credit: dict | None) -> str:
     if not credit:
         return ""
@@ -269,6 +299,19 @@ def stadium_card(venue: str, meta: str = "") -> str:
     return (
         f'<div class="photo-card" title="{esc(credit_line(credit))}">{img}'
         f'<div class="caption"><div class="name">{esc(city)}</div><div class="meta">{esc(meta or venue)}</div></div></div>'
+    )
+
+
+def match_photo_card(m, note: str = "") -> str:
+    """A match result on top of its stadium photo."""
+    url, credit, city = stadium_photo(m["venue"])
+    bg = f"background-image:url('{url}');" if url else f"background:{GRADIENT};"
+    return (
+        f'<div class="match-card" style="{bg}" title="{esc(credit_line(credit))}"><div class="mc-inner">'
+        f'<div class="mc-top">{esc(m["stage"])} · {m["date"]:%d %b}</div>'
+        f'<div class="mc-row">{flag_img(m["home_team_id"], "1.2em")}<span>{esc(m["home_team"])}</span><b>{m["home_score"]}</b></div>'
+        f'<div class="mc-row">{flag_img(m["away_team_id"], "1.2em")}<span>{esc(m["away_team"])}</span><b>{m["away_score"]}</b></div>'
+        f'<div class="mc-venue">🏟️ {esc(city)}{(" · " + esc(note)) if note else ""}</div></div></div>'
     )
 
 

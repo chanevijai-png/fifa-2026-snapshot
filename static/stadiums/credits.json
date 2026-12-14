@@ -78,5 +78,37 @@
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Levi%27s_Stadium_interior_1.jpg"
+ },
+ "atlanta": {
+  "file": "atlanta.jpg",
+  "title": "File:Mercedes-Benz Stadium, December 2024.jpg",
+  "author": "BullDawg2021",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMercedes-Benz_Stadium%2C_December_2024.jpg"
+ },
+ "guadalajara": {
+  "file": "guadalajara.jpg",
+  "title": "File:Estadio Akron 02-07-2022 cabecera sur lado derecho.jpg",
+  "author": "Alejan98",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File%3AEstadio_Akron_02-07-2022_cabecera_sur_lado_derecho.jpg"
+ },
+ "new_york": {
+  "file": "new_york.jpg",
+  "title": "File:MetLife Stadium Exterior, 2026 FIFA World Cup (June 20, 2026).jpg",
+  "author": "MiracleMiles",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3AMetLife_Stadium_Exterior%2C_2026_FIFA_World_Cup_%28June_20%2C_2026%29.jpg"
+ },
+ "toronto": {
+  "file": "toronto.jpg",
+  "title": "File:BMO Field aka Toronto Stadium at sunset, June 6, 2026.jpg",
+  "author": "Qviri",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File%3ABMO_Field_aka_Toronto_Stadium_at_sunset%2C_June_6%2C_2026.jpg"
  }
 }
