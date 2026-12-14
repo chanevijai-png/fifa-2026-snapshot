@@ -3,6 +3,7 @@ import plotly.express as px
 import streamlit as st
 
 import charts
+import filters
 import ui
 from data_loader import load_events, load_matches, load_player_match_stats, load_shots, load_teams
 
@@ -13,6 +14,15 @@ shots = load_shots()
 pms = load_player_match_stats()
 
 ui.page_header("The tournament", "Overview", "The whole tournament at a glance: the key numbers, where the goals came from, and how the knockout rounds played out.")
+
+# Sidebar filters first: everything below works on these matches.
+flt = filters.current()
+filters.banner(flt, "On this page a team filter keeps the matches that team played, counting both sides.")
+all_matches = matches
+matches = filters.filter_matches(matches, flt)
+if matches.empty:
+    st.warning("No matches fit the sidebar filters. Try widening the dates or clearing a filter.")
+    st.stop()
 
 # ---------------------------------------------------------------------------
 # Cross-filtering: clicking a bar in "Goals per stage" or a day in "Goals per
@@ -96,9 +106,10 @@ st.divider()
 # ---------------------------------------------------------------------------
 st.subheader("Knockout bracket")
 team_names = ["Nobody"] + sorted(teams["team"])
-follow = st.selectbox("Trace a team's path", team_names, index=team_names.index(champ["team"]))
+_default_follow = flt.teams[0] if flt.teams else champ["team"]
+follow = st.selectbox("Trace a team's path", team_names, index=team_names.index(_default_follow))
 st.plotly_chart(
-    charts.bracket_figure(matches, None if follow == "Nobody" else follow),
+    charts.bracket_figure(all_matches, None if follow == "Nobody" else follow),
     width="stretch", config={"displayModeBar": False},
 )
 st.caption(
@@ -139,11 +150,11 @@ with st.expander("Show knockout matches as cards"):
     for col, stage in zip(cols, bracket_stages):
         with col:
             st.markdown(f"<span class='pill red'>{stage}</span>", unsafe_allow_html=True)
-            for _, row in matches[matches["stage"] == stage].sort_values("match_number").iterrows():
+            for _, row in all_matches[all_matches["stage"] == stage].sort_values("match_number").iterrows():
                 match_card(row)
             if stage == "Final":
                 st.markdown("<span class='pill blue'>Bronze final</span>", unsafe_allow_html=True)
-                for _, row in matches[matches["stage"] == "Bronze final"].iterrows():
+                for _, row in all_matches[all_matches["stage"] == "Bronze final"].iterrows():
                     match_card(row)
 
 st.divider()

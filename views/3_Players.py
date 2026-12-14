@@ -4,22 +4,35 @@ import plotly.graph_objects as go
 import streamlit as st
 
 import charts
+import filters
 import ui
 from data_loader import load_matches, load_player_match_stats, load_players
 
 POSITIONS = {"GK": "Goalkeeper", "DF": "Defender", "MF": "Midfielder", "FW": "Forward"}
 
-players = load_players()
+all_players = load_players()
 pms = load_player_match_stats()
 matches = load_matches()
 
+# Sidebar filters: player totals are rebuilt from the matches (and teams, positions) you picked.
+flt = filters.current()
+players = filters.filtered_players(flt)
+_ids = set(filters.filter_matches(matches, flt)["match_id"])
+_pm = filters.filter_team_rows(pms[pms["match_id"].isin(_ids)], flt)
+if flt.positions:
+    _pm = _pm[_pm["player_id"].isin(players["player_id"])]
+
 # A label that is unique even when two players share a name.
+all_players["label"] = all_players["player_name"] + " (" + all_players["team"] + ")"
 players["label"] = players["player_name"] + " (" + players["team"] + ")"
 labels = sorted(players["label"])
 
-ui.page_header("1,042 players", "Players", "Top scorers, speed demons, a searchable list of every player, and player profiles.")
+ui.page_header(f"{len(players):,} players", "Players", "Top scorers, speed demons, a searchable list of every player, and player profiles.")
+filters.banner(flt, "All totals below count only the matches, teams and positions in your filters.")
+if players.empty:
+    st.warning("No players fit the sidebar filters. Try widening the dates or clearing a filter.")
+    st.stop()
 
-_pm = pms
 ui.kpi_strip([
     ui.kpi("Players used", f"{len(players):,}", f"{int((players['starts'] > 0).sum()):,} started a match"),
     ui.kpi("Different scorers", int((players["goals"] > 0).sum()), f"{int(players['goals'].sum())} goals between them"),
@@ -109,10 +122,9 @@ st.divider()
 # 3. Searchable player table
 # ---------------------------------------------------------------------------
 st.subheader("Find a player")
-f1, f2, f3, f4 = st.columns([2, 2, 2, 1])
+f1, f4 = st.columns([4, 1])
 search = f1.text_input("Search by name", placeholder="e.g. Messi")
-team_filter = f2.multiselect("Team", sorted(players["team"].unique()))
-pos_filter = f3.multiselect("Position", list(POSITIONS), format_func=lambda p: POSITIONS[p])
+team_filter, pos_filter = [], []  # team and position now come from the sidebar
 min_apps = f4.number_input("Min. appearances", min_value=1, max_value=int(players["appearances"].max()), value=1)
 
 table = players[players["appearances"] >= min_apps]
@@ -162,7 +174,13 @@ _rows = ui.selected_rows("pl_table")
 _new = ui.new_value("pl_table", shown.iloc[_rows[0]]["label"] if _rows and _rows[0] < len(shown) else None)
 if _new in labels:
     st.session_state["profile_pick"] = _new
-st.session_state.setdefault("profile_pick", players.loc[players["goals"].idxmax(), "label"])
+if st.session_state.get("profile_pick") not in labels:
+    # Someone outside the current filters (or nobody yet): fall back to the top scorer in the filters.
+    _wanted = st.session_state.get("profile_pick")
+    if _wanted:
+        st.info(f"{_wanted} isn't in the current sidebar filters, so their profile isn't shown. "
+                "Reset the filters to see them.")
+    st.session_state["profile_pick"] = players.loc[players["goals"].idxmax(), "label"]
 chosen = st.selectbox("Pick a player", labels, key="profile_pick")
 p = players[players["label"] == chosen].iloc[0]
 
@@ -189,7 +207,7 @@ with stats_col:
         ui.metric_card("🛡️", "Tackles won", p["tackles_won"], f"{p['interceptions']} interceptions"),
     ])
 
-games = pms[pms["player_id"] == p["player_id"]].sort_values("date").copy()
+games = _pm[_pm["player_id"] == p["player_id"]].sort_values("date").copy()
 games["distance_km"] = games["total_distance_m"] / 1000
 games["match_label"] = games["date"].map(lambda d: f"{d:%d %b}") + " · " + games["stage"]
 
@@ -253,6 +271,9 @@ st.divider()
 # ---------------------------------------------------------------------------
 st.subheader("Compare two players")
 
+# The radar always uses the whole tournament, so any two players can be compared.
+players = all_players
+labels = sorted(players["label"])
 # Per-match rates so that players with more appearances don't win automatically.
 rates = players.copy()
 apps = rates["appearances"]
@@ -277,10 +298,11 @@ if basis == "Everyone":
 else:
     radar_pct = radar_raw.groupby(players["position"]).rank(pct=True) * 100
 
-c1, c2 = st.columns(2)
 messi = next((l for l in labels if l.startswith("Lionel Messi")), labels[0])
-a = c1.selectbox("Player A", labels, index=labels.index(messi))
-b = c2.selectbox("Player B", labels, index=labels.index(players.loc[players["goals"].idxmax(), "label"]))
+a = st.session_state.get("cmp_pa", messi)
+b = st.session_state.get("cmp_pb", players.loc[players["goals"].idxmax(), "label"])
+st.caption("👈 Pick the two players in the sidebar under **Compare → Two players**. "
+           "This comparison always covers the whole tournament.")
 pa = players[players["label"] == a].iloc[0]
 pb = players[players["label"] == b].iloc[0]
 v1, v2, v3 = st.columns([2, 1, 2])
