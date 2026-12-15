@@ -182,7 +182,8 @@ def team_view(m: pd.Series, team_id: str) -> dict:
         outcome = "Lost on penalties" if m["went_to_penalties"] else "Lost"
     return {
         "Date": m["date"], "Stage": m["stage"] if m["stage"] != "Group stage" else m["group_name"],
-        "Flag": ui.flag_data_uri(opponent_id), "Opponent": opponent, "Score": f"{gf}-{ga}", "Outcome": outcome, "Venue": m["venue"],
+        "Flag": ui.flag_data_uri(opponent_id), "Opponent": opponent, "Score": f"{gf}-{ga}", "Outcome": outcome,
+        "Stadium": ui.stadium_thumb_uri(m["venue"]), "Venue": m["venue"],
     }
 
 
@@ -190,7 +191,8 @@ team_matches = matches[(matches["home_team_id"] == row["team_id"]) | (matches["a
 path = pd.DataFrame([team_view(m, row["team_id"]) for _, m in team_matches.sort_values("date").iterrows()])
 st.dataframe(
     path, hide_index=True, width="stretch",
-    column_config={"Flag": st.column_config.ImageColumn("", width="small")},
+    column_config={"Flag": st.column_config.ImageColumn("", width="small"),
+                   "Stadium": st.column_config.ImageColumn("Stadium", width="small")},
 )
 st.caption(f"Every match {team} played within your filters, in date order. The score shows {team}'s goals first.")
 
@@ -269,8 +271,11 @@ heat_pct = pd.DataFrame({k: v[0].rank(pct=True, ascending=v[2]).values * 100 for
                         index=all_teams["team"].values)
 heat_vals, heat_pct = heat_vals.loc[teams["team"]], heat_pct.loc[teams["team"]]
 st.plotly_chart(
-    charts.percentile_heatmap(heat_vals, heat_pct, {k: v[1] for k, v in HEAT.items()}, height=120 + 23 * len(teams),
-                              highlight_row=team),
+    charts.add_row_flags(
+        charts.percentile_heatmap(heat_vals, heat_pct, {k: v[1] for k, v in HEAT.items()}, height=120 + 23 * len(teams),
+                                  highlight_row=team),
+        list(zip(teams["team"], teams["team_id"])),
+    ),
     width="stretch", config={"displayModeBar": False},
 )
 st.caption(
